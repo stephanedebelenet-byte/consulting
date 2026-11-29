@@ -6,7 +6,7 @@ author: "Youssef B"
 image: "/images/office.webp"
 schema: "Article"
 keywords: "bail entrepôt Maroc, location entrepôt clauses, contrat de bail logistique, louer un entrepôt Casablanca, bail commercial entrepôt"
-description: "Description technique, durée, loyer et indexation, travaux, entretien, assurance, sortie : les clauses d'un bail d'entrepôt qui protègent l'exploitant logistique."
+description: "Description technique, durée, loyer, indexation, travaux, entretien, assurance, sortie : les clauses d'un bail d'entrepôt qui protègent l'exploitant."
 ---
 
 # Bail d'entrepôt au Maroc : les clauses à vérifier

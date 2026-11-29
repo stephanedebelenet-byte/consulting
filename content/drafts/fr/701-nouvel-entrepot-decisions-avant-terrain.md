@@ -1,5 +1,5 @@
 ---
-title: "Nouvel entrepôt : les 12 décisions à prendre avant le terrain"
+title: "Nouvel entrepôt : 12 décisions à prendre avant le terrain"
 slug: "nouvel-entrepot-12-decisions-avant-le-terrain"
 date: "2026-12-01"
 author: "Youssef B"
