@@ -57,6 +57,7 @@ export const arabicArticles = [
   { file: '604-giac-ingenierie-plan-formation', title: 'GIAC : financer l\'ingénierie de son plan de formation' },
   { file: '605-plan-formation-achats-logistique-2027', title: 'Plan de formation achats et logistique 2027 : le modèle' },
   { file: '606-ecarts-inventaire-analyser-comptabiliser', title: 'Écarts d\'inventaire : les analyser, les expliquer, les comptabiliser' },
+  { file: '607-eudr-deforestation-clients-europeens', title: 'Déforestation (EUDR) : ce que vos clients européens vont vous demander' },
 ]
 
 export const arabicPages = [

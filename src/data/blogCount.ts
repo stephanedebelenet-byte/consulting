@@ -1,2 +1,2 @@
 // Généré par scripts/generate-blog-index.mjs
-export const BLOG_POST_COUNT = 572
+export const BLOG_POST_COUNT = 573

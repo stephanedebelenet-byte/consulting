@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "607-eudr-deforestation-clients-europeens",
+    "slug": "deforestation-eudr-ce-que-vos-clients-europeens-vont-vous",
+    "title": "Déforestation (EUDR) : ce que vos clients européens vont vous demander",
+    "date": "2026-11-30",
+    "author": "Youssef B",
+    "description": "Le règlement européen contre la déforestation s'applique le 30 décembre 2026. Produits visés, données exigées des fournisseurs marocains, cas des emballages.",
+    "image": "/images/agro.webp"
+  },
+  {
     "file": "606-ecarts-inventaire-analyser-comptabiliser",
     "slug": "ecarts-d-inventaire-les-analyser-les-expliquer-les",
     "title": "Écarts d'inventaire : les analyser, les expliquer, les comptabiliser",

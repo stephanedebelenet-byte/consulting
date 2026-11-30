@@ -606,4 +606,5 @@ export const BLOG_FILES: string[] = [
     '604-giac-ingenierie-plan-formation',
     '605-plan-formation-achats-logistique-2027',
     '606-ecarts-inventaire-analyser-comptabiliser',
+    '607-eudr-deforestation-clients-europeens',
 ]
