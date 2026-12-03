@@ -58,6 +58,7 @@ export const arabicArticles = [
   { file: '605-plan-formation-achats-logistique-2027', title: 'Plan de formation achats et logistique 2027 : le modèle' },
   { file: '606-ecarts-inventaire-analyser-comptabiliser', title: 'Écarts d\'inventaire : les analyser, les expliquer, les comptabiliser' },
   { file: '607-eudr-deforestation-clients-europeens', title: 'Déforestation (EUDR) : ce que vos clients européens vont vous demander' },
+  { file: '608-calendrier-decembre-2026', title: 'Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances' },
 ]
 
 export const arabicPages = [

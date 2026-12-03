@@ -607,4 +607,5 @@ export const BLOG_FILES: string[] = [
     '605-plan-formation-achats-logistique-2027',
     '606-ecarts-inventaire-analyser-comptabiliser',
     '607-eudr-deforestation-clients-europeens',
+    '608-calendrier-decembre-2026',
 ]

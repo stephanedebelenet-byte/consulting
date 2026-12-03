@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "608-calendrier-decembre-2026",
+    "slug": "le-calendrier-de-decembre-2026-inventaire-formation-export",
+    "title": "Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances",
+    "date": "2026-12-02",
+    "author": "Youssef B",
+    "description": "Décembre 2026 concentre les échéances : inventaire, dossiers CSF, EUDR, loi de finances 2027, budgets. Ce qu'il faut faire semaine par semaine.",
+    "image": "/images/charts.webp"
+  },
+  {
     "file": "607-eudr-deforestation-clients-europeens",
     "slug": "deforestation-eudr-ce-que-vos-clients-europeens-vont-vous",
     "title": "Déforestation (EUDR) : ce que vos clients européens vont vous demander",
