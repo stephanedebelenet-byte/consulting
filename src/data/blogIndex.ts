@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "609-loi-69-21-ce-que-le-fournisseur-peut-imposer",
+    "slug": "ce-que-votre-fournisseur-peut-ou-ne-peut-plus-vous-imposer",
+    "title": "Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21",
+    "date": "2026-12-04",
+    "author": "Youssef B",
+    "description": "Loi 69-21 : 60 jours par défaut, 120 jours au plus si convenu. Ce que cela change dans la négociation entre acheteur et fournisseur.",
+    "image": "/images/business.webp"
+  },
+  {
     "file": "608-calendrier-decembre-2026",
     "slug": "le-calendrier-de-decembre-2026-inventaire-formation-export",
     "title": "Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances",

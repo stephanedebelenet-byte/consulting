@@ -608,4 +608,5 @@ export const BLOG_FILES: string[] = [
     '606-ecarts-inventaire-analyser-comptabiliser',
     '607-eudr-deforestation-clients-europeens',
     '608-calendrier-decembre-2026',
+    '609-loi-69-21-ce-que-le-fournisseur-peut-imposer',
 ]
