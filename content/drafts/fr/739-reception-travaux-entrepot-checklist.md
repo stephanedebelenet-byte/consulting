@@ -6,7 +6,7 @@ author: "Youssef B"
 image: "/images/construction.webp"
 schema: "Article"
 keywords: "réception travaux entrepôt, check-list réception bâtiment logistique, réserves réception entrepôt, livraison entrepôt neuf, contrôle exploitabilité"
-description: "Dalle, quais, portes, éclairage, réseaux, incendie, extérieurs, documents : la check-list de l'exploitant pour réceptionner un entrepôt neuf et formuler les réserves."
+description: "Dalle, quais, portes, éclairage, réseaux, incendie, extérieurs, documents : la check-list pour réceptionner un entrepôt neuf et formuler les réserves."
 ---
 
 # Réception des travaux d'un entrepôt : la check-list
