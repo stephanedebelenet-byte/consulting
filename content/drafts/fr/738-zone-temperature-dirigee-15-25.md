@@ -6,7 +6,7 @@ author: "Youssef B"
 image: "/images/pharma.webp"
 schema: "Article"
 keywords: "entrepôt température dirigée, stockage 15-25 °C, cartographie température entrepôt, entrepôt pharmaceutique Maroc, stockage cosmétiques température"
-description: "Isolation, climatisation, cartographie des températures, sondes et alarmes, procédures : concevoir une zone 15-25 °C pour la pharmacie, la cosmétique ou l'alimentaire."
+description: "Isolation, climatisation, cartographie, sondes et alarmes, procédures : concevoir une zone 15-25 °C pour la pharmacie, la cosmétique ou l'alimentaire."
 ---
 
 # Zone à température dirigée 15-25 °C : la concevoir

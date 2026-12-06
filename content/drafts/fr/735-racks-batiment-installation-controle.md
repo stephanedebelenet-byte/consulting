@@ -6,7 +6,7 @@ author: "Youssef B"
 image: "/images/hero-warehouse.webp"
 schema: "Article"
 keywords: "installation racks entrepôt, contrôle racks, inspection rayonnage, plaque de charge rack, sécurité rayonnages"
-description: "Plans d'implantation, plaques de charge, ancrage, protections, réception, inspections périodiques : sécuriser les racks d'un entrepôt de l'installation à l'exploitation."
+description: "Plans, plaques de charge, ancrage, protections, réception, inspections périodiques : sécuriser les racks d'un entrepôt, de l'installation à l'exploitation."
 ---
 
 # Racks : réussir l'installation et le contrôle périodique
