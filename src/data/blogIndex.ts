@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "610-deprecier-stock-dormant",
+    "slug": "deprecier-un-stock-dormant-methode-et-exemple-chiffre",
+    "title": "Déprécier un stock dormant : méthode et exemple chiffré",
+    "date": "2026-12-07",
+    "author": "Youssef B",
+    "description": "Un stock qui ne tourne plus doit être déprécié sur des éléments objectifs. La méthode en cinq étapes et un exemple chiffré complet.",
+    "image": "/images/analytics.webp"
+  },
+  {
     "file": "609-loi-69-21-ce-que-le-fournisseur-peut-imposer",
     "slug": "ce-que-votre-fournisseur-peut-ou-ne-peut-plus-vous-imposer",
     "title": "Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21",

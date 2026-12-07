@@ -60,6 +60,7 @@ export const arabicArticles = [
   { file: '607-eudr-deforestation-clients-europeens', title: 'Déforestation (EUDR) : ce que vos clients européens vont vous demander' },
   { file: '608-calendrier-decembre-2026', title: 'Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances' },
   { file: '609-loi-69-21-ce-que-le-fournisseur-peut-imposer', title: 'Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21' },
+  { file: '610-deprecier-stock-dormant', title: 'Déprécier un stock dormant : méthode et exemple chiffré' },
 ]
 
 export const arabicPages = [

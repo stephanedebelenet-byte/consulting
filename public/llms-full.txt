@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 575 Articles Supply Chain
+## Catalogue Blog — 576 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -714,6 +714,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 607 : Déforestation (EUDR) : ce que vos clients européens vont vous demander — https://nextinotech.com/blog/deforestation-eudr-ce-que-vos-clients-europeens-vont-vous (version arabe : https://nextinotech.com/ar/blog/607-eudr-deforestation-clients-europeens)
 - 608 : Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances — https://nextinotech.com/blog/le-calendrier-de-decembre-2026-inventaire-formation-export (version arabe : https://nextinotech.com/ar/blog/608-calendrier-decembre-2026)
 - 609 : Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21 — https://nextinotech.com/blog/ce-que-votre-fournisseur-peut-ou-ne-peut-plus-vous-imposer (version arabe : https://nextinotech.com/ar/blog/609-loi-69-21-ce-que-le-fournisseur-peut-imposer)
+- 610 : Déprécier un stock dormant : méthode et exemple chiffré — https://nextinotech.com/blog/deprecier-un-stock-dormant-methode-et-exemple-chiffre (version arabe : https://nextinotech.com/ar/blog/610-deprecier-stock-dormant)
 
 ## Autorisation d'indexation
 
