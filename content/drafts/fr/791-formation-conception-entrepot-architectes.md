@@ -48,4 +48,4 @@ Oui, en intra-entreprise, l'atelier peut porter sur le projet en cours de concep
 
 ## Aller plus loin
 
-Voir [architecte et logisticien](/blog/architecte-et-logisticien-concevoir-ensemble-un-entrepot), [le programme fonctionnel](/blog/programme-fonctionnel-entrepot-document-cle), [la trame de poteaux](/blog/trame-de-poteaux-l-adapter-aux-racks-de-l-entrepot), [nos formations](/formation) et [l'ingénierie de formation](/ingenierie-formation).
+Voir [architecte et logisticien](/blog/architecte-et-logisticien-concevoir-ensemble-un-entrepot), [le programme fonctionnel](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle), [la trame de poteaux](/blog/trame-de-poteaux-l-adapter-aux-racks-de-l-entrepot), [nos formations](/formation) et [l'ingénierie de formation](/ingenierie-formation).

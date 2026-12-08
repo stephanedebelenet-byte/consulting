@@ -32,7 +32,7 @@ Dans un projet de bâtiment, l'entreprise qui fait construire (maître d'ouvrage
 
 ## Les livrables clés
 
-1. Le **programme fonctionnel** signé ; voir [le document clé](/blog/programme-fonctionnel-entrepot-document-cle).
+1. Le **programme fonctionnel** signé ; voir [le document clé](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle).
 2. Les **revues de plans** commentées à chaque étape.
 3. Le **cahier des exigences logistiques** intégré aux pièces des marchés de travaux.
 4. La **check-list de réception** côté exploitant.

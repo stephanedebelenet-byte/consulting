@@ -1,6 +1,6 @@
 ---
 title: "Prestataire 3PL : construire le P&L de chaque client"
-slug: "prestataire-3pl-construire-le-p-l-de-chaque-client"
+slug: "prestataire-3pl-construire-le-pl-de-chaque-client"
 date: "2027-03-01"
 author: "Youssef B"
 image: "/images/hero-warehouse.webp"
@@ -60,4 +60,4 @@ Un mix est fréquent : un forfait pour couvrir les fixes (surface, encadrement d
 
 ## Aller plus loin
 
-Voir notre mission [Tarification d'un prestataire 3PL](/missions/tarification-prestataire-logistique-3pl), [l'entrepôt multi-clients](/blog/entrepot-multi-clients-au-maroc-mutualisation-logistique-et), [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat) et notre mission [Coût logistique complet et cost-to-serve](/missions/cout-logistique-complet-cost-to-serve).
+Voir notre mission [Tarification d'un prestataire 3PL](/missions/tarification-prestataire-logistique-3pl), [l'entrepôt multi-clients](/blog/entrepot-multi-clients-au-maroc-mutualisation-logistique-et), [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat) et notre mission [Coût logistique complet et cost-to-serve](/missions/cout-logistique-complet-cost-to-serve).

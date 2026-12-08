@@ -46,7 +46,7 @@ Appliquez les hypothèses de croissance par famille de produits ou par canal, va
 
 ## Le livrable
 
-Un rapport de quinze à trente pages avec les tableaux de dimensionnement, les hypothèses et leurs sources, plus le fichier de calcul. C'est l'annexe du [programme fonctionnel](/blog/programme-fonctionnel-entrepot-document-cle).
+Un rapport de quinze à trente pages avec les tableaux de dimensionnement, les hypothèses et leurs sources, plus le fichier de calcul. C'est l'annexe du [programme fonctionnel](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle).
 
 ## Questions fréquentes
 
@@ -60,4 +60,4 @@ Les nettoyer sur les articles qui comptent (la loi de Pareto joue en votre faveu
 
 ## Aller plus loin
 
-Voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur) et notre approche d'[ingénierie logistique](/blog/ingenierie-logistique-au-maroc-conception-flux-et). La mission [Faisabilité d'une nouvelle plateforme](/missions/nouvelle-plateforme-logistique-faisabilite) commence par cette étude.
+Voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur) et notre approche d'[ingénierie logistique](/blog/ingenierie-logistique-au-maroc-conception-flux-et). La mission [Faisabilité d'une nouvelle plateforme](/missions/nouvelle-plateforme-logistique-faisabilite) commence par cette étude.

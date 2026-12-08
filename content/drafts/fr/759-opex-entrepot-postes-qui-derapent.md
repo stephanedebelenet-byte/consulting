@@ -49,4 +49,4 @@ Non : il absorbe les pics. L'objectif est de le réserver aux pics et non d'en f
 
 ## Aller plus loin
 
-Voir [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat), [le turnover en entrepôt](/blog/turnover-en-entrepot-comprendre-les-causes-reelles-et-les), [le stock dormant](/blog/stock-dormant-et-obsolete-le-detecter-et-s-en-liberer) et notre mission [Benchmark et audit des coûts logistiques](/missions/benchmark-audit-couts-logistiques).
+Voir [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat), [le turnover en entrepôt](/blog/turnover-en-entrepot-comprendre-les-causes-reelles-et-les), [le stock dormant](/blog/stock-dormant-et-obsolete-le-detecter-et-s-en-liberer) et notre mission [Benchmark et audit des coûts logistiques](/missions/benchmark-audit-couts-logistiques).

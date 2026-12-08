@@ -29,7 +29,7 @@ description: "Hauteur, dalle, trame, quais, accès, incendie, réseaux : les poi
 
 ## Le calcul de capacité réelle
 
-Implantez les racks sur le plan existant en contournant les poteaux et les obstacles, puis comptez les emplacements. Comparez au besoin issu de votre [dimensionnement](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur) : un bâtiment de 10 000 m² peut offrir la capacité d'un entrepôt neuf bien plus petit si la hauteur est faible et la trame serrée.
+Implantez les racks sur le plan existant en contournant les poteaux et les obstacles, puis comptez les emplacements. Comparez au besoin issu de votre [dimensionnement](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur) : un bâtiment de 10 000 m² peut offrir la capacité d'un entrepôt neuf bien plus petit si la hauteur est faible et la trame serrée.
 
 ## Le chiffrage des travaux
 

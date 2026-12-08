@@ -80,4 +80,4 @@ Oui : équipements, systèmes, aménagements preneur et démarrage restent à fi
 
 ## Aller plus loin
 
-Voir [le coût au m² d'un entrepôt](/blog/cout-d-un-entrepot-au-m2-ce-que-le-chiffre-contient), [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat), [le coût réel d'un projet ERP](/blog/cout-reel-d-un-projet-erp-logistique-budget-delais-et) et notre mission [Business plan d'une nouvelle activité](/missions/business-plan-nouvelle-activite).
+Voir [le coût au m² d'un entrepôt](/blog/cout-d-un-entrepot-au-m-ce-que-le-chiffre-contient), [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat), [le coût réel d'un projet ERP](/blog/cout-reel-d-un-projet-erp-logistique-budget-delais-et) et notre mission [Business plan d'une nouvelle activité](/missions/business-plan-nouvelle-activite).

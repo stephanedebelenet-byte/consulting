@@ -56,4 +56,4 @@ Seulement si la hauteur libre, la dalle et la protection incendie le permettent.
 
 ## Aller plus loin
 
-Voir [Rayonnage, accumulation ou mezzanine](/blog/rayonnage-accumulation-ou-mezzanine-choisir-son-stockage) et [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur).
+Voir [Rayonnage, accumulation ou mezzanine](/blog/rayonnage-accumulation-ou-mezzanine-choisir-son-stockage) et [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur).

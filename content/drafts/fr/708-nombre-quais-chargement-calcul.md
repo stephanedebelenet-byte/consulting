@@ -67,4 +67,4 @@ Séparés si les volumes le justifient et que les flux se chevauchent dans la jo
 
 ## Aller plus loin
 
-Le calcul des quais fait partie du [dimensionnement d'entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur) ; il s'appuie sur l'[étude de flux](/blog/etude-de-flux-avant-construction-la-methode). Pour l'organisation de la réception, voir [la procédure en 7 étapes](/blog/reception-des-marchandises-la-procedure-en-7-etapes).
+Le calcul des quais fait partie du [dimensionnement d'entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur) ; il s'appuie sur l'[étude de flux](/blog/etude-de-flux-avant-construction-la-methode). Pour l'organisation de la réception, voir [la procédure en 7 étapes](/blog/reception-des-marchandises-la-procedure-en-7-etapes).

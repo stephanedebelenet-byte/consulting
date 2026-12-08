@@ -53,4 +53,4 @@ Oui, à condition de prévoir les escaliers, l'accessibilité et l'évacuation ;
 
 ## Aller plus loin
 
-Voir [le programme fonctionnel](/blog/programme-fonctionnel-entrepot-document-cle) et [la cour de manœuvre](/blog/cour-de-manoeuvre-et-circulation-poids-lourds-regles).
+Voir [le programme fonctionnel](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle) et [la cour de manœuvre](/blog/cour-de-manoeuvre-et-circulation-poids-lourds-regles).

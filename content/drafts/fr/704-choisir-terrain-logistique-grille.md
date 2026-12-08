@@ -68,4 +68,4 @@ Oui, au moins une étude préliminaire. La nature du sol conditionne les fondati
 
 ## Aller plus loin
 
-Le choix du terrain suit la [note de cadrage du projet](/blog/nouvel-entrepot-12-decisions-avant-le-terrain) et le [dimensionnement](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur). Notre mission [Faisabilité d'une nouvelle plateforme](/missions/nouvelle-plateforme-logistique-faisabilite) inclut la comparaison chiffrée des sites candidats.
+Le choix du terrain suit la [note de cadrage du projet](/blog/nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain) et le [dimensionnement](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur). Notre mission [Faisabilité d'une nouvelle plateforme](/missions/nouvelle-plateforme-logistique-faisabilite) inclut la comparaison chiffrée des sites candidats.

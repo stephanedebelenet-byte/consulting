@@ -1,6 +1,6 @@
 ---
 title: "Rentabilité d'une ligne de production : le P&L produit"
-slug: "rentabilite-d-une-ligne-de-production-le-p-l-produit"
+slug: "rentabilite-d-une-ligne-de-production-le-pl-produit"
 date: "2027-03-02"
 author: "Youssef B"
 image: "/images/charts.webp"

@@ -54,4 +54,4 @@ Pour démarrer ou pour des volumes irréguliers, souvent oui ; un site propre se
 
 ## Aller plus loin
 
-Voir [l'entrepôt e-commerce au Maroc](/blog/entrepot-e-commerce-au-maroc-fulfillment-last-mile-et) et [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur).
+Voir [l'entrepôt e-commerce au Maroc](/blog/entrepot-e-commerce-au-maroc-fulfillment-last-mile-et) et [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur).

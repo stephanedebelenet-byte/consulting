@@ -1,6 +1,6 @@
 ---
 title: "Programme fonctionnel d'un entrepôt : le document clé"
-slug: "programme-fonctionnel-entrepot-document-cle"
+slug: "programme-fonctionnel-d-un-entrepot-le-document-cle"
 date: "2026-12-02"
 author: "Youssef B"
 image: "/images/construction.webp"
@@ -71,4 +71,4 @@ Entre quinze et quarante pages selon la complexité, annexes de calcul comprises
 
 ## Aller plus loin
 
-Commencez par [les 12 décisions à prendre avant le terrain](/blog/nouvel-entrepot-12-decisions-avant-le-terrain), puis consultez [les principes de layout d'entrepôt](/blog/layout-entrepot-les-5-principes-d-une-conception-efficace). Notre mission [Faisabilité d'une nouvelle plateforme logistique](/missions/nouvelle-plateforme-logistique-faisabilite) livre le programme fonctionnel prêt à remettre à l'architecte.
+Commencez par [les 12 décisions à prendre avant le terrain](/blog/nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain), puis consultez [les principes de layout d'entrepôt](/blog/layout-entrepot-les-5-principes-d-une-conception-efficace). Notre mission [Faisabilité d'une nouvelle plateforme logistique](/missions/nouvelle-plateforme-logistique-faisabilite) livre le programme fonctionnel prêt à remettre à l'architecte.

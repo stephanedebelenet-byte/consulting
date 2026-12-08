@@ -1,6 +1,6 @@
 ---
 title: "Dimensionner un entrepôt : surfaces, quais et hauteur"
-slug: "dimensionner-un-entrepot-surfaces-quais-hauteur"
+slug: "dimensionner-un-entrepot-surfaces-quais-et-hauteur"
 date: "2026-12-03"
 author: "Youssef B"
 image: "/images/hero-warehouse.webp"

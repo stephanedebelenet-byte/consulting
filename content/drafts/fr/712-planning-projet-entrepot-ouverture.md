@@ -61,4 +61,4 @@ Oui, en recourant à un bâtiment existant ou à un promoteur en clé en main, e
 
 ## Aller plus loin
 
-Commencez par [les 12 décisions avant le terrain](/blog/nouvel-entrepot-12-decisions-avant-le-terrain) et [le rôle de l'AMO logistique](/blog/amo-logistique-son-role-dans-un-projet-d-entrepot). Pour le pilotage global, voir [la méthode de transformation en 5 phases](/blog/piloter-un-projet-de-transformation-supply-chain-la-methode).
+Commencez par [les 12 décisions avant le terrain](/blog/nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain) et [le rôle de l'AMO logistique](/blog/amo-logistique-son-role-dans-un-projet-d-entrepot). Pour le pilotage global, voir [la méthode de transformation en 5 phases](/blog/piloter-un-projet-de-transformation-supply-chain-la-methode).

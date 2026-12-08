@@ -1,5 +1,5 @@
 ---
-title: "Cour de manœuvre et circulation poids lourds : règles"
+title: "Cour de manoeuvre et circulation poids lourds : règles"
 slug: "cour-de-manoeuvre-et-circulation-poids-lourds-regles"
 date: "2026-12-14"
 author: "Youssef B"
@@ -9,7 +9,7 @@ keywords: "cour de manœuvre entrepôt, circulation poids lourds site logistique
 description: "Profondeur de cour, sens de circulation, séparation piétons et véhicules, parking d'attente, poste de garde : concevoir les extérieurs d'un site logistique."
 ---
 
-# Cour de manœuvre et circulation poids lourds : règles
+# Cour de manoeuvre et circulation poids lourds : règles
 
 **La cour d'un site logistique doit permettre à un semi-remorque d'entrer, d'attendre, de se mettre à quai et de repartir sans marche arrière sur la voie publique ni croisement avec les piétons.** On retient en pratique une profondeur d'environ 35 m devant les quais de semi-remorques, un sens unique de circulation, un parking d'attente à l'entrée et des cheminements piétons séparés. Ces extérieurs occupent souvent autant de terrain que le bâtiment.
 

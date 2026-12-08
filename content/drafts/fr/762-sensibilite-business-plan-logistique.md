@@ -60,4 +60,4 @@ Rarement nécessaire pour un site logistique ; des scénarios bien construits su
 
 ## Aller plus loin
 
-Voir [VAN, TRI, délai de retour](/blog/van-tri-delai-de-retour-evaluer-un-projet-de-site), [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat) et notre mission [Business plan d'une nouvelle activité](/missions/business-plan-nouvelle-activite).
+Voir [VAN, TRI, délai de retour](/blog/van-tri-delai-de-retour-evaluer-un-projet-de-site), [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat) et notre mission [Business plan d'une nouvelle activité](/missions/business-plan-nouvelle-activite).

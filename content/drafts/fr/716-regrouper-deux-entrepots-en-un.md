@@ -63,4 +63,4 @@ Six à douze mois sont fréquents entre la décision et la fermeture du second s
 
 ## Aller plus loin
 
-Voir [l'optimisation du réseau logistique](/blog/optimisation-du-reseau-logistique-au-maroc-strategie-multi) et [la méthode du centre de gravité](/blog/emplacement-plateforme-methode-du-centre-de-gravite). Notre mission [Coût logistique complet et cost-to-serve](/missions/cout-logistique-complet-cost-to-serve) produit le chiffrage.
+Voir [l'optimisation du réseau logistique](/blog/optimisation-du-reseau-logistique-au-maroc-strategie-multi) et [la méthode du centre de gravité](/blog/localiser-un-entrepot-la-methode-du-centre-de-gravite). Notre mission [Coût logistique complet et cost-to-serve](/missions/cout-logistique-complet-cost-to-serve) produit le chiffrage.

@@ -71,7 +71,7 @@ Annexez-le à la consultation de la maîtrise d'œuvre ou du promoteur, demandez
 
 ### Quelle différence avec le programme fonctionnel ?
 
-Le programme décrit les besoins de l'exploitation ; le cahier des charges fixe les performances techniques du bâtiment qui y répondent. Voir [le programme fonctionnel](/blog/programme-fonctionnel-entrepot-document-cle).
+Le programme décrit les besoins de l'exploitation ; le cahier des charges fixe les performances techniques du bâtiment qui y répondent. Voir [le programme fonctionnel](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle).
 
 ### Faut-il imposer des solutions ou des performances ?
 

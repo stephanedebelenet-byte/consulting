@@ -46,4 +46,4 @@ Non : on comprend la logique puis on utilise le modèle sur tableur ; l'enjeu es
 
 ## Aller plus loin
 
-Voir [VAN, TRI, délai de retour](/blog/van-tri-delai-de-retour-evaluer-un-projet-de-site), [l'analyse de sensibilité](/blog/business-plan-logistique-l-analyse-de-sensibilite), [la formation P&L pour managers](/blog/formation-p-l-logistique-pour-managers-d-entrepot) et [nos formations](/formation).
+Voir [VAN, TRI, délai de retour](/blog/van-tri-delai-de-retour-evaluer-un-projet-de-site), [l'analyse de sensibilité](/blog/business-plan-logistique-l-analyse-de-sensibilite), [la formation P&L pour managers](/blog/formation-pl-logistique-pour-managers-d-entrepot) et [nos formations](/formation).

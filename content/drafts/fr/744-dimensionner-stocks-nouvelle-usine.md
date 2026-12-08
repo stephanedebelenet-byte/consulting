@@ -36,7 +36,7 @@ description: "Matières, composants, en-cours, produits finis : calculer les sto
 | En-cours | Lots, conteneurs | Zones tampons entre opérations |
 | Produits finis | Palettes | Racks, zone d'expédition |
 
-On convertit chaque stock cible en emplacements, en tenant compte des conditionnements réels, puis en surface selon le système de stockage ; voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur).
+On convertit chaque stock cible en emplacements, en tenant compte des conditionnements réels, puis en surface selon le système de stockage ; voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur).
 
 ## Le lien avec la trésorerie
 

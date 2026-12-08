@@ -1,6 +1,6 @@
 ---
 title: "Localiser un entrepôt : la méthode du centre de gravité"
-slug: "emplacement-plateforme-methode-du-centre-de-gravite"
+slug: "localiser-un-entrepot-la-methode-du-centre-de-gravite"
 date: "2026-12-21"
 author: "Youssef B"
 image: "/images/charts.webp"

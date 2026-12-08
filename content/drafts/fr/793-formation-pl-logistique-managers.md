@@ -1,6 +1,6 @@
 ---
 title: "Formation P&L logistique pour managers d'entrepôt"
-slug: "formation-p-l-logistique-pour-managers-d-entrepot"
+slug: "formation-pl-logistique-pour-managers-d-entrepot"
 date: "2027-04-08"
 author: "Youssef B"
 image: "/images/charts.webp"
@@ -45,4 +45,4 @@ En intra, oui : c'est le format le plus efficace, avec un cas construit sur les 
 
 ## Aller plus loin
 
-Voir [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat), [les OPEX qui dérapent](/blog/opex-d-un-entrepot-les-postes-qui-derapent), [nos formations](/formation) et notre mission [Contrôle de gestion supply chain](/missions/controle-de-gestion-supply-chain).
+Voir [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat), [les OPEX qui dérapent](/blog/opex-d-un-entrepot-les-postes-qui-derapent), [nos formations](/formation) et notre mission [Contrôle de gestion supply chain](/missions/controle-de-gestion-supply-chain).

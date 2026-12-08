@@ -61,4 +61,4 @@ Si elle a été préparée, plusieurs mois de travaux sans arrêt d'activité ; 
 
 ## Aller plus loin
 
-Voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-hauteur) et [le cahier des charges de conception](/blog/cahier-des-charges-de-conception-d-un-entrepot).
+Voir [dimensionner un entrepôt](/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur) et [le cahier des charges de conception](/blog/cahier-des-charges-de-conception-d-un-entrepot).

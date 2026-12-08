@@ -35,7 +35,7 @@ description: "Effectifs, trafic, produits stockés, hauteurs, horaires : les inf
 
 ## Comment préparer
 
-1. Partir de la [note de cadrage](/blog/nouvel-entrepot-12-decisions-avant-le-terrain) et de l'[étude de flux](/blog/etude-de-flux-avant-construction-la-methode).
+1. Partir de la [note de cadrage](/blog/nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain) et de l'[étude de flux](/blog/etude-de-flux-avant-construction-la-methode).
 2. Établir une fiche « données d'exploitation » signée par la direction des opérations.
 3. La remettre à l'architecte et au bureau d'études incendie, et la faire relire par l'assureur.
 4. Conserver cette fiche : elle servira de référence pour toute évolution d'activité.

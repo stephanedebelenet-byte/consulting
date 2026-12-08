@@ -1,6 +1,6 @@
 ---
 title: "P&L d'un entrepôt : construire son compte de résultat"
-slug: "p-l-d-un-entrepot-construire-son-compte-de-resultat"
+slug: "pl-d-un-entrepot-construire-son-compte-de-resultat"
 date: "2027-02-16"
 author: "Youssef B"
 image: "/images/charts.webp"

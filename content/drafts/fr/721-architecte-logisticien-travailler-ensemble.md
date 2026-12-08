@@ -15,7 +15,7 @@ description: "Ce que l'architecte attend du logisticien, ce que le logisticien d
 
 ## Ce que l'architecte attend du logisticien
 
-1. **Un programme chiffré** : surfaces par zone, hauteurs, quais, charges, températures. Voir [le programme fonctionnel](/blog/programme-fonctionnel-entrepot-document-cle).
+1. **Un programme chiffré** : surfaces par zone, hauteurs, quais, charges, températures. Voir [le programme fonctionnel](/blog/programme-fonctionnel-d-un-entrepot-le-document-cle).
 2. **L'implantation des racks et des allées** avant le calage de la trame de poteaux et du plan de joints de dalle.
 3. **Le type d'engins** et leurs contraintes (levée, rayon de giration, planéité).
 4. **Les flux** : où entrent et sortent les camions, les piétons, les déchets, les retours.

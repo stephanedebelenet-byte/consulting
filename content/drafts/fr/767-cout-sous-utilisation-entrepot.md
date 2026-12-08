@@ -54,4 +54,4 @@ Par emplacement et par type d'emplacement, dans le WMS, et non en surface au sol
 
 ## Aller plus loin
 
-Voir [regrouper deux entrepôts en un](/blog/regrouper-deux-entrepots-en-un-le-dossier-de-decision), [l'entrepôt multi-clients](/blog/entrepot-multi-clients-au-maroc-mutualisation-logistique-et), [le P&L d'un entrepôt](/blog/p-l-d-un-entrepot-construire-son-compte-de-resultat) et [l'outil dimensionnement d'entrepôt](/outils/dimensionnement-entrepot).
+Voir [regrouper deux entrepôts en un](/blog/regrouper-deux-entrepots-en-un-le-dossier-de-decision), [l'entrepôt multi-clients](/blog/entrepot-multi-clients-au-maroc-mutualisation-logistique-et), [le P&L d'un entrepôt](/blog/pl-d-un-entrepot-construire-son-compte-de-resultat) et [l'outil dimensionnement d'entrepôt](/outils/dimensionnement-entrepot).

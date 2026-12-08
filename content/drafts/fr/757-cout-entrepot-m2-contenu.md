@@ -1,6 +1,6 @@
 ---
 title: "Coût d'un entrepôt au m² : ce que le chiffre contient"
-slug: "cout-d-un-entrepot-au-m2-ce-que-le-chiffre-contient"
+slug: "cout-d-un-entrepot-au-m-ce-que-le-chiffre-contient"
 date: "2027-02-17"
 author: "Youssef B"
 image: "/images/construction.webp"
