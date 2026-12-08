@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 576 Articles Supply Chain
+## Catalogue Blog — 582 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -715,6 +715,12 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 608 : Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances — https://nextinotech.com/blog/le-calendrier-de-decembre-2026-inventaire-formation-export (version arabe : https://nextinotech.com/ar/blog/608-calendrier-decembre-2026)
 - 609 : Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21 — https://nextinotech.com/blog/ce-que-votre-fournisseur-peut-ou-ne-peut-plus-vous-imposer (version arabe : https://nextinotech.com/ar/blog/609-loi-69-21-ce-que-le-fournisseur-peut-imposer)
 - 610 : Déprécier un stock dormant : méthode et exemple chiffré — https://nextinotech.com/blog/deprecier-un-stock-dormant-methode-et-exemple-chiffre (version arabe : https://nextinotech.com/ar/blog/610-deprecier-stock-dormant)
+- 701 : Nouvel entrepôt : 12 décisions à prendre avant le terrain — https://nextinotech.com/blog/nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain (version arabe : https://nextinotech.com/ar/blog/701-nouvel-entrepot-decisions-avant-terrain)
+- 702 : Programme fonctionnel d'un entrepôt : le document clé — https://nextinotech.com/blog/programme-fonctionnel-d-un-entrepot-le-document-cle (version arabe : https://nextinotech.com/ar/blog/702-programme-fonctionnel-entrepot)
+- 703 : Dimensionner un entrepôt : surfaces, quais et hauteur — https://nextinotech.com/blog/dimensionner-un-entrepot-surfaces-quais-et-hauteur (version arabe : https://nextinotech.com/ar/blog/703-dimensionner-entrepot-surfaces-quais-hauteur)
+- 704 : Choisir un terrain logistique au Maroc : la grille — https://nextinotech.com/blog/choisir-un-terrain-logistique-au-maroc-la-grille (version arabe : https://nextinotech.com/ar/blog/704-choisir-terrain-logistique-grille)
+- 705 : Construire, louer ou clé en main : choisir son entrepôt — https://nextinotech.com/blog/construire-louer-ou-cle-en-main-choisir-son-entrepot (version arabe : https://nextinotech.com/ar/blog/705-construire-louer-cle-en-main-entrepot)
+- 706 : Bail d'entrepôt au Maroc : les clauses à vérifier — https://nextinotech.com/blog/bail-d-entrepot-au-maroc-les-clauses-a-verifier (version arabe : https://nextinotech.com/ar/blog/706-bail-logistique-clauses)
 
 ## Autorisation d'indexation
 

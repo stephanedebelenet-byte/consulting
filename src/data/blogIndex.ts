@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "706-bail-logistique-clauses",
+    "slug": "bail-d-entrepot-au-maroc-les-clauses-a-verifier",
+    "title": "Bail d'entrepôt au Maroc : les clauses à vérifier",
+    "date": "2026-12-08",
+    "author": "Youssef B",
+    "description": "Description technique, durée, loyer, indexation, travaux, entretien, assurance, sortie : les clauses d'un bail d'entrepôt qui protègent l'exploitant.",
+    "image": "/images/office.webp"
+  },
+  {
     "file": "610-deprecier-stock-dormant",
     "slug": "deprecier-un-stock-dormant-methode-et-exemple-chiffre",
     "title": "Déprécier un stock dormant : méthode et exemple chiffré",
@@ -8,6 +17,15 @@ export const BLOG_INDEX = [
     "author": "Youssef B",
     "description": "Un stock qui ne tourne plus doit être déprécié sur des éléments objectifs. La méthode en cinq étapes et un exemple chiffré complet.",
     "image": "/images/analytics.webp"
+  },
+  {
+    "file": "705-construire-louer-cle-en-main-entrepot",
+    "slug": "construire-louer-ou-cle-en-main-choisir-son-entrepot",
+    "title": "Construire, louer ou clé en main : choisir son entrepôt",
+    "date": "2026-12-07",
+    "author": "Youssef B",
+    "description": "Construire en propre, louer un bâtiment existant ou faire construire en clé en main locatif : comparatif des coûts, des risques et de la flexibilité.",
+    "image": "/images/business.webp"
   },
   {
     "file": "609-loi-69-21-ce-que-le-fournisseur-peut-imposer",
@@ -19,6 +37,24 @@ export const BLOG_INDEX = [
     "image": "/images/business.webp"
   },
   {
+    "file": "704-choisir-terrain-logistique-grille",
+    "slug": "choisir-un-terrain-logistique-au-maroc-la-grille",
+    "title": "Choisir un terrain logistique au Maroc : la grille",
+    "date": "2026-12-04",
+    "author": "Youssef B",
+    "description": "Accès, forme de la parcelle, réseaux, urbanisme, main-d'œuvre, coût total : la grille de notation pour comparer des terrains avant de construire un entrepôt.",
+    "image": "/images/construction.webp"
+  },
+  {
+    "file": "703-dimensionner-entrepot-surfaces-quais-hauteur",
+    "slug": "dimensionner-un-entrepot-surfaces-quais-et-hauteur",
+    "title": "Dimensionner un entrepôt : surfaces, quais et hauteur",
+    "date": "2026-12-03",
+    "author": "Youssef B",
+    "description": "Calculer la surface d'un entrepôt à partir des stocks, des flux et des engins : la méthode pas à pas avec un exemple chiffré et les coefficients à appliquer.",
+    "image": "/images/hero-warehouse.webp"
+  },
+  {
     "file": "608-calendrier-decembre-2026",
     "slug": "le-calendrier-de-decembre-2026-inventaire-formation-export",
     "title": "Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances",
@@ -26,6 +62,24 @@ export const BLOG_INDEX = [
     "author": "Youssef B",
     "description": "Décembre 2026 concentre les échéances : inventaire, dossiers CSF, EUDR, loi de finances 2027, budgets. Ce qu'il faut faire semaine par semaine.",
     "image": "/images/charts.webp"
+  },
+  {
+    "file": "702-programme-fonctionnel-entrepot",
+    "slug": "programme-fonctionnel-d-un-entrepot-le-document-cle",
+    "title": "Programme fonctionnel d'un entrepôt : le document clé",
+    "date": "2026-12-02",
+    "author": "Youssef B",
+    "description": "Le programme fonctionnel traduit les besoins logistiques en surfaces, hauteurs, quais et contraintes pour l'architecte. Contenu, structure et pièges.",
+    "image": "/images/construction.webp"
+  },
+  {
+    "file": "701-nouvel-entrepot-decisions-avant-terrain",
+    "slug": "nouvel-entrepot-12-decisions-a-prendre-avant-le-terrain",
+    "title": "Nouvel entrepôt : 12 décisions à prendre avant le terrain",
+    "date": "2026-12-01",
+    "author": "Youssef B",
+    "description": "Volumes, horizon, niveau de service, automatisation, budget : les 12 décisions qui fixent un projet d'entrepôt avant de chercher un terrain.",
+    "image": "/images/hero-warehouse.webp"
   },
   {
     "file": "607-eudr-deforestation-clients-europeens",

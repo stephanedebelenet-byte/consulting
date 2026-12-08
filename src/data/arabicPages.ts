@@ -61,6 +61,12 @@ export const arabicArticles = [
   { file: '608-calendrier-decembre-2026', title: 'Le calendrier de décembre 2026 : inventaire, formation, export, loi de finances' },
   { file: '609-loi-69-21-ce-que-le-fournisseur-peut-imposer', title: 'Ce que votre fournisseur peut (ou ne peut plus) vous imposer depuis la loi 69-21' },
   { file: '610-deprecier-stock-dormant', title: 'Déprécier un stock dormant : méthode et exemple chiffré' },
+  { file: '701-nouvel-entrepot-decisions-avant-terrain', title: 'Nouvel entrepôt : 12 décisions à prendre avant le terrain' },
+  { file: '702-programme-fonctionnel-entrepot', title: 'Programme fonctionnel d\'un entrepôt : le document clé' },
+  { file: '703-dimensionner-entrepot-surfaces-quais-hauteur', title: 'Dimensionner un entrepôt : surfaces, quais et hauteur' },
+  { file: '704-choisir-terrain-logistique-grille', title: 'Choisir un terrain logistique au Maroc : la grille' },
+  { file: '705-construire-louer-cle-en-main-entrepot', title: 'Construire, louer ou clé en main : choisir son entrepôt' },
+  { file: '706-bail-logistique-clauses', title: 'Bail d\'entrepôt au Maroc : les clauses à vérifier' },
 ]
 
 export const arabicPages = [

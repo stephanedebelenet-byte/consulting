@@ -610,4 +610,10 @@ export const BLOG_FILES: string[] = [
     '608-calendrier-decembre-2026',
     '609-loi-69-21-ce-que-le-fournisseur-peut-imposer',
     '610-deprecier-stock-dormant',
+    '701-nouvel-entrepot-decisions-avant-terrain',
+    '702-programme-fonctionnel-entrepot',
+    '703-dimensionner-entrepot-surfaces-quais-hauteur',
+    '704-choisir-terrain-logistique-grille',
+    '705-construire-louer-cle-en-main-entrepot',
+    '706-bail-logistique-clauses',
 ]
