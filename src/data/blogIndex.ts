@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "611-exporter-europe-7-reglements",
+    "slug": "exporter-vers-l-europe-les-7-reglements-qui-touchent-les",
+    "title": "Exporter vers l'Europe : les 7 règlements qui touchent les fournisseurs marocains",
+    "date": "2026-12-09",
+    "author": "Youssef B",
+    "description": "Déforestation, emballages, carbone, travail forcé, batteries, CSRD, vigilance : ce que chaque texte européen demande à un fournisseur marocain.",
+    "image": "/images/transport.webp"
+  },
+  {
+    "file": "707-etude-de-flux-avant-construction",
+    "slug": "etude-de-flux-avant-construction-la-methode",
+    "title": "Étude de flux avant construction : la méthode",
+    "date": "2026-12-09",
+    "author": "Youssef B",
+    "description": "Quelles données extraire, comment les nettoyer et quels indicateurs calculer pour qu'une étude de flux serve vraiment à concevoir un entrepôt ou une usine.",
+    "image": "/images/analytics.webp"
+  },
+  {
     "file": "706-bail-logistique-clauses",
     "slug": "bail-d-entrepot-au-maroc-les-clauses-a-verifier",
     "title": "Bail d'entrepôt au Maroc : les clauses à vérifier",

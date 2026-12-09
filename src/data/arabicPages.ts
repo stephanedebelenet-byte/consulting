@@ -67,6 +67,8 @@ export const arabicArticles = [
   { file: '704-choisir-terrain-logistique-grille', title: 'Choisir un terrain logistique au Maroc : la grille' },
   { file: '705-construire-louer-cle-en-main-entrepot', title: 'Construire, louer ou clé en main : choisir son entrepôt' },
   { file: '706-bail-logistique-clauses', title: 'Bail d\'entrepôt au Maroc : les clauses à vérifier' },
+  { file: '611-exporter-europe-7-reglements', title: 'Exporter vers l\'Europe : les 7 règlements qui touchent les fournisseurs marocains' },
+  { file: '707-etude-de-flux-avant-construction', title: 'Étude de flux avant construction : la méthode' },
 ]
 
 export const arabicPages = [

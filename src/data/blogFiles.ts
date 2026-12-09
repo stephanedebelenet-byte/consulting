@@ -616,4 +616,6 @@ export const BLOG_FILES: string[] = [
     '704-choisir-terrain-logistique-grille',
     '705-construire-louer-cle-en-main-entrepot',
     '706-bail-logistique-clauses',
+    '611-exporter-europe-7-reglements',
+    '707-etude-de-flux-avant-construction',
 ]
