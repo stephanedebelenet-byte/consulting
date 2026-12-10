@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 584 Articles Supply Chain
+## Catalogue Blog — 585 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -723,6 +723,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 706 : Bail d'entrepôt au Maroc : les clauses à vérifier — https://nextinotech.com/blog/bail-d-entrepot-au-maroc-les-clauses-a-verifier (version arabe : https://nextinotech.com/ar/blog/706-bail-logistique-clauses)
 - 611 : Exporter vers l'Europe : les 7 règlements qui touchent les fournisseurs marocains — https://nextinotech.com/blog/exporter-vers-l-europe-les-7-reglements-qui-touchent-les (version arabe : https://nextinotech.com/ar/blog/611-exporter-europe-7-reglements)
 - 707 : Étude de flux avant construction : la méthode — https://nextinotech.com/blog/etude-de-flux-avant-construction-la-methode (version arabe : https://nextinotech.com/ar/blog/707-etude-de-flux-avant-construction)
+- 708 : Nombre de quais de chargement : le calcul — https://nextinotech.com/blog/nombre-de-quais-de-chargement-le-calcul (version arabe : https://nextinotech.com/ar/blog/708-nombre-quais-chargement-calcul)
 
 ## Autorisation d'indexation
 

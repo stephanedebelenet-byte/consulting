@@ -69,6 +69,7 @@ export const arabicArticles = [
   { file: '706-bail-logistique-clauses', title: 'Bail d\'entrepôt au Maroc : les clauses à vérifier' },
   { file: '611-exporter-europe-7-reglements', title: 'Exporter vers l\'Europe : les 7 règlements qui touchent les fournisseurs marocains' },
   { file: '707-etude-de-flux-avant-construction', title: 'Étude de flux avant construction : la méthode' },
+  { file: '708-nombre-quais-chargement-calcul', title: 'Nombre de quais de chargement : le calcul' },
 ]
 
 export const arabicPages = [

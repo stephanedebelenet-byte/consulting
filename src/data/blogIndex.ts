@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "708-nombre-quais-chargement-calcul",
+    "slug": "nombre-de-quais-de-chargement-le-calcul",
+    "title": "Nombre de quais de chargement : le calcul",
+    "date": "2026-12-10",
+    "author": "Youssef B",
+    "description": "Calculer le nombre de quais d'un entrepôt à partir des camions à l'heure de pointe et du temps d'occupation : formule, exemple chiffré et erreurs fréquentes.",
+    "image": "/images/transport.webp"
+  },
+  {
     "file": "611-exporter-europe-7-reglements",
     "slug": "exporter-vers-l-europe-les-7-reglements-qui-touchent-les",
     "title": "Exporter vers l'Europe : les 7 règlements qui touchent les fournisseurs marocains",

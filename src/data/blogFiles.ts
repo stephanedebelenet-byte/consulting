@@ -618,4 +618,5 @@ export const BLOG_FILES: string[] = [
     '706-bail-logistique-clauses',
     '611-exporter-europe-7-reglements',
     '707-etude-de-flux-avant-construction',
+    '708-nombre-quais-chargement-calcul',
 ]
