@@ -70,6 +70,8 @@ export const arabicArticles = [
   { file: '611-exporter-europe-7-reglements', title: 'Exporter vers l\'Europe : les 7 règlements qui touchent les fournisseurs marocains' },
   { file: '707-etude-de-flux-avant-construction', title: 'Étude de flux avant construction : la méthode' },
   { file: '708-nombre-quais-chargement-calcul', title: 'Nombre de quais de chargement : le calcul' },
+  { file: '612-facturation-electronique-service-achats', title: 'Facturation électronique : ce qui change pour le service achats' },
+  { file: '709-hauteur-sous-poutre-entrepot', title: 'Hauteur sous poutre : combien de mètres faut-il ?' },
 ]
 
 export const arabicPages = [

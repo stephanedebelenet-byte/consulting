@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 585 Articles Supply Chain
+## Catalogue Blog — 587 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -724,6 +724,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 611 : Exporter vers l'Europe : les 7 règlements qui touchent les fournisseurs marocains — https://nextinotech.com/blog/exporter-vers-l-europe-les-7-reglements-qui-touchent-les (version arabe : https://nextinotech.com/ar/blog/611-exporter-europe-7-reglements)
 - 707 : Étude de flux avant construction : la méthode — https://nextinotech.com/blog/etude-de-flux-avant-construction-la-methode (version arabe : https://nextinotech.com/ar/blog/707-etude-de-flux-avant-construction)
 - 708 : Nombre de quais de chargement : le calcul — https://nextinotech.com/blog/nombre-de-quais-de-chargement-le-calcul (version arabe : https://nextinotech.com/ar/blog/708-nombre-quais-chargement-calcul)
+- 612 : Facturation électronique : ce qui change pour le service achats — https://nextinotech.com/blog/facturation-electronique-ce-qui-change-pour-le-service (version arabe : https://nextinotech.com/ar/blog/612-facturation-electronique-service-achats)
+- 709 : Hauteur sous poutre : combien de mètres faut-il ? — https://nextinotech.com/blog/hauteur-sous-poutre-combien-de-metres-faut-il (version arabe : https://nextinotech.com/ar/blog/709-hauteur-sous-poutre-entrepot)
 
 ## Autorisation d'indexation
 

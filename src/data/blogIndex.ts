@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "612-facturation-electronique-service-achats",
+    "slug": "facturation-electronique-ce-qui-change-pour-le-service",
+    "title": "Facturation électronique : ce qui change pour le service achats",
+    "date": "2026-12-11",
+    "author": "Youssef B",
+    "description": "La facture électronique arrive au Maroc par étapes. Ce qu'elle change pour les achats : commande, réception, fichier fournisseurs, rapprochement.",
+    "image": "/images/office.webp"
+  },
+  {
+    "file": "709-hauteur-sous-poutre-entrepot",
+    "slug": "hauteur-sous-poutre-combien-de-metres-faut-il",
+    "title": "Hauteur sous poutre : combien de mètres faut-il ?",
+    "date": "2026-12-11",
+    "author": "Youssef B",
+    "description": "Calculer la hauteur libre utile d'un entrepôt selon les palettes, les racks, les chariots et la protection incendie, et arbitrer entre hauteur et surface.",
+    "image": "/images/hero-warehouse.webp"
+  },
+  {
     "file": "708-nombre-quais-chargement-calcul",
     "slug": "nombre-de-quais-de-chargement-le-calcul",
     "title": "Nombre de quais de chargement : le calcul",
