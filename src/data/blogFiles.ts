@@ -621,4 +621,6 @@ export const BLOG_FILES: string[] = [
     '708-nombre-quais-chargement-calcul',
     '612-facturation-electronique-service-achats',
     '709-hauteur-sous-poutre-entrepot',
+    '613-tresorerie-stocks-calcul',
+    '710-cour-manoeuvre-circulation-poids-lourds',
 ]

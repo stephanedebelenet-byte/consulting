@@ -72,6 +72,8 @@ export const arabicArticles = [
   { file: '708-nombre-quais-chargement-calcul', title: 'Nombre de quais de chargement : le calcul' },
   { file: '612-facturation-electronique-service-achats', title: 'Facturation électronique : ce qui change pour le service achats' },
   { file: '709-hauteur-sous-poutre-entrepot', title: 'Hauteur sous poutre : combien de mètres faut-il ?' },
+  { file: '613-tresorerie-stocks-calcul', title: 'Combien de trésorerie dort dans vos stocks ? Le calcul en 30 minutes' },
+  { file: '710-cour-manoeuvre-circulation-poids-lourds', title: 'Cour de manoeuvre et circulation poids lourds : règles' },
 ]
 
 export const arabicPages = [

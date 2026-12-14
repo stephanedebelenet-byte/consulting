@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "613-tresorerie-stocks-calcul",
+    "slug": "combien-de-tresorerie-dort-dans-vos-stocks-le-calcul-en-30",
+    "title": "Combien de trésorerie dort dans vos stocks ? Le calcul en 30 minutes",
+    "date": "2026-12-14",
+    "author": "Youssef B",
+    "description": "Trois chiffres de la comptabilité suffisent pour savoir combien de trésorerie vos stocks immobilisent et combien ils coûtent par an. Le calcul pas à pas.",
+    "image": "/images/charts.webp"
+  },
+  {
+    "file": "710-cour-manoeuvre-circulation-poids-lourds",
+    "slug": "cour-de-manoeuvre-et-circulation-poids-lourds-regles",
+    "title": "Cour de manoeuvre et circulation poids lourds : règles",
+    "date": "2026-12-14",
+    "author": "Youssef B",
+    "description": "Profondeur de cour, sens de circulation, séparation piétons et véhicules, parking d'attente, poste de garde : concevoir les extérieurs d'un site logistique.",
+    "image": "/images/transport.webp"
+  },
+  {
     "file": "612-facturation-electronique-service-achats",
     "slug": "facturation-electronique-ce-qui-change-pour-le-service",
     "title": "Facturation électronique : ce qui change pour le service achats",
