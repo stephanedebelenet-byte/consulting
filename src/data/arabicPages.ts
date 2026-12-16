@@ -74,6 +74,9 @@ export const arabicArticles = [
   { file: '709-hauteur-sous-poutre-entrepot', title: 'Hauteur sous poutre : combien de mètres faut-il ?' },
   { file: '613-tresorerie-stocks-calcul', title: 'Combien de trésorerie dort dans vos stocks ? Le calcul en 30 minutes' },
   { file: '710-cour-manoeuvre-circulation-poids-lourds', title: 'Cour de manoeuvre et circulation poids lourds : règles' },
+  { file: '711-amo-logistique-maitrise-ouvrage-entrepot', title: 'AMO logistique : son rôle dans un projet d\'entrepôt' },
+  { file: '614-inventaire-commissaire-aux-comptes', title: 'Le jour de l\'inventaire : ce que regarde le commissaire aux comptes' },
+  { file: '712-planning-projet-entrepot-ouverture', title: 'Planning d\'un projet d\'entrepôt : de l\'idée à l\'ouverture' },
 ]
 
 export const arabicPages = [

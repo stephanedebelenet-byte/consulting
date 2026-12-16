@@ -623,4 +623,7 @@ export const BLOG_FILES: string[] = [
     '709-hauteur-sous-poutre-entrepot',
     '613-tresorerie-stocks-calcul',
     '710-cour-manoeuvre-circulation-poids-lourds',
+    '711-amo-logistique-maitrise-ouvrage-entrepot',
+    '614-inventaire-commissaire-aux-comptes',
+    '712-planning-projet-entrepot-ouverture',
 ]

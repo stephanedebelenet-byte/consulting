@@ -1,6 +1,33 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "614-inventaire-commissaire-aux-comptes",
+    "slug": "le-jour-de-l-inventaire-ce-que-regarde-le-commissaire-aux",
+    "title": "Le jour de l'inventaire : ce que regarde le commissaire aux comptes",
+    "date": "2026-12-16",
+    "author": "Youssef B",
+    "description": "Le commissaire aux comptes observe l'inventaire pour vérifier une méthode, pas pour compter. Ses cinq points de contrôle et ses questions.",
+    "image": "/images/office.webp"
+  },
+  {
+    "file": "712-planning-projet-entrepot-ouverture",
+    "slug": "planning-d-un-projet-d-entrepot-de-l-idee-a-l-ouverture",
+    "title": "Planning d'un projet d'entrepôt : de l'idée à l'ouverture",
+    "date": "2026-12-16",
+    "author": "Youssef B",
+    "description": "Cadrage, programme, conception, autorisations, travaux, équipements, démarrage : les étapes d'un projet d'entrepôt, leurs durées types et le chemin critique.",
+    "image": "/images/construction.webp"
+  },
+  {
+    "file": "711-amo-logistique-maitrise-ouvrage-entrepot",
+    "slug": "amo-logistique-son-role-dans-un-projet-d-entrepot",
+    "title": "AMO logistique : son rôle dans un projet d'entrepôt",
+    "date": "2026-12-15",
+    "author": "Youssef B",
+    "description": "L'AMO logistique défend les besoins de l'exploitation face à l'architecte et aux entreprises : missions, livrables et moment d'intervention.",
+    "image": "/images/conseil.webp"
+  },
+  {
     "file": "613-tresorerie-stocks-calcul",
     "slug": "combien-de-tresorerie-dort-dans-vos-stocks-le-calcul-en-30",
     "title": "Combien de trésorerie dort dans vos stocks ? Le calcul en 30 minutes",
