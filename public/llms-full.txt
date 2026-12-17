@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 592 Articles Supply Chain
+## Catalogue Blog — 593 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -731,6 +731,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 711 : AMO logistique : son rôle dans un projet d'entrepôt — https://nextinotech.com/blog/amo-logistique-son-role-dans-un-projet-d-entrepot (version arabe : https://nextinotech.com/ar/blog/711-amo-logistique-maitrise-ouvrage-entrepot)
 - 614 : Le jour de l'inventaire : ce que regarde le commissaire aux comptes — https://nextinotech.com/blog/le-jour-de-l-inventaire-ce-que-regarde-le-commissaire-aux (version arabe : https://nextinotech.com/ar/blog/614-inventaire-commissaire-aux-comptes)
 - 712 : Planning d'un projet d'entrepôt : de l'idée à l'ouverture — https://nextinotech.com/blog/planning-d-un-projet-d-entrepot-de-l-idee-a-l-ouverture (version arabe : https://nextinotech.com/ar/blog/712-planning-projet-entrepot-ouverture)
+- 713 : Cahier des charges de conception d'un entrepôt — https://nextinotech.com/blog/cahier-des-charges-de-conception-d-un-entrepot (version arabe : https://nextinotech.com/ar/blog/713-cahier-des-charges-conception-entrepot)
 
 ## Autorisation d'indexation
 

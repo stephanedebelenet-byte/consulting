@@ -77,6 +77,7 @@ export const arabicArticles = [
   { file: '711-amo-logistique-maitrise-ouvrage-entrepot', title: 'AMO logistique : son rôle dans un projet d\'entrepôt' },
   { file: '614-inventaire-commissaire-aux-comptes', title: 'Le jour de l\'inventaire : ce que regarde le commissaire aux comptes' },
   { file: '712-planning-projet-entrepot-ouverture', title: 'Planning d\'un projet d\'entrepôt : de l\'idée à l\'ouverture' },
+  { file: '713-cahier-des-charges-conception-entrepot', title: 'Cahier des charges de conception d\'un entrepôt' },
 ]
 
 export const arabicPages = [

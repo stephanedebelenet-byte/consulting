@@ -626,4 +626,5 @@ export const BLOG_FILES: string[] = [
     '711-amo-logistique-maitrise-ouvrage-entrepot',
     '614-inventaire-commissaire-aux-comptes',
     '712-planning-projet-entrepot-ouverture',
+    '713-cahier-des-charges-conception-entrepot',
 ]

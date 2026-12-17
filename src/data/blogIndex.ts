@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "713-cahier-des-charges-conception-entrepot",
+    "slug": "cahier-des-charges-de-conception-d-un-entrepot",
+    "title": "Cahier des charges de conception d'un entrepôt",
+    "date": "2026-12-17",
+    "author": "Youssef B",
+    "description": "Les spécifications techniques qu'un exploitant doit imposer à l'architecte ou au promoteur : dalle, structure, quais, incendie, énergie, réseaux, sûreté.",
+    "image": "/images/construction.webp"
+  },
+  {
     "file": "614-inventaire-commissaire-aux-comptes",
     "slug": "le-jour-de-l-inventaire-ce-que-regarde-le-commissaire-aux",
     "title": "Le jour de l'inventaire : ce que regarde le commissaire aux comptes",
