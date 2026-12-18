@@ -78,6 +78,8 @@ export const arabicArticles = [
   { file: '614-inventaire-commissaire-aux-comptes', title: 'Le jour de l\'inventaire : ce que regarde le commissaire aux comptes' },
   { file: '712-planning-projet-entrepot-ouverture', title: 'Planning d\'un projet d\'entrepôt : de l\'idée à l\'ouverture' },
   { file: '713-cahier-des-charges-conception-entrepot', title: 'Cahier des charges de conception d\'un entrepôt' },
+  { file: '615-ppwr-emballages-vendus-en-europe', title: 'Emballages vendus en Europe : ce que change le règlement PPWR' },
+  { file: '714-entrepot-evolutif-prevoir-extension', title: 'Entrepôt évolutif : prévoir l\'extension dès le départ' },
 ]
 
 export const arabicPages = [

@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "615-ppwr-emballages-vendus-en-europe",
+    "slug": "emballages-vendus-en-europe-ce-que-change-le-reglement-ppwr",
+    "title": "Emballages vendus en Europe : ce que change le règlement PPWR",
+    "date": "2026-12-18",
+    "author": "Youssef B",
+    "description": "Le règlement européen sur les emballages s'applique depuis le 12 août 2026. Ce que vos clients européens exigent désormais sur vos emballages export.",
+    "image": "/images/agro.webp"
+  },
+  {
+    "file": "714-entrepot-evolutif-prevoir-extension",
+    "slug": "entrepot-evolutif-prevoir-l-extension-des-le-depart",
+    "title": "Entrepôt évolutif : prévoir l'extension dès le départ",
+    "date": "2026-12-18",
+    "author": "Youssef B",
+    "description": "Réserve foncière, sens d'extension, réseaux surdimensionnés, structure et dalle prêtes : comment concevoir un entrepôt qui s'agrandit sans arrêter l'activité.",
+    "image": "/images/hero-warehouse.webp"
+  },
+  {
     "file": "713-cahier-des-charges-conception-entrepot",
     "slug": "cahier-des-charges-de-conception-d-un-entrepot",
     "title": "Cahier des charges de conception d'un entrepôt",

@@ -627,4 +627,6 @@ export const BLOG_FILES: string[] = [
     '614-inventaire-commissaire-aux-comptes',
     '712-planning-projet-entrepot-ouverture',
     '713-cahier-des-charges-conception-entrepot',
+    '615-ppwr-emballages-vendus-en-europe',
+    '714-entrepot-evolutif-prevoir-extension',
 ]
