@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "616-declaration-delais-de-paiement-pas-a-pas",
+    "slug": "declaration-des-delais-de-paiement-la-preparer-pas-a-pas",
+    "title": "Déclaration des délais de paiement : la préparer pas à pas",
+    "date": "2026-12-21",
+    "author": "Youssef B",
+    "description": "Préparer la déclaration des délais de paiement sans y passer une semaine : extraction, contrôles, calcul des retards, état des impayés.",
+    "image": "/images/analytics.webp"
+  },
+  {
+    "file": "715-emplacement-plateforme-centre-de-gravite",
+    "slug": "localiser-un-entrepot-la-methode-du-centre-de-gravite",
+    "title": "Localiser un entrepôt : la méthode du centre de gravité",
+    "date": "2026-12-21",
+    "author": "Youssef B",
+    "description": "Calculer le centre de gravité des flux pour localiser un entrepôt, puis le corriger par le coût réel du transport, les délais et les contraintes du terrain.",
+    "image": "/images/charts.webp"
+  },
+  {
     "file": "615-ppwr-emballages-vendus-en-europe",
     "slug": "emballages-vendus-en-europe-ce-que-change-le-reglement-ppwr",
     "title": "Emballages vendus en Europe : ce que change le règlement PPWR",

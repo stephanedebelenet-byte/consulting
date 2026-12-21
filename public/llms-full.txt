@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 595 Articles Supply Chain
+## Catalogue Blog — 597 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -734,6 +734,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 713 : Cahier des charges de conception d'un entrepôt — https://nextinotech.com/blog/cahier-des-charges-de-conception-d-un-entrepot (version arabe : https://nextinotech.com/ar/blog/713-cahier-des-charges-conception-entrepot)
 - 615 : Emballages vendus en Europe : ce que change le règlement PPWR — https://nextinotech.com/blog/emballages-vendus-en-europe-ce-que-change-le-reglement-ppwr (version arabe : https://nextinotech.com/ar/blog/615-ppwr-emballages-vendus-en-europe)
 - 714 : Entrepôt évolutif : prévoir l'extension dès le départ — https://nextinotech.com/blog/entrepot-evolutif-prevoir-l-extension-des-le-depart (version arabe : https://nextinotech.com/ar/blog/714-entrepot-evolutif-prevoir-extension)
+- 616 : Déclaration des délais de paiement : la préparer pas à pas — https://nextinotech.com/blog/declaration-des-delais-de-paiement-la-preparer-pas-a-pas (version arabe : https://nextinotech.com/ar/blog/616-declaration-delais-de-paiement-pas-a-pas)
+- 715 : Localiser un entrepôt : la méthode du centre de gravité — https://nextinotech.com/blog/localiser-un-entrepot-la-methode-du-centre-de-gravite (version arabe : https://nextinotech.com/ar/blog/715-emplacement-plateforme-centre-de-gravite)
 
 ## Autorisation d'indexation
 

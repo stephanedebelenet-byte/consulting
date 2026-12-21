@@ -629,4 +629,6 @@ export const BLOG_FILES: string[] = [
     '713-cahier-des-charges-conception-entrepot',
     '615-ppwr-emballages-vendus-en-europe',
     '714-entrepot-evolutif-prevoir-extension',
+    '616-declaration-delais-de-paiement-pas-a-pas',
+    '715-emplacement-plateforme-centre-de-gravite',
 ]

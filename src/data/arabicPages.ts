@@ -80,6 +80,8 @@ export const arabicArticles = [
   { file: '713-cahier-des-charges-conception-entrepot', title: 'Cahier des charges de conception d\'un entrepôt' },
   { file: '615-ppwr-emballages-vendus-en-europe', title: 'Emballages vendus en Europe : ce que change le règlement PPWR' },
   { file: '714-entrepot-evolutif-prevoir-extension', title: 'Entrepôt évolutif : prévoir l\'extension dès le départ' },
+  { file: '616-declaration-delais-de-paiement-pas-a-pas', title: 'Déclaration des délais de paiement : la préparer pas à pas' },
+  { file: '715-emplacement-plateforme-centre-de-gravite', title: 'Localiser un entrepôt : la méthode du centre de gravité' },
 ]
 
 export const arabicPages = [
