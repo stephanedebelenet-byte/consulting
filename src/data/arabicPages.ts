@@ -82,6 +82,7 @@ export const arabicArticles = [
   { file: '714-entrepot-evolutif-prevoir-extension', title: 'Entrepôt évolutif : prévoir l\'extension dès le départ' },
   { file: '616-declaration-delais-de-paiement-pas-a-pas', title: 'Déclaration des délais de paiement : la préparer pas à pas' },
   { file: '715-emplacement-plateforme-centre-de-gravite', title: 'Localiser un entrepôt : la méthode du centre de gravité' },
+  { file: '716-regrouper-deux-entrepots-en-un', title: 'Regrouper deux entrepôts en un : le dossier de décision' },
 ]
 
 export const arabicPages = [

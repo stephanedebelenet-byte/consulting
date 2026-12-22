@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "716-regrouper-deux-entrepots-en-un",
+    "slug": "regrouper-deux-entrepots-en-un-le-dossier-de-decision",
+    "title": "Regrouper deux entrepôts en un : le dossier de décision",
+    "date": "2026-12-22",
+    "author": "Youssef B",
+    "description": "Regrouper deux sites logistiques réduit stocks et coûts fixes mais allonge certaines livraisons. Les gains, les coûts cachés et le calcul pour décider.",
+    "image": "/images/business.webp"
+  },
+  {
     "file": "616-declaration-delais-de-paiement-pas-a-pas",
     "slug": "declaration-des-delais-de-paiement-la-preparer-pas-a-pas",
     "title": "Déclaration des délais de paiement : la préparer pas à pas",

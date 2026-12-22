@@ -631,4 +631,5 @@ export const BLOG_FILES: string[] = [
     '714-entrepot-evolutif-prevoir-extension',
     '616-declaration-delais-de-paiement-pas-a-pas',
     '715-emplacement-plateforme-centre-de-gravite',
+    '716-regrouper-deux-entrepots-en-un',
 ]
