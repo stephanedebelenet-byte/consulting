@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 598 Articles Supply Chain
+## Catalogue Blog — 600 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -737,6 +737,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 616 : Déclaration des délais de paiement : la préparer pas à pas — https://nextinotech.com/blog/declaration-des-delais-de-paiement-la-preparer-pas-a-pas (version arabe : https://nextinotech.com/ar/blog/616-declaration-delais-de-paiement-pas-a-pas)
 - 715 : Localiser un entrepôt : la méthode du centre de gravité — https://nextinotech.com/blog/localiser-un-entrepot-la-methode-du-centre-de-gravite (version arabe : https://nextinotech.com/ar/blog/715-emplacement-plateforme-centre-de-gravite)
 - 716 : Regrouper deux entrepôts en un : le dossier de décision — https://nextinotech.com/blog/regrouper-deux-entrepots-en-un-le-dossier-de-decision (version arabe : https://nextinotech.com/ar/blog/716-regrouper-deux-entrepots-en-un)
+- 617 : Combien coûte un retard de paiement ? Le calcul de l'amende — https://nextinotech.com/blog/combien-coute-un-retard-de-paiement-le-calcul-de-l-amende (version arabe : https://nextinotech.com/ar/blog/617-amende-retard-de-paiement-calcul)
+- 717 : Plateforme régionale : quand ouvrir un second site ? — https://nextinotech.com/blog/plateforme-regionale-quand-ouvrir-un-second-site (version arabe : https://nextinotech.com/ar/blog/717-plateforme-regionale-second-site)
 
 ## Autorisation d'indexation
 

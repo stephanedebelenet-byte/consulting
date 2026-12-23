@@ -632,4 +632,6 @@ export const BLOG_FILES: string[] = [
     '616-declaration-delais-de-paiement-pas-a-pas',
     '715-emplacement-plateforme-centre-de-gravite',
     '716-regrouper-deux-entrepots-en-un',
+    '617-amende-retard-de-paiement-calcul',
+    '717-plateforme-regionale-second-site',
 ]

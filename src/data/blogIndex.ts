@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "617-amende-retard-de-paiement-calcul",
+    "slug": "combien-coute-un-retard-de-paiement-le-calcul-de-l-amende",
+    "title": "Combien coûte un retard de paiement ? Le calcul de l'amende",
+    "date": "2026-12-23",
+    "author": "Youssef B",
+    "description": "L'amende pour retard de paiement est indexée sur le taux directeur de Bank Al-Maghrib, majorée chaque mois. Le mode de calcul et des exemples chiffrés.",
+    "image": "/images/charts.webp"
+  },
+  {
+    "file": "717-plateforme-regionale-second-site",
+    "slug": "plateforme-regionale-quand-ouvrir-un-second-site",
+    "title": "Plateforme régionale : quand ouvrir un second site ?",
+    "date": "2026-12-23",
+    "author": "Youssef B",
+    "description": "Délais clients, coût du transport, volumes régionaux, stock supplémentaire : les signaux et le calcul pour décider d'ouvrir une plateforme régionale.",
+    "image": "/images/transport.webp"
+  },
+  {
     "file": "716-regrouper-deux-entrepots-en-un",
     "slug": "regrouper-deux-entrepots-en-un-le-dossier-de-decision",
     "title": "Regrouper deux entrepôts en un : le dossier de décision",

@@ -83,6 +83,8 @@ export const arabicArticles = [
   { file: '616-declaration-delais-de-paiement-pas-a-pas', title: 'Déclaration des délais de paiement : la préparer pas à pas' },
   { file: '715-emplacement-plateforme-centre-de-gravite', title: 'Localiser un entrepôt : la méthode du centre de gravité' },
   { file: '716-regrouper-deux-entrepots-en-un', title: 'Regrouper deux entrepôts en un : le dossier de décision' },
+  { file: '617-amende-retard-de-paiement-calcul', title: 'Combien coûte un retard de paiement ? Le calcul de l\'amende' },
+  { file: '717-plateforme-regionale-second-site', title: 'Plateforme régionale : quand ouvrir un second site ?' },
 ]
 
 export const arabicPages = [
