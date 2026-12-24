@@ -85,6 +85,7 @@ export const arabicArticles = [
   { file: '716-regrouper-deux-entrepots-en-un', title: 'Regrouper deux entrepôts en un : le dossier de décision' },
   { file: '617-amende-retard-de-paiement-calcul', title: 'Combien coûte un retard de paiement ? Le calcul de l\'amende' },
   { file: '717-plateforme-regionale-second-site', title: 'Plateforme régionale : quand ouvrir un second site ?' },
+  { file: '718-concevoir-hub-cross-dock', title: 'Concevoir un hub de cross-dock : le site de transit' },
 ]
 
 export const arabicPages = [

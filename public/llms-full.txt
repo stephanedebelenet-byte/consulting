@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 600 Articles Supply Chain
+## Catalogue Blog — 601 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -739,6 +739,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 716 : Regrouper deux entrepôts en un : le dossier de décision — https://nextinotech.com/blog/regrouper-deux-entrepots-en-un-le-dossier-de-decision (version arabe : https://nextinotech.com/ar/blog/716-regrouper-deux-entrepots-en-un)
 - 617 : Combien coûte un retard de paiement ? Le calcul de l'amende — https://nextinotech.com/blog/combien-coute-un-retard-de-paiement-le-calcul-de-l-amende (version arabe : https://nextinotech.com/ar/blog/617-amende-retard-de-paiement-calcul)
 - 717 : Plateforme régionale : quand ouvrir un second site ? — https://nextinotech.com/blog/plateforme-regionale-quand-ouvrir-un-second-site (version arabe : https://nextinotech.com/ar/blog/717-plateforme-regionale-second-site)
+- 718 : Concevoir un hub de cross-dock : le site de transit — https://nextinotech.com/blog/concevoir-un-hub-de-cross-dock-le-site-de-transit (version arabe : https://nextinotech.com/ar/blog/718-concevoir-hub-cross-dock)
 
 ## Autorisation d'indexation
 

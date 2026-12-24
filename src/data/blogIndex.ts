@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "718-concevoir-hub-cross-dock",
+    "slug": "concevoir-un-hub-de-cross-dock-le-site-de-transit",
+    "title": "Concevoir un hub de cross-dock : le site de transit",
+    "date": "2026-12-24",
+    "author": "Youssef B",
+    "description": "Bâtiment étroit et long, quais sur deux façades, zones de tri au sol, synchronisation des arrivées : les règles de conception d'une plateforme de cross-dock.",
+    "image": "/images/transport.webp"
+  },
+  {
     "file": "617-amende-retard-de-paiement-calcul",
     "slug": "combien-coute-un-retard-de-paiement-le-calcul-de-l-amende",
     "title": "Combien coûte un retard de paiement ? Le calcul de l'amende",

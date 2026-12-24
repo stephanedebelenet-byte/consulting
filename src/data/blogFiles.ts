@@ -634,4 +634,5 @@ export const BLOG_FILES: string[] = [
     '716-regrouper-deux-entrepots-en-un',
     '617-amende-retard-de-paiement-calcul',
     '717-plateforme-regionale-second-site',
+    '718-concevoir-hub-cross-dock',
 ]
