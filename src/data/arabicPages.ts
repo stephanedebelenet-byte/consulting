@@ -86,6 +86,8 @@ export const arabicArticles = [
   { file: '617-amende-retard-de-paiement-calcul', title: 'Combien coûte un retard de paiement ? Le calcul de l\'amende' },
   { file: '717-plateforme-regionale-second-site', title: 'Plateforme régionale : quand ouvrir un second site ?' },
   { file: '718-concevoir-hub-cross-dock', title: 'Concevoir un hub de cross-dock : le site de transit' },
+  { file: '618-calendrier-premier-trimestre-2027', title: 'Le calendrier du premier trimestre 2027 : déclarations, budgets, négociations' },
+  { file: '719-concevoir-entrepot-sous-douane', title: 'Entrepôt sous douane : concevoir le site et le dossier' },
 ]
 
 export const arabicPages = [

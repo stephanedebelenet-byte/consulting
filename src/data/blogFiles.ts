@@ -635,4 +635,6 @@ export const BLOG_FILES: string[] = [
     '617-amende-retard-de-paiement-calcul',
     '717-plateforme-regionale-second-site',
     '718-concevoir-hub-cross-dock',
+    '618-calendrier-premier-trimestre-2027',
+    '719-concevoir-entrepot-sous-douane',
 ]

@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "618-calendrier-premier-trimestre-2027",
+    "slug": "le-calendrier-du-premier-trimestre-2027-declarations",
+    "title": "Le calendrier du premier trimestre 2027 : déclarations, budgets, négociations",
+    "date": "2026-12-25",
+    "author": "Youssef B",
+    "description": "Janvier à mars 2027 : délais de paiement, loi de finances, plan de formation, clôture, négociations, Ramadan. Le calendrier achats et logistique.",
+    "image": "/images/charts.webp"
+  },
+  {
+    "file": "719-concevoir-entrepot-sous-douane",
+    "slug": "entrepot-sous-douane-concevoir-le-site-et-le-dossier",
+    "title": "Entrepôt sous douane : concevoir le site et le dossier",
+    "date": "2026-12-25",
+    "author": "Youssef B",
+    "description": "Séparation physique, traçabilité des stocks sous régime, sûreté, système d'information : ce que la conception d'un entrepôt sous douane doit prévoir.",
+    "image": "/images/business.webp"
+  },
+  {
     "file": "718-concevoir-hub-cross-dock",
     "slug": "concevoir-un-hub-de-cross-dock-le-site-de-transit",
     "title": "Concevoir un hub de cross-dock : le site de transit",
