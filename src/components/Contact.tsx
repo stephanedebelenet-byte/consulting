@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { motion, useInView, AnimatePresence } from 'framer-motion'
 import { useLocale } from '../i18n/locale'
+import { trackLead } from '../utils/analytics'
 
 type FormState = 'idle' | 'sending' | 'success' | 'error'
 
@@ -62,6 +63,7 @@ export default function Contact() {
         }),
       })
       setStatus(res.ok ? 'success' : 'error')
+      if (res.ok) trackLead('contact')
     } catch {
       setStatus('error')
     }
