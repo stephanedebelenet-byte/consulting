@@ -107,4 +107,5 @@ export const arabicPages = [
 ]
 
 export const arabicAlternates = new Map(arabicPages.map(({ fr, ar }) => [fr, ar]))
+arabicAlternates.set('/blog', '/ar/blog')
 arabicAlternates.set('/blog/recette-wms-au-maroc-8-tests-avant-la-mise-en-service', '/ar/blog/recette-wms-scenarios-tests')
