@@ -1,3 +1,5 @@
+import { hasConsent, setConsent } from './consent'
+
 // Google Analytics 4 + Google Ads — identifiants publics (visibles côté client
 // de toute façon), donc écrits en dur ci-dessous comme valeurs par défaut.
 //
@@ -31,7 +33,39 @@ declare global {
 
 let initialized = false
 
+/**
+ * Enregistre le choix du visiteur. Un retrait après acceptation efface les
+ * cookies de mesure et recharge la page, seul moyen sûr d'arrêter gtag.js.
+ */
+export function applyConsent(choice: 'granted' | 'denied') {
+  setConsent(choice)
+  if (choice === 'granted') {
+    initGA()
+    trackPageView(window.location.pathname + window.location.search)
+    return
+  }
+  clearMeasurementCookies()
+  if (initialized) window.location.reload()
+}
+
+function clearMeasurementCookies() {
+  const host = window.location.hostname
+  for (const part of document.cookie.split(';')) {
+    const name = part.split('=')[0].trim()
+    if (!/^(_ga|_gid|_gcl)/.test(name)) continue
+    for (const domain of ['', `; domain=${host}`, `; domain=.${host}`]) {
+      document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}`
+    }
+  }
+}
+
+/** Charge gtag.js — uniquement si le visiteur a accepté la mesure d'audience. */
 export function initGA() {
+  if (!hasConsent()) {
+    // gtag.js peut réécrire un cookie pendant le rechargement qui suit un retrait.
+    clearMeasurementCookies()
+    return
+  }
   if (initialized || (!GA_ID && !GADS_ID)) return
   initialized = true
 
@@ -44,8 +78,11 @@ export function initGA() {
   document.head.appendChild(script)
 
   window.dataLayer = window.dataLayer || []
-  window.gtag = function gtag(...args: unknown[]) {
-    window.dataLayer.push(args)
+  // gtag.js n'exécute que les objets `arguments` : pousser un tableau
+  // (`...args`) est ignoré sans erreur et aucune mesure ne part.
+  window.gtag = function gtag() {
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer.push(arguments)
   }
   window.gtag('js', new Date())
   // send_page_view: false — on envoie nous-mêmes les page_view à chaque
@@ -61,6 +98,16 @@ export function trackPageView(path: string) {
     page_location: window.location.href,
     page_title: document.title,
   })
+}
+
+/**
+ * Signale une demande reçue via un formulaire (événement GA4 generate_lead).
+ * Distinct de la conversion Google Ads, réservée à la campagne Ingénierie de
+ * Formation, pour ne pas mélanger les deux dans les enchères.
+ */
+export function trackLead(formName: string): void {
+  if (!GA_ID || !window.gtag) return
+  window.gtag('event', 'generate_lead', { form_name: formName })
 }
 
 /**

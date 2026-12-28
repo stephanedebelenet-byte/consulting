@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { getFlag, setFlag, isRecent } from '../utils/localFlags'
+import { setFlag, isRecent } from '../utils/localFlags'
+import { hasChosen } from '../utils/consent'
 
 const KEY = 'nxt_ingf_bar'
 const REDISPLAY_DAYS = 12
@@ -22,7 +23,7 @@ export default function FormationStickyBar() {
   useEffect(() => {
     if (isHidden(pathname)) return
     if (isRecent(KEY, REDISPLAY_DAYS)) return
-    if (!getFlag('nxt_cookie_ack')) return // on ne cumule pas avec le bandeau cookies
+    if (!hasChosen()) return // on ne cumule pas avec le bandeau cookies
     if (typeof window === 'undefined') return
     if (!window.matchMedia('(min-width: 768px)').matches) return // desktop / tablette seulement
 

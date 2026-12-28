@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
+import { openConsent } from '../utils/consent'
 
 const ease = [0.16, 1, 0.3, 1] as const
 
@@ -62,8 +63,16 @@ const SECTIONS: Section[] = [
           visiteurs et à mesurer l&apos;audience. Durée de vie&nbsp;: jusqu&apos;à 13 mois.
         </li>
         <li>
-          Un indicateur de stockage local (non transmis à un tiers) mémorise la fermeture de nos bandeaux
-          d&apos;information afin de ne pas les réafficher à chaque visite. Ce n&apos;est pas un cookie de suivi.
+          <code>_gcl_*</code> — cookies de Google Ads, destinés à mesurer l&apos;efficacité de nos annonces. Durée de
+          vie&nbsp;: jusqu&apos;à 90 jours.
+        </li>
+        <li>
+          Ces cookies ne sont déposés qu&apos;après votre accord. Vous pouvez changer d&apos;avis à tout moment&nbsp;:{' '}
+          <button type="button" className="legal-link" onClick={openConsent}>modifier mon choix</button>.
+        </li>
+        <li>
+          Un indicateur de stockage local (non transmis à un tiers) mémorise votre choix et la fermeture de nos
+          bandeaux afin de ne pas les réafficher à chaque visite. Ce n&apos;est pas un cookie de suivi.
         </li>
       </ul>
     ),
@@ -73,8 +82,8 @@ const SECTIONS: Section[] = [
     corps: (
       <p>
         Le traitement des demandes de contact repose sur votre consentement et sur l&apos;exécution de mesures
-        précontractuelles. La mesure d&apos;audience repose sur l&apos;intérêt légitime de Nextinotech à comprendre
-        et améliorer l&apos;usage de son site. Les traitements sont réalisés conformément à la loi n° 09-08 relative
+        précontractuelles. La mesure d&apos;audience et celle des annonces reposent sur votre
+        consentement, que vous pouvez retirer à tout moment. Les traitements sont réalisés conformément à la loi n° 09-08 relative
         à la protection des personnes physiques à l&apos;égard du traitement des données à caractère personnel.
       </p>
     ),
@@ -83,7 +92,7 @@ const SECTIONS: Section[] = [
     titre: 'Destinataires et sous-traitants',
     corps: (
       <ul>
-        <li><strong>Google</strong> (Google Analytics) — mesure d&apos;audience.</li>
+        <li><strong>Google</strong> (Google Analytics, Google Ads) — mesure d&apos;audience et des annonces.</li>
         <li><strong>Vercel</strong> — hébergement technique du site.</li>
         <li><strong>Formspree</strong> — acheminement des messages envoyés via les formulaires.</li>
         <li>Vos données ne sont ni vendues, ni louées, ni cédées à des fins commerciales.</li>
@@ -115,7 +124,7 @@ const SECTIONS: Section[] = [
     corps: (
       <p>
         La présente politique peut être mise à jour pour refléter des évolutions légales ou techniques.
-        Dernière mise à jour&nbsp;: 2 septembre 2026.
+        Dernière mise à jour&nbsp;: 28 décembre 2026.
       </p>
     ),
   },
@@ -148,6 +157,7 @@ export default function Confidentialite() {
 
       <style>{`
         .legal-body a { color: var(--blue-bright); }
+        .legal-link { background: none; border: 0; padding: 0; font: inherit; color: var(--blue-bright); text-decoration: underline; cursor: pointer; }
         .legal-body ul { margin: 0; padding-left: 1.2rem; }
         .legal-body li { margin-bottom: 0.5rem; }
         .legal-body code { font-family: 'DM Mono', monospace; font-size: 0.85em; background: rgba(27,53,84,0.06); padding: 0.1em 0.3em; }

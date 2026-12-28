@@ -1,23 +1,26 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { getFlag, setFlag } from '../utils/localFlags'
-
-const KEY = 'nxt_cookie_ack'
+import { applyConsent } from '../utils/analytics'
+import { hasChosen, onOpenConsent } from '../utils/consent'
+import { useLocale } from '../i18n/locale'
 
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false)
+  const { tr } = useLocale()
 
   useEffect(() => {
-    if (!getFlag(KEY)) {
+    if (!hasChosen()) {
       const t = setTimeout(() => setVisible(true), 900)
       return () => clearTimeout(t)
     }
   }, [])
 
-  const accept = () => {
-    setFlag(KEY, '1')
+  useEffect(() => onOpenConsent(() => setVisible(true)), [])
+
+  const choose = (choice: 'granted' | 'denied') => {
     setVisible(false)
+    applyConsent(choice)
   }
 
   return (
@@ -29,7 +32,7 @@ export default function CookieBanner() {
           exit={{ y: '110%' }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           role="dialog"
-          aria-label="Information cookies"
+          aria-label={tr('Choix des cookies', 'Cookie choices')}
           style={{
             position: 'fixed',
             left: 0,
@@ -57,30 +60,36 @@ export default function CookieBanner() {
               maxWidth: 620,
             }}
           >
-            Ce site utilise des cookies de mesure d&apos;audience (Google Analytics) pour améliorer votre
-            expérience. En poursuivant votre navigation, vous les acceptez.{' '}
+            {tr(
+              "Avec votre accord, nous utilisons des cookies Google (Analytics et Ads) pour mesurer l'audience du site et l'efficacité de nos annonces.",
+              'With your consent, we use Google cookies (Analytics and Ads) to measure site traffic and the performance of our ads.',
+            )}{' '}
             <Link to="/confidentialite" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>
-              En savoir plus
+              {tr('En savoir plus', 'Learn more')}
             </Link>
             .
           </p>
-          <button
-            onClick={accept}
-            style={{
-              flexShrink: 0,
-              background: 'var(--blue-bright)',
-              color: '#fff',
-              border: 'none',
-              padding: '0.7rem 1.6rem',
-              fontFamily: 'Jost, sans-serif',
-              fontSize: '0.8rem',
-              fontWeight: 600,
-              letterSpacing: '0.04em',
-              cursor: 'pointer',
-            }}
-          >
-            J&apos;ai compris
-          </button>
+          <div style={{ display: 'flex', gap: '0.75rem', flexShrink: 0 }}>
+            {(['denied', 'granted'] as const).map((choice) => (
+              <button
+                key={choice}
+                onClick={() => choose(choice)}
+                style={{
+                  background: 'transparent',
+                  color: '#fff',
+                  border: '1px solid rgba(255,255,255,0.7)',
+                  padding: '0.7rem 1.6rem',
+                  fontFamily: 'Jost, sans-serif',
+                  fontSize: '0.8rem',
+                  fontWeight: 600,
+                  letterSpacing: '0.04em',
+                  cursor: 'pointer',
+                }}
+              >
+                {choice === 'granted' ? tr('Accepter', 'Accept') : tr('Refuser', 'Decline')}
+              </button>
+            ))}
+          </div>
         </motion.div>
       )}
     </AnimatePresence>

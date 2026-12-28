@@ -45,6 +45,11 @@ export function renderArabicPage(page: typeof arabicPages[number]) {
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${url}">
+<meta property="og:type" content="${isArticle ? 'article' : 'website'}">
+<meta property="og:image" content="${site}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${structured}</script>
 <style>
 :root{font-family:Tahoma,Arial,sans-serif;color:#173254;background:#f8f7f3;line-height:1.9}

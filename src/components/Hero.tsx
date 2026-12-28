@@ -198,7 +198,7 @@ export default function Hero() {
       </div>
 
       {/* ── Side label ── */}
-      <div style={{
+      <div className="hero-side-label" style={{
         position: 'absolute',
         top: '50%',
         right: '3rem',
@@ -256,12 +256,16 @@ export default function Hero() {
               key={i}
               style={{
                 overflow: 'hidden',
+                fontSize: 'clamp(2.4rem, 10.5vw, 14rem)',
                 lineHeight: 0.88,
-                marginBottom: '0.08em',
+                // Place pour les jambages (p, y, g) que le masque coupait,
+                // compensée par la marge pour garder l'interligne.
+                paddingBottom: '0.2em',
+                marginBottom: '-0.12em',
               }}
             >
               <motion.div
-                initial={{ y: '110%', opacity: 0 }}
+                initial={{ y: '130%', opacity: 0 }}
                 animate={textVisible ? { y: '0%', opacity: 1 } : {}}
                 transition={{
                   duration: 1.0,
@@ -271,7 +275,6 @@ export default function Hero() {
                 style={{
                   display: 'block',
                   fontFamily: 'Manrope, sans-serif',
-                  fontSize: 'clamp(2.4rem, 10.5vw, 14rem)',
                   fontWeight: line.italic ? 400 : 900,
                   fontStyle: line.italic ? 'italic' : 'normal',
                   letterSpacing: '-0.03em',
@@ -286,7 +289,7 @@ export default function Hero() {
         </h1>
 
         {/* ── Description + CTAs ── */}
-        <div style={{
+        <div className="hero-cta-grid" style={{
           display: 'grid',
           gridTemplateColumns: '1fr auto',
           gap: '4rem',

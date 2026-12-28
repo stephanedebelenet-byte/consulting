@@ -381,6 +381,9 @@ html.lenis { height: auto; }
   .grain { padding-bottom: 64px; }
   .back-to-top-btn { bottom: calc(64px + 1.25rem) !important; }
   .section-inner { padding: 0; }
+  /* Hero : texte + boutons 2 colonnes → 1, étiquette verticale masquée */
+  .hero-cta-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
+  .hero-side-label { display: none !important; }
   /* References header : 2 colonnes → 1 */
   .refs-header { grid-template-columns: 1fr !important; gap: 2rem !important; margin-bottom: 3rem !important; }
   /* References grid : forcer 1 colonne, annuler les span */
