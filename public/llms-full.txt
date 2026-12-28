@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 603 Articles Supply Chain
+## Catalogue Blog — 605 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -742,6 +742,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 718 : Concevoir un hub de cross-dock : le site de transit — https://nextinotech.com/blog/concevoir-un-hub-de-cross-dock-le-site-de-transit (version arabe : https://nextinotech.com/ar/blog/718-concevoir-hub-cross-dock)
 - 618 : Le calendrier du premier trimestre 2027 : déclarations, budgets, négociations — https://nextinotech.com/blog/le-calendrier-du-premier-trimestre-2027-declarations (version arabe : https://nextinotech.com/ar/blog/618-calendrier-premier-trimestre-2027)
 - 719 : Entrepôt sous douane : concevoir le site et le dossier — https://nextinotech.com/blog/entrepot-sous-douane-concevoir-le-site-et-le-dossier (version arabe : https://nextinotech.com/ar/blog/719-concevoir-entrepot-sous-douane)
+- 619 : Programme prévisionnel des achats publics : le construire et le tenir — https://nextinotech.com/blog/programme-previsionnel-des-achats-publics-le-construire-et (version arabe : https://nextinotech.com/ar/blog/619-programme-previsionnel-achats-publics)
+- 720 : Entrepôt e-commerce neuf : les choix de conception — https://nextinotech.com/blog/entrepot-e-commerce-neuf-les-choix-de-conception (version arabe : https://nextinotech.com/ar/blog/720-entrepot-ecommerce-neuf-choix-conception)
 
 ## Autorisation d'indexation
 

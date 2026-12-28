@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "619-programme-previsionnel-achats-publics",
+    "slug": "programme-previsionnel-des-achats-publics-le-construire-et",
+    "title": "Programme prévisionnel des achats publics : le construire et le tenir",
+    "date": "2026-12-28",
+    "author": "Youssef B",
+    "description": "Le programme prévisionnel des achats est la base d'une commande publique maîtrisée. Comment le construire à partir des besoins, le publier et le suivre.",
+    "image": "/images/construction.webp"
+  },
+  {
+    "file": "720-entrepot-ecommerce-neuf-choix-conception",
+    "slug": "entrepot-e-commerce-neuf-les-choix-de-conception",
+    "title": "Entrepôt e-commerce neuf : les choix de conception",
+    "date": "2026-12-28",
+    "author": "Youssef B",
+    "description": "Préparation à l'unité, pics de commandes, retours, emballage, départs transporteurs : les choix de conception spécifiques à un entrepôt e-commerce neuf.",
+    "image": "/images/hero-warehouse.webp"
+  },
+  {
     "file": "618-calendrier-premier-trimestre-2027",
     "slug": "le-calendrier-du-premier-trimestre-2027-declarations",
     "title": "Le calendrier du premier trimestre 2027 : déclarations, budgets, négociations",

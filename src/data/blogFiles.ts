@@ -637,4 +637,6 @@ export const BLOG_FILES: string[] = [
     '718-concevoir-hub-cross-dock',
     '618-calendrier-premier-trimestre-2027',
     '719-concevoir-entrepot-sous-douane',
+    '619-programme-previsionnel-achats-publics',
+    '720-entrepot-ecommerce-neuf-choix-conception',
 ]
