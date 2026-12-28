@@ -60,6 +60,11 @@
   ],
   "redirects": [
     {
+      "source": "/ar",
+      "destination": "/ar/blog",
+      "permanent": false
+    },
+    {
       "source": "/blog/roi-formation-supply-chain-transformation-mesurable-en-90",
       "destination": "/blog/roi-d-une-formation-supply-chain-au-maroc-comment-le",
       "permanent": true

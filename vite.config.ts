@@ -10,7 +10,8 @@ import { parseMarkdown } from './src/utils/markdownParser.ts'
 import { offerLinksFor, offerLinksHtml } from './src/data/offerLinks.ts'
 import { extractArticleFaq } from './src/utils/articleFaq.ts'
 import { arabicAlternates, arabicPages } from './src/data/arabicPages.ts'
-import { renderArabicPage } from './scripts/renderArabic.ts'
+import { renderArabicIndex, renderArabicPage } from './scripts/renderArabic.ts'
+import { arabicEntries } from './scripts/arabicTopics.ts'
 import { BLOG_FILES } from './src/data/blogFiles.ts'
 
 // Registre des articles publiés (source unique, voir src/data/blogFiles.ts).
@@ -27,7 +28,8 @@ const EVENEMENT_FILES = new Set(EVENEMENTS.map((e) => e.file))
 // tout de même figurer dans le sitemap généré.
 const SITEMAP_EXTRAS: { loc: string; lastmod: string; changefreq: string; priority: number }[] = [
   { loc: '/ar/blog/recette-wms-scenarios-tests', lastmod: '2026-11-09', changefreq: 'monthly', priority: 0.6 },
-  ...arabicPages.map(({ ar }) => ({ loc: ar, lastmod: '2026-11-11', changefreq: 'monthly', priority: 0.65 })),
+  { loc: '/ar/blog', lastmod: arabicEntries[0].date, changefreq: 'weekly', priority: 0.7 },
+  ...arabicPages.map(({ ar, file }) => ({ loc: ar, lastmod: arabicEntries.find((entry) => entry.file === file)?.date ?? '2026-11-11', changefreq: 'monthly', priority: 0.65 })),
   { loc: '/llms.txt', lastmod: '2026-10-04', changefreq: 'monthly', priority: 0.6 },
   { loc: '/llms-full.txt', lastmod: '2026-10-04', changefreq: 'monthly', priority: 0.6 },
 ]
@@ -249,9 +251,12 @@ function renderRoute(shell: string, route: PrerenderRoute): string {
     // l'article vient de bodyHtml lui-même (chaque .md du blog commence par
     // "# Titre" dans son corps, converti en <h1 class="blog-h1"> par
     // parseMarkdown) : ne pas ajouter de second H1 ici.
+    // Lien vers la version arabe aussi dans le HTML statique : Layout.tsx ne
+    // l'ajoute qu'après exécution du JavaScript.
+    const arabicLink = arabicPath ? `<p><a href="${arabicPath}" lang="ar" hreflang="ar">العربية</a></p>` : ''
     html = html.replace(
       '<div id="root"></div>',
-      `<div id="root"><article><div class="blog-content">${route.bodyHtml}</div></article></div>`
+      `<div id="root"><article><div class="blog-content">${arabicLink}${route.bodyHtml}</div></article></div>`
     )
   }
   // Les pages "app" (sans bodyHtml) gardent ici un <div id="root"></div> vide :
@@ -363,6 +368,8 @@ function prerenderHeads(): Plugin {
         mkdirSync(outDir, { recursive: true })
         writeFileSync(join(outDir, 'index.html'), renderArabicPage(page), 'utf-8')
       }
+
+      writeFileSync(join(dist, 'ar', 'blog', 'index.html'), renderArabicIndex(), 'utf-8')
 
       const sitemap = generateSitemapXML(routes)
       writeFileSync(join(dist, 'sitemap.xml'), sitemap, 'utf-8')
