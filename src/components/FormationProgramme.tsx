@@ -3,7 +3,9 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, useInView } from 'framer-motion'
 import SchemaScript from './SchemaHelper'
-import { type Programme, buildProgrammeSchema, programmeFaq, programmeIntro } from '../data/formations'
+import OfferGuide from './OfferGuide'
+import { PROGRAMME_GUIDES } from '../data/offerGuides'
+import { PROGRAMMES, type Programme, buildProgrammeSchema, programmeFaq, programmeIntro } from '../data/formations'
 
 const ease = [0.16, 1, 0.3, 1] as const
 
@@ -66,7 +68,7 @@ export default function FormationProgramme({ p }: { p: Programme }) {
 
           {p.id === 'douane-import-export' && (
             <p>
-              <Link to="/blog/plf-2027-au-maroc-ce-qui-pourrait-changer-en-douane">Lire notre analyse des propositions douanières du PLF 2027</Link>
+              <Link to="/blog/plf-2027-au-maroc-ce-qui-pourrait-changer-en-douane">Loi de finances 2027 : ce qui change en douane</Link>
               {' · '}
               <a href="/ar/formation/douane-import-export" lang="ar" hrefLang="ar">برنامج التكوين بالعربية</a>
             </p>
@@ -123,6 +125,8 @@ export default function FormationProgramme({ p }: { p: Programme }) {
         </div>
       </section>
 
+      {PROGRAMME_GUIDES[p.id] && <OfferGuide sections={PROGRAMME_GUIDES[p.id]} />}
+
       {/* ── INCLUS + FINANCEMENT ──────────────────────────── */}
       <section style={{ background: '#fff', padding: 'var(--sp-y) var(--sp-x)', borderTop: '1px solid var(--border)' }}>
         <div className="section-inner" style={{ maxWidth: 820 }}>
@@ -172,7 +176,7 @@ export default function FormationProgramme({ p }: { p: Programme }) {
             </div>
             <p style={{ marginTop: '2.5rem', fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', color: 'rgba(235,232,225,0.55)', fontWeight: 300 }}>
               Voir le{' '}
-              <Link to="/formation" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>catalogue complet des 28 formations</Link>{' '}
+              <Link to="/formation" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>catalogue complet des {PROGRAMMES.length} formations</Link>{' '}
               ou la{' '}
               <Link to="/formation-rl" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>formation Responsable Logistique</Link>.
             </p>

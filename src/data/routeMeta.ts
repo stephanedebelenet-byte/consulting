@@ -156,7 +156,7 @@ const STATIC: PrerenderRoute[] = [
     path: '/',
     title: 'Nextinotech — Conseil & Formation Supply Chain, Logistique et Achats au Maroc',
     description:
-      "Cabinet indépendant de conseil et de formation en Supply Chain, Logistique et Achats au Maroc. Diagnostic, optimisation des stocks (DDMRP), schéma logistique, AMOA WMS/TMS, 28 formations. 20+ ans de terrain.",
+      "Cabinet indépendant de conseil et de formation en Supply Chain, Logistique et Achats au Maroc. Diagnostic, optimisation des stocks (DDMRP), schéma logistique, AMOA WMS/TMS, 39 formations. 20+ ans de terrain.",
     priority: 1.0,
     changefreq: 'monthly',
     lastmod: '2026-08-05',
@@ -745,7 +745,7 @@ const EN_ROUTES: PrerenderRoute[] = [
     path: '/en/training',
     title: 'Nextinotech Academy: Supply Chain Training in Morocco',
     description:
-      '39 training programs in Supply Chain, Logistics, Management and more. Public and in-company courses across Morocco; 2026 calendar, 2027 dates on request.',
+      '39 training programs in Supply Chain, Logistics, Management and more. Public and in-company courses across Morocco; 2027 dates on request.',
     priority: 0.95,
     changefreq: 'weekly',
     lastmod: '2026-10-02',

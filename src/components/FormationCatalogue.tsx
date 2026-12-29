@@ -1,3 +1,5 @@
+import OfferGuide from './OfferGuide'
+import { FORMATION_GUIDE } from '../data/offerGuides'
 import { trainingContactLink } from '../utils/trainingContactLink'
 import { useRef, useState } from 'react'
 import { IS_SERVER } from '../utils/ssr'
@@ -343,7 +345,7 @@ export default function FormationCatalogue() {
         )}
         description={tr(
           'Formez vos équipes en logistique, stocks, S&OP ou DDMRP. Sessions interentreprises à Casablanca et formations sur site partout au Maroc.',
-          '39 training programs across 7 domains: Supply Chain, Operations, Lean, Management, Finance, Project Management, Career & Wellbeing. Public and in-house. 2026 calendar and 2027 dates on request.'
+          '39 training programs across 7 domains: Supply Chain, Operations, Lean, Management, Finance, Project Management, Career & Wellbeing. Public and in-house. 2027 dates on request.'
         )}
         canonical={`https://nextinotech.com${href('/formation')}`}
       />
@@ -680,6 +682,8 @@ export default function FormationCatalogue() {
           </div>
         </div>
       </section>
+
+      {locale === 'fr' && <OfferGuide sections={FORMATION_GUIDE} maxWidth={1040} />}
 
       {/* ══ FORMATIONS PAR VILLE ═════════════════════════════ */}
       <section style={{ background: 'var(--paper)', padding: '8rem 4rem', color: 'var(--navy)' }}>

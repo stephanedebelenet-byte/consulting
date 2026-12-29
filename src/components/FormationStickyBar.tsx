@@ -88,13 +88,13 @@ export default function FormationStickyBar() {
                 color: 'var(--blue-bright)',
               }}
             >
-              Dossier GIAC / OFPPT 2026
+              Financement GIAC / OFPPT 2027
             </span>
             <span style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.98rem', fontWeight: 700, color: 'var(--navy)' }}>
               Ingénierie de Formation
             </span>
             <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.85rem', color: 'var(--mid)', fontWeight: 300 }}>
-              Dernier délai pour démarrer : 30 septembre (dépôt GIAC/OFPPT au 31 octobre).
+              Préparez votre plan 2027 : comptez 6 à 8 semaines pour le dossier.
             </span>
           </div>
 
