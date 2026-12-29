@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "721-architecte-logisticien-travailler-ensemble",
+    "slug": "architecte-et-logisticien-concevoir-ensemble-un-entrepot",
+    "title": "Architecte et logisticien : concevoir ensemble un entrepôt",
+    "date": "2026-12-29",
+    "author": "Youssef B",
+    "description": "Ce que l'architecte attend du logisticien, ce que le logisticien doit vérifier sur les plans, et les points de friction habituels dans un projet d'entrepôt.",
+    "image": "/images/construction.webp"
+  },
+  {
     "file": "619-programme-previsionnel-achats-publics",
     "slug": "programme-previsionnel-des-achats-publics-le-construire-et",
     "title": "Programme prévisionnel des achats publics : le construire et le tenir",

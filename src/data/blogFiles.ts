@@ -639,4 +639,5 @@ export const BLOG_FILES: string[] = [
     '719-concevoir-entrepot-sous-douane',
     '619-programme-previsionnel-achats-publics',
     '720-entrepot-ecommerce-neuf-choix-conception',
+    '721-architecte-logisticien-travailler-ensemble',
 ]
