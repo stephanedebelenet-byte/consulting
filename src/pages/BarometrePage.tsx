@@ -42,7 +42,7 @@ export default function BarometrePage() {
       <section style={{ background: '#fff', padding: 'var(--sp-y-sm) var(--sp-x)', borderTop: '1px solid var(--border)' }}>
         <div className="section-inner" style={{ maxWidth: 820 }}>
           <p style={p}>
-            92 % de commandes livrées à l&apos;heure ou 60 jours de stock : est-ce bien pour une entreprise au Maroc ?
+            92 % de commandes livrées à l&apos;heure ou 60 jours de stock : est-ce bien pour une entreprise au Maroc&nbsp;?
             Le Baromètre Supply Chain Maroc 2027 réunit les réponses des responsables logistique, achats et supply chain
             pour donner des repères concrets. Le questionnaire ouvre le 18 janvier 2027 et le rapport sera gratuit.
           </p>
