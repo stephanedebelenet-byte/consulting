@@ -66,6 +66,7 @@ const TOOLS_ITEMS = [
 const CABINET_ITEMS: SimpleItem[] = [
   { label: 'À propos', href: '/a-propos' },
   { label: 'Références', href: '/references' },
+  { label: 'Baromètre Supply Chain 2027', href: '/barometre-supply-chain-maroc' },
   { label: 'FAQ', href: '/faq' },
 ]
 
@@ -411,7 +412,7 @@ export default function Nav() {
     if (id === 'academie') return pathname === '/formation' || pathname.startsWith('/formation-') || pathname.startsWith('/formation/') || pathname.startsWith('/ingenierie-formation') || pathname.startsWith('/evenements/')
     if (id === 'conseil') return pathname === '/conseil' || pathname === '/services' || pathname === '/prestations' || pathname === '/direction-supply-chain-temps-partage' || pathname === '/directeur-logistique-mi-temps' || pathname === '/directeur-achats-mi-temps' || pathname === '/dsc-vs-recrutement-cdi' || pathname === '/accompagnement-oea'
     if (id === 'digital') return pathname === '/control-tower' || pathname.startsWith('/outils') || pathname.startsWith('/demo') || pathname.startsWith('/solutions/')
-    if (id === 'cabinet') return pathname === '/a-propos' || pathname === '/references' || pathname === '/faq'
+    if (id === 'cabinet') return pathname === '/a-propos' || pathname === '/references' || pathname === '/barometre-supply-chain-maroc' || pathname === '/faq'
     return false
   }
 

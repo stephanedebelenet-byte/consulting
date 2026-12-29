@@ -59,6 +59,7 @@ const CarrierePage = lazyPage(() => import('./pages/CarrierePage'))
 const DirecteurLogistiqueMiTempsPage = lazyPage(() => import('./pages/DirecteurLogistiqueMiTempsPage'))
 const DirecteurAchatsMiTempsPage = lazyPage(() => import('./pages/DirecteurAchatsMiTempsPage'))
 const DirectionSCTempsPartagePage = lazyPage(() => import('./pages/DirectionSCTempsPartagePage'))
+const BarometrePage = lazyPage(() => import('./pages/BarometrePage'))
 const DscVsRecrutementCdiPage = lazyPage(() => import('./pages/DscVsRecrutementCdiPage'))
 const AccompagnementOeaPage = lazyPage(() => import('./pages/AccompagnementOeaPage'))
 const IngenierieFormationPage = lazyPage(() => import('./pages/IngenierieFormationPage'))
@@ -78,6 +79,7 @@ const ROUTE_PAGES: [RegExp, { preload: () => Promise<PageModule> }][] = [
   [/^\/(prestations|en\/services)$/, PrestationsPage],
   [/^\/(en\/)?control-tower$/, ControlTowerPage],
   [/^\/references$/, ReferencesPage],
+  [/^\/barometre-supply-chain-maroc$/, BarometrePage],
   [/^\/(formation|en\/training)$/, FormationPage],
   [/^\/formation-rl$/, FormationRLPage],
   [/^\/formation-import$/, FormationImportPage],
@@ -168,6 +170,7 @@ function AnimatedRoutes() {
         <Route path="/control-tower" element={<PageTransition><ControlTowerPage /></PageTransition>} />
         <Route path="/en/control-tower" element={<PageTransition><ControlTowerPage /></PageTransition>} />
         <Route path="/services" element={<ServicesRedirect />} />
+        <Route path="/barometre-supply-chain-maroc" element={<PageTransition><BarometrePage /></PageTransition>} />
         <Route path="/references" element={<PageTransition><ReferencesPage /></PageTransition>} />
         <Route path="/formation" element={<PageTransition><FormationPage /></PageTransition>} />
         <Route path="/en/training" element={<PageTransition><FormationPage /></PageTransition>} />
