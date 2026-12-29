@@ -46,7 +46,7 @@ export default function ServiceAnswers({ scope }: { scope: keyof typeof answers 
   return (
     <section aria-label="Choisir son accompagnement au Maroc" style={{ background: 'var(--paper)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
       <div className="section-inner" style={{ maxWidth: 1100 }}>
-        <p style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.7rem', letterSpacing: '0.12em', color: 'var(--blue-bright)' }}>VOTRE BESOIN · NOTRE PÉRIMÈTRE</p>
+        <p style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)' }}>VOTRE BESOIN · NOTRE PÉRIMÈTRE</p>
         {answers[scope].map((item) => (
           <article key={item.id} id={item.id} style={{ borderTop: '1px solid var(--border)', padding: '2rem 0', scrollMarginTop: '7rem' }}>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 3vw, 2.5rem)', lineHeight: 1.15, color: 'var(--navy)', maxWidth: 950 }}>{item.question}</h2>

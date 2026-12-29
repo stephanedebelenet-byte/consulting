@@ -4,7 +4,7 @@ import { useLocale } from '../i18n/locale'
 export default function DimensionnementCTA() {
   const { tr, href } = useLocale()
   return (
-    <section style={{ background: 'var(--dark-2)', padding: '4rem 4rem' }}>
+    <section style={{ background: 'var(--dark-2)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
       <div className="section-inner">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -28,9 +28,9 @@ export default function DimensionnementCTA() {
 
           <div style={{ maxWidth: 560 }}>
             <div style={{
-              fontFamily: 'DM Mono, monospace', fontSize: '0.62rem',
-              letterSpacing: '0.16em', textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.75)', marginBottom: '1rem',
+              fontFamily: 'DM Mono, monospace', fontSize: '0.82rem',
+              letterSpacing: '0.05em', textTransform: 'uppercase',
+              color: 'var(--blue-bright)', marginBottom: '1rem',
             }}>
               {tr('Outil gratuit', 'Free tool')}
             </div>
@@ -41,7 +41,7 @@ export default function DimensionnementCTA() {
             }}>
               {tr(<>Combien de m² pour votre entrepôt&nbsp;?</>, <>How many m² does your warehouse need&nbsp;?</>)}
             </div>
-            <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
               {tr(
                 "Simulateur de dimensionnement en 2 minutes : surface, baies de rayonnage, quais recommandés — une estimation directionnelle avant d'aller plus loin.",
                 'A 2-minute sizing simulator: floor area, racking bays, recommended docks — a directional estimate before you go further.'

@@ -38,8 +38,8 @@ const h2Style: React.CSSProperties = {
 
 const eyebrow: React.CSSProperties = {
   fontFamily: 'DM Mono, monospace',
-  fontSize: '0.6rem',
-  letterSpacing: '0.2em',
+  fontSize: '0.82rem',
+  letterSpacing: '0.05em',
   textTransform: 'uppercase',
   color: 'var(--blue-bright)',
   marginBottom: '1rem',
@@ -58,7 +58,7 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
         <div className="section-inner" style={{ maxWidth: 820 }}>
           <FadeUp>
             <div style={eyebrow}>Contexte · {ville.region}</div>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.6vw, 1.3rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: 0 }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.6vw, 1.3rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: 0 }}>
               {ville.intro}
             </p>
           </FadeUp>
@@ -70,8 +70,8 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
                   key={s}
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.62rem',
-                    letterSpacing: '0.08em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: 'var(--navy)',
                     border: '1px solid var(--border)',
@@ -101,7 +101,7 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
                   <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.15rem', fontWeight: 700, color: 'var(--navy)', margin: '0 0 0.5rem' }}>
                     {p.titre}
                   </h3>
-                  <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.98rem', lineHeight: 1.7, color: 'var(--mid)', margin: 0, fontWeight: 300 }}>
+                  <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.7, color: 'var(--mid)', margin: 0, fontWeight: 400 }}>
                     {p.pourquoi}
                   </p>
                 </div>
@@ -110,7 +110,7 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
           </div>
 
           <FadeUp delay={0.1}>
-            <p style={{ marginTop: '2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 300 }}>
+            <p style={{ marginTop: '2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 400 }}>
               Voir le{' '}
               <Link to="/formation" style={{ color: 'var(--blue-bright)', textDecoration: 'none' }}>catalogue complet des 39 programmes</Link>{' '}
               ou le programme phare{' '}
@@ -126,10 +126,10 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
           <FadeUp>
             <div style={eyebrow}>Modalités</div>
             <h2 style={h2Style}>Présentiel, intra-entreprise & financement.</h2>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: '0 0 1.5rem' }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: '0 0 1.5rem' }}>
               {ville.formats}
             </p>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: 0 }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: 0 }}>
               <strong style={{ fontWeight: 600 }}>Financement.</strong> Une convention de formation est remise à l&apos;inscription
               pour toute prise en charge par votre entreprise, un Contrat Spécial de Formation (CSF) OFPPT ou un dossier GIAC.
               Nous accompagnons les DRH dans le montage du dossier.
@@ -151,7 +151,7 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
                 <h3 style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', fontWeight: 600, color: 'var(--navy)', margin: '0 0 0.6rem' }}>
                   {f.q}
                 </h3>
-                <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.98rem', lineHeight: 1.75, color: 'var(--mid)', margin: 0, fontWeight: 300 }}>
+                <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.75, color: 'var(--mid)', margin: 0, fontWeight: 400 }}>
                   {f.a}
                 </p>
               </div>
@@ -167,14 +167,14 @@ export default function FormationVille({ ville }: { ville: VilleFormation }) {
             <h2 style={{ ...h2Style, color: '#ffffff', margin: '0 0 1.25rem' }}>
               Organiser une formation à {ville.nom}.
             </h2>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'rgba(235,232,225,0.6)', fontWeight: 300, margin: '0 0 2rem' }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'rgba(235,232,225,0.85)', fontWeight: 400, margin: '0 0 2rem' }}>
               Session inter-entreprise à Casablanca ou formation intra-entreprise dans vos locaux à {ville.nom}. Réponse sous 24h.
             </p>
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <a href={WA} target="_blank" rel="noopener noreferrer" style={ctaPrimary}>Demander via WhatsApp →</a>
               <a href={EMAIL} style={ctaGhost}>Par email</a>
             </div>
-            <p style={{ marginTop: '2.5rem', fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', lineHeight: 1.9, color: 'rgba(235,232,225,0.55)', fontWeight: 300 }}>
+            <p style={{ marginTop: '2.5rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.9, color: 'rgba(235,232,225,0.85)', fontWeight: 400 }}>
               À lire :{' '}
               <Link to={`/blog/${ville.blog.post}`} style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>{ville.blog.label}</Link>.
               {' '}Autres villes :{' '}
@@ -199,7 +199,7 @@ const ctaPrimary: React.CSSProperties = {
   background: 'var(--blue-bright)',
   color: '#ffffff',
   fontFamily: 'Jost, sans-serif',
-  fontSize: '0.9rem',
+  fontSize: '1rem',
   fontWeight: 600,
   letterSpacing: '0.04em',
   textDecoration: 'none',
@@ -213,7 +213,7 @@ const ctaGhost: React.CSSProperties = {
   border: '1px solid rgba(255,255,255,0.25)',
   color: '#ffffff',
   fontFamily: 'Jost, sans-serif',
-  fontSize: '0.9rem',
+  fontSize: '1rem',
   fontWeight: 600,
   letterSpacing: '0.04em',
   textDecoration: 'none',

@@ -74,10 +74,10 @@ export default function CatalogueMetiers() {
             </h1>
           </FadeUp>
           <FadeUp delay={0.1}>
-            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, maxWidth: 760, marginBottom: '1rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, maxWidth: 760, marginBottom: '1rem' }}>
               Notre diagnostic ne se limite pas à la Supply Chain. Il couvre l&apos;ensemble des métiers de votre entreprise. Les thèmes ci-dessous sont soit <strong style={{ color: 'var(--ink)', fontWeight: 600 }}>livrés directement par Nextinotech</strong> — notre spécialité terrain — soit <strong style={{ color: 'var(--ink)', fontWeight: 600 }}>sourcés auprès de notre réseau de partenaires formateurs</strong>, sans commission éditeur : nous vous orientons vers le meilleur organisme pour chaque besoin, pas vers celui qui nous rémunère.
             </p>
-            <p style={{ fontSize: '0.82rem', color: 'rgba(95,102,114,0.75)', lineHeight: 1.7, fontWeight: 300, maxWidth: 760 }}>
+            <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, maxWidth: 760 }}>
               Domaines et thèmes construits à partir de référentiels publics — OFPPT, GIAC — et de tendances internationales reconnues — World Economic Forum, LinkedIn, France Travail (ROME), ESCO.
             </p>
           </FadeUp>
@@ -100,7 +100,7 @@ export default function CatalogueMetiers() {
                       background: filtre === t.id ? 'var(--blue-bright)' : 'transparent',
                       color: filtre === t.id ? '#fff' : 'var(--mid)',
                       fontFamily: 'Jost, sans-serif',
-                      fontSize: '0.82rem',
+                      fontSize: '0.95rem',
                       fontWeight: 500,
                       cursor: 'pointer',
                       transition: 'all 0.2s',
@@ -123,7 +123,7 @@ export default function CatalogueMetiers() {
                     background: 'var(--navy)',
                     color: '#fff',
                     fontFamily: 'Jost, sans-serif',
-                    fontSize: '0.82rem',
+                    fontSize: '0.95rem',
                     fontWeight: 500,
                     cursor: pdfState === 'generating' ? 'default' : 'pointer',
                     opacity: pdfState === 'generating' ? 0.7 : 1,
@@ -133,7 +133,7 @@ export default function CatalogueMetiers() {
                   {pdfState === 'generating' ? 'Génération du PDF…' : 'Télécharger le catalogue (PDF) ↓'}
                 </button>
                 {pdfState === 'error' && (
-                  <span style={{ fontSize: '0.75rem', color: '#b3261e' }}>
+                  <span style={{ fontSize: '0.82rem', color: '#b3261e' }}>
                     Le téléchargement a échoué, merci de réessayer.
                   </span>
                 )}
@@ -161,8 +161,8 @@ export default function CatalogueMetiers() {
                   <div
                     style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.55rem',
-                      letterSpacing: '0.08em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
                       padding: '0.3rem 0.6rem',
                       border: `1px solid ${m.source === 'nextinotech' ? 'rgba(47,111,181,0.4)' : 'rgba(95,102,114,0.3)'}`,
@@ -176,7 +176,7 @@ export default function CatalogueMetiers() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.1rem', fontWeight: 800, color: 'var(--ink)', marginBottom: '0.6rem' }}>
                   {m.nom}
                 </div>
-                <p style={{ fontSize: '0.8rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, marginBottom: '1.25rem' }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400, marginBottom: '1.25rem' }}>
                   {m.description}
                 </p>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
@@ -189,7 +189,7 @@ export default function CatalogueMetiers() {
                           <span
                             style={{
                               fontFamily: 'DM Mono, monospace',
-                              fontSize: '0.5rem',
+                              fontSize: '0.82rem',
                               letterSpacing: '0.06em',
                               textTransform: 'uppercase',
                               padding: '0.15rem 0.4rem',
@@ -204,7 +204,7 @@ export default function CatalogueMetiers() {
                       </>
                     )
                     const itemStyle = {
-                      fontSize: '0.82rem',
+                      fontSize: '0.95rem',
                       padding: '0.6rem 0',
                       borderBottom: '1px solid rgba(27,53,84,0.06)',
                       display: 'flex',
@@ -212,7 +212,7 @@ export default function CatalogueMetiers() {
                       gap: '0.6rem',
                       color: 'var(--mid)',
                       lineHeight: 1.5,
-                      fontWeight: 300,
+                      fontWeight: 400,
                     }
                     return t.programId ? (
                       <li key={t.titre}>
@@ -237,13 +237,13 @@ export default function CatalogueMetiers() {
       <div style={{ background: 'var(--paper)', paddingBottom: 'var(--sp-y-sm)' }}>
         <div className="section-inner" style={{ padding: '0 var(--sp-x)' }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.55)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Nouveaux métiers
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.6rem, 2.8vw, 2.4rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '0.75rem' }}>
               Des rôles qui n&apos;existaient pas il y a 5 ans.
             </h3>
-            <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, maxWidth: 680, marginBottom: '2.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, maxWidth: 680, marginBottom: '2.5rem' }}>
               L&apos;intelligence artificielle et la transition numérique font émerger de nouveaux besoins en compétences, identifiés par les grands rapports internationaux (World Economic Forum, LinkedIn, U.S. Bureau of Labor Statistics). Votre diagnostic peut intégrer ces profils dans votre plan de formation.
             </p>
           </FadeUp>
@@ -259,16 +259,16 @@ export default function CatalogueMetiers() {
               >
                 <div
                   style={{
-                    fontFamily: 'DM Mono, monospace', fontSize: '0.5rem', letterSpacing: '0.06em', textTransform: 'uppercase',
+                    fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', textTransform: 'uppercase',
                     display: 'inline-block', padding: '0.15rem 0.4rem', background: 'rgba(192,154,47,0.15)', color: '#a97f1f', marginBottom: '0.75rem',
                   }}
                 >
                   IA · Tendance
                 </div>
-                <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.98rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.5rem' }}>
+                <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.5rem' }}>
                   {m.titre}
                 </div>
-                <p style={{ fontSize: '0.8rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, margin: 0 }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400, margin: 0 }}>
                   {m.description}
                 </p>
               </motion.div>
@@ -286,7 +286,7 @@ export default function CatalogueMetiers() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.8vw, 2.8rem)', fontWeight: 700, fontStyle: 'italic', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '0.5rem' }}>
                   Votre besoin ne figure pas dans la liste ?
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'var(--mid)', fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'var(--mid)', fontWeight: 400 }}>
                   Le diagnostic identifie vos priorités réelles, au-delà de tout catalogue.
                 </div>
               </div>

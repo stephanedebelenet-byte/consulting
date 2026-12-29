@@ -39,7 +39,7 @@ const inputStyle = (hasError: boolean): React.CSSProperties => ({
   padding: '0.85rem 1rem',
   color: 'var(--ink)',
   fontFamily: 'Jost, sans-serif',
-  fontSize: '0.92rem',
+  fontSize: '1rem',
   outline: 'none',
   transition: 'border-color 0.2s',
   boxSizing: 'border-box',
@@ -49,12 +49,12 @@ function Field({ label, error, children }: { label: string; error?: string; chil
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
       <label style={{
-        fontFamily: 'DM Mono, monospace', fontSize: '0.62rem',
-        letterSpacing: '0.12em', textTransform: 'uppercase',
+        fontFamily: 'DM Mono, monospace', fontSize: '0.82rem',
+        letterSpacing: '0.05em', textTransform: 'uppercase',
         color: error ? 'rgba(200,60,60,0.8)' : 'rgba(47,111,181,0.75)',
       }}>
         {label}
-        {error && <span style={{ marginLeft: '0.5rem', fontSize: '0.6rem' }}>— {error}</span>}
+        {error && <span style={{ marginLeft: '0.5rem', fontSize: '0.82rem' }}>— {error}</span>}
       </label>
       {children}
     </div>
@@ -74,8 +74,8 @@ function ResultCard({ label, value, unit, note }: { label: string; value: string
       boxShadow: '0 2px 12px rgba(0,0,0,0.04)',
     }}>
       <div style={{
-        fontFamily: 'DM Mono, monospace', fontSize: '0.6rem',
-        letterSpacing: '0.14em', textTransform: 'uppercase',
+        fontFamily: 'DM Mono, monospace', fontSize: '0.82rem',
+        letterSpacing: '0.05em', textTransform: 'uppercase',
         color: 'var(--mid)', marginBottom: '0.9rem',
       }}>
         {label}
@@ -87,7 +87,7 @@ function ResultCard({ label, value, unit, note }: { label: string; value: string
       }}>
         {value} <span style={{ fontSize: '0.5em', fontWeight: 600, color: 'var(--blue-bright)' }}>{unit}</span>
       </div>
-      <div style={{ fontSize: '0.78rem', color: 'var(--mid)', lineHeight: 1.6 }}>{note}</div>
+      <div style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.6 }}>{note}</div>
     </div>
   )
 }
@@ -219,7 +219,7 @@ export default function CoutGlobalSimulator() {
                 }}>
                   Vos paramètres entrepôt
                 </div>
-                <p style={{ fontSize: '0.88rem', color: 'var(--mid)', marginBottom: '2rem', lineHeight: 1.7 }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', marginBottom: '2rem', lineHeight: 1.7 }}>
                   7 questions, 2 minutes. Une estimation directionnelle du coût mensuel total et sa répartition s'affiche ensuite.
                 </p>
 
@@ -322,7 +322,7 @@ export default function CoutGlobalSimulator() {
                     color: '#fff', fontSize: '1.2rem',
                   }}>🔒</div>
                   <div style={{
-                    fontFamily: 'DM Mono, monospace', fontSize: '0.68rem', letterSpacing: '0.1em',
+                    fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em',
                     textTransform: 'uppercase', color: 'var(--navy)', background: 'var(--paper)',
                     padding: '0.3rem 0.8rem',
                   }}>
@@ -340,7 +340,7 @@ export default function CoutGlobalSimulator() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.3rem', fontWeight: 800, color: 'var(--navy)', marginBottom: '0.5rem' }}>
                   Recevez votre estimation
                 </div>
-                <p style={{ fontSize: '0.88rem', color: 'var(--mid)', marginBottom: '1.75rem', lineHeight: 1.7 }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', marginBottom: '1.75rem', lineHeight: 1.7 }}>
                   Vos coordonnées nous permettent de vous recontacter si vous voulez aller plus loin. Zéro spam, zéro revente.
                 </p>
 
@@ -378,7 +378,7 @@ export default function CoutGlobalSimulator() {
                 </div>
 
                 {gateStatus === 'error' && (
-                  <p style={{ color: 'rgba(200,60,60,0.85)', fontSize: '0.8rem', fontFamily: 'DM Mono, monospace', marginBottom: '1rem' }}>
+                  <p style={{ color: 'rgba(200,60,60,0.85)', fontSize: '0.95rem', fontFamily: 'DM Mono, monospace', marginBottom: '1rem' }}>
                     Erreur d'envoi. Réessayez, ou écrivez-nous directement à contact@nextinotech.com
                   </p>
                 )}
@@ -439,7 +439,7 @@ export default function CoutGlobalSimulator() {
                 padding: '1.5rem 1.75rem', display: 'flex', alignItems: 'center', gap: '1.5rem',
                 flexWrap: 'wrap', justifyContent: 'space-between', marginBottom: '2rem',
               }}>
-                <p style={{ fontSize: '0.85rem', color: 'var(--navy)', lineHeight: 1.7, margin: 0, maxWidth: 480 }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--navy)', lineHeight: 1.7, margin: 0, maxWidth: 480 }}>
                   <strong>Estimation directionnelle</strong> — un diagnostic Nextinotech affine ce calcul selon votre contexte réel (bail négocié, âge des équipements, saisonnalité).
                 </p>
                 <a href="/contact" className="btn-primary" style={{ whiteSpace: 'nowrap' }}>Demander un diagnostic →</a>
@@ -447,12 +447,12 @@ export default function CoutGlobalSimulator() {
 
               <details style={{ marginBottom: '2rem' }}>
                 <summary style={{
-                  cursor: 'pointer', fontFamily: 'DM Mono, monospace', fontSize: '0.68rem',
-                  letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--mid)',
+                  cursor: 'pointer', fontFamily: 'DM Mono, monospace', fontSize: '0.82rem',
+                  letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)',
                 }}>
                   Comment ce calcul est fait
                 </summary>
-                <div style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.8, marginTop: '1rem', maxWidth: 680 }}>
+                <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, marginTop: '1rem', maxWidth: 680 }}>
                   <p style={{ marginBottom: '0.75rem' }}>
                     Bâtiment = surface × ratio MAD/m²/mois selon la ville (Casablanca 35-55, Rabat/Kénitra 28-45, villes secondaires 20-35, autres régions 15-25 — loyers logistiques génériques, pas un bail réel).
                   </p>
@@ -470,7 +470,7 @@ export default function CoutGlobalSimulator() {
                 style={{
                   background: 'none', border: '1px solid rgba(27,53,84,0.2)', color: 'var(--navy)',
                   padding: '0.7rem 1.4rem', cursor: 'pointer', fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase',
+                  fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase',
                 }}
               >
                 Recommencer une simulation

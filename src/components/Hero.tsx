@@ -1,15 +1,5 @@
-import { useEffect, useRef } from 'react'
-import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { gsap } from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useLocale } from '../i18n/locale'
-
-// Guard SSR : ce module est importé par le rendu statique build-time
-// (renderAppRoute, vite.config.ts) qui exécute App en Node, sans window/DOM.
-if (typeof window !== 'undefined') {
-  gsap.registerPlugin(ScrollTrigger)
-}
 
 const LINES = [
   { text: 'Transformez', italic: false },
@@ -57,61 +47,9 @@ const EDGES: [string, string][] = [
 ]
 function getNode(id: string) { return NODES.find((n) => n.id === id)! }
 
-/* Cities light up in order of distance from the Casablanca hub, then the
-   flow/pulse loop takes over — reads as the network "coming online". */
-const HUB = 'casa'
-function dist(aId: string, bId: string) {
-  const a = getNode(aId); const b = getNode(bId)
-  return Math.hypot(a.x - b.x, a.y - b.y)
-}
-const REVEAL_ORDER = [...NODES].sort((a, b) => dist(HUB, a.id) - dist(HUB, b.id)).map((n) => n.id)
-
 function NetworkSVG() {
-  const svgRef = useRef<SVGSVGElement>(null)
-  useEffect(() => {
-    if (!svgRef.current) return
-    const ctx = gsap.context(() => {
-      const reveal = gsap.timeline()
-      REVEAL_ORDER.forEach((id, i) => {
-        reveal.fromTo(
-          `[data-node="${id}"]`,
-          { opacity: 0, scale: 0 },
-          { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(2)' },
-          i * 0.09
-        )
-      })
-      EDGES.forEach(([aId, bId], i) => {
-        const order = Math.max(REVEAL_ORDER.indexOf(aId), REVEAL_ORDER.indexOf(bId))
-        reveal.fromTo(
-          `[data-edge="${i}"]`,
-          { opacity: 0 },
-          { opacity: 1, duration: 0.4 },
-          order * 0.09
-        )
-      })
-
-      const flows = svgRef.current!.querySelectorAll<SVGPathElement>('[data-flow]')
-      flows.forEach((path, i) => {
-        const len = path.getTotalLength()
-        const dashLen = len * 0.22
-        gsap.set(path, { strokeDasharray: `${dashLen} ${len - dashLen}`, strokeDashoffset: 0 })
-        gsap.to(path, { strokeDashoffset: -len, repeat: -1, duration: 4 + (i % 3), ease: 'none', delay: 1.2 })
-      })
-      const pulses = svgRef.current!.querySelectorAll<SVGCircleElement>('[data-pulse]')
-      pulses.forEach((circle) => {
-        const baseR = parseFloat(circle.getAttribute('data-base-r') || '1')
-        gsap.fromTo(circle,
-          { attr: { r: baseR }, opacity: 0.7 },
-          { attr: { r: baseR * 3.5 }, opacity: 0, repeat: -1, duration: 2.8, ease: 'power1.out', delay: 1.2 }
-        )
-      })
-    }, svgRef)
-    return () => ctx.revert()
-  }, [])
-
   return (
     <svg
-      ref={svgRef}
       viewBox="0 0 100 80"
       preserveAspectRatio="xMidYMid slice"
       aria-hidden="true"
@@ -146,28 +84,13 @@ function NetworkSVG() {
 }
 
 export default function Hero() {
-  const textVisible = true
-  const heroRef = useRef<HTMLElement>(null)
   const { locale, tr, href } = useLocale()
   const lines = locale === 'en' ? LINES_EN : LINES
   const stats = locale === 'en' ? STATS_EN : STATS
 
-  /* ─ Parallax on scroll ─ */
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.to('[data-hero-bg]', {
-        yPercent: 10,
-        ease: 'none',
-        scrollTrigger: { trigger: heroRef.current, start: 'top top', end: 'bottom top', scrub: true },
-      })
-    }, heroRef)
-    return () => ctx.revert()
-  }, [])
-
   return (
     <section
       id="hero"
-      ref={heroRef}
       style={{
         minHeight: '100svh',
         background: 'linear-gradient(180deg, #ffffff 0%, #ffffff 70%, var(--dark-2) 100%)',
@@ -212,8 +135,8 @@ export default function Hero() {
         <div style={{
           writingMode: 'vertical-rl',
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.58rem',
-          letterSpacing: '0.18em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           color: 'var(--mid)',
           textTransform: 'uppercase',
         }}>
@@ -229,17 +152,14 @@ export default function Hero() {
         padding: '0 var(--sp-x)', width: '100%',
       }}>
         {/* Eyebrow */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+        <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.65rem',
-            letterSpacing: '0.2em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             color: 'var(--mid)',
-            marginBottom: '2.5rem',
+            marginBottom: '1.5rem',
             display: 'flex',
             alignItems: 'center',
             gap: '1rem',
@@ -247,31 +167,24 @@ export default function Hero() {
         >
           <span style={{ display: 'block', width: 32, height: 1, background: 'var(--blue-bright)' }} />
           {tr('Cabinet indépendant · Supply Chain · Casablanca, Maroc', 'Independent Firm · Supply Chain · Casablanca, Morocco')}
-        </motion.div>
+        </div>
 
         {/* ── Headline — 4 lines mask-reveal ── */}
-        <h1 style={{ margin: 0, marginBottom: '3.5rem' }}>
+        <h1 style={{ margin: 0, marginBottom: '2rem' }}>
           {lines.map((line, i) => (
             <div
               key={i}
               style={{
                 overflow: 'hidden',
-                fontSize: 'clamp(2.4rem, 10.5vw, 14rem)',
-                lineHeight: 0.88,
+                fontSize: 'clamp(2.4rem, min(8vw, 11svh), 6.5rem)',
+                lineHeight: 1,
                 // Place pour les jambages (p, y, g) que le masque coupait,
                 // compensée par la marge pour garder l'interligne.
                 paddingBottom: '0.2em',
                 marginBottom: '-0.12em',
               }}
             >
-              <motion.div
-                initial={{ y: '130%', opacity: 0 }}
-                animate={textVisible ? { y: '0%', opacity: 1 } : {}}
-                transition={{
-                  duration: 1.0,
-                  ease: [0.16, 1, 0.3, 1],
-                  delay: 0.3 + i * 0.14,
-                }}
+              <div
                 style={{
                   display: 'block',
                   fontFamily: 'Manrope, sans-serif',
@@ -283,7 +196,7 @@ export default function Hero() {
                 }}
               >
                 {line.text}
-              </motion.div>
+              </div>
             </div>
           ))}
         </h1>
@@ -295,13 +208,10 @@ export default function Hero() {
           gap: '4rem',
           alignItems: 'end',
         }}>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.9 }}
+          <p
             style={{
               fontSize: 'clamp(0.95rem, 1.2vw, 1.05rem)',
-              fontWeight: 300,
+              fontWeight: 400,
               color: 'var(--dark-muted)',
               maxWidth: 460,
               lineHeight: 1.85,
@@ -315,35 +225,29 @@ export default function Hero() {
               <>An independent Supply Chain consulting and advisory firm, dedicated to Moroccan SMEs and mid-caps.
               Our only allegiance is to your business case.</>
             )}
-          </motion.p>
+          </p>
 
-          <motion.div
+          <div
             style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 1.1 }}
           >
             <Link to={href('/contact')} className="btn-primary" style={{ whiteSpace: 'normal', textAlign: 'center', maxWidth: '100%' }}>
               {tr('Réserver un échange gratuit →', 'Book a free call →')}
             </Link>
-            <Link to={href('/conseil')} className="btn-ghost" style={{ whiteSpace: 'normal', textAlign: 'center', maxWidth: '100%' }}>
-              {tr('Nos offres', 'Our offers')}
+            <Link to={href('/formation')} className="btn-ghost" style={{ whiteSpace: 'normal', textAlign: 'center', maxWidth: '100%' }}>
+              {tr('Voir les formations 2027', 'See 2027 training dates')}
             </Link>
-          </motion.div>
+          </div>
         </div>
       </div>
 
       {/* ── Stats bar ── */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 1.4 }}
+      <div
         style={{
           position: 'absolute',
           bottom: 0, left: 0, right: 0,
           zIndex: 2,
           display: 'grid',
-          gridTemplateColumns: `repeat(${stats.length}, 1fr)`,
+          gridTemplateColumns: `repeat(${stats.length}, minmax(0, 1fr))`,
           background: 'rgba(255,255,255,0.85)',
           backdropFilter: 'blur(24px) saturate(1.4)',
           WebkitBackdropFilter: 'blur(24px) saturate(1.4)',
@@ -354,7 +258,7 @@ export default function Hero() {
           <div
             key={s.label}
             style={{
-              padding: '1.4rem 1.8rem',
+              padding: '1.2rem clamp(0.6rem, 2vw, 1.8rem)',
               borderRight: i < stats.length - 1 ? '1px solid var(--border)' : 'none',
             }}
           >
@@ -362,7 +266,7 @@ export default function Hero() {
             <div className="stat-label">{s.label}</div>
           </div>
         ))}
-      </motion.div>
+      </div>
     </section>
   )
 }

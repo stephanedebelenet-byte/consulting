@@ -36,6 +36,10 @@ export default function ConseilPage() {
           'Diagnosis, DDMRP, system selection and deployment, part-time supply chain direction — with no allegiance to any vendor.'
         )}
         tag={tr('NEXTINOTECH CONSEIL · TERRAIN', 'NEXTINOTECH CONSULTING · FIELD-TESTED')}
+        actions={[
+          { label: tr('Réserver un échange gratuit →', 'Book a free call →'), to: href('/contact') },
+          { label: tr('Voir nos références', 'See our references'), to: href('/references') },
+        ]}
       />
       {locale === 'fr' && (
         <section style={{ background: 'var(--paper)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>

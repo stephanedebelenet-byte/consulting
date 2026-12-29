@@ -36,8 +36,8 @@ const h2: React.CSSProperties = {
 }
 const eyebrow: React.CSSProperties = {
   fontFamily: 'DM Mono, monospace',
-  fontSize: '0.6rem',
-  letterSpacing: '0.2em',
+  fontSize: '0.82rem',
+  letterSpacing: '0.05em',
   textTransform: 'uppercase',
   color: 'var(--blue-bright)',
   marginBottom: '1rem',
@@ -63,7 +63,7 @@ export default function FormationProgramme({ p }: { p: Programme }) {
       <section style={{ background: 'var(--paper)', padding: 'var(--sp-y) var(--sp-x)' }}>
         <div className="section-inner" style={{ maxWidth: 820 }}>
           <FadeUp>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.6vw, 1.3rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: 0 }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.6vw, 1.3rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: 0 }}>
               {programmeIntro(p)}
             </p>
           </FadeUp>
@@ -85,8 +85,8 @@ export default function FormationProgramme({ p }: { p: Programme }) {
                 { label: 'Prix', val: `${p.price} · ${p.unit}` },
               ].map((m) => (
                 <div key={m.label} style={{ background: '#fff', padding: '1.1rem 1.3rem' }}>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '0.35rem' }}>{m.label}</div>
-                  <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 500, color: 'var(--navy)' }}>{m.val}</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '0.35rem' }}>{m.label}</div>
+                  <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 500, color: 'var(--navy)' }}>{m.val}</div>
                 </div>
               ))}
             </div>
@@ -113,7 +113,7 @@ export default function FormationProgramme({ p }: { p: Programme }) {
           <FadeUp>
             <div style={eyebrow}>Public</div>
             <h2 style={h2}>À qui s&apos;adresse cette formation.</h2>
-            <ul style={{ margin: 0, paddingLeft: '1.2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.9, color: 'var(--ink)', fontWeight: 300 }}>
+            <ul style={{ margin: 0, paddingLeft: '1.2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.9, color: 'var(--ink)', fontWeight: 400 }}>
               {p.public.map((x) => <li key={x}>{x}</li>)}
             </ul>
           </FadeUp>
@@ -131,8 +131,8 @@ export default function FormationProgramme({ p }: { p: Programme }) {
             {p.modules.map((m, i) => (
               <FadeUp key={m} delay={i * 0.04}>
                 <div style={{ background: '#fff', padding: '1.4rem clamp(1.25rem, 3vw, 2rem)', display: 'flex', gap: '1rem', alignItems: 'baseline' }}>
-                  <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.7rem', color: 'var(--blue-bright)', minWidth: 24 }}>{String(i + 1).padStart(2, '0')}</span>
-                  <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.6, color: 'var(--ink)', fontWeight: 300 }}>{m}</span>
+                  <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', color: 'var(--blue-bright)', minWidth: 24 }}>{String(i + 1).padStart(2, '0')}</span>
+                  <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.6, color: 'var(--ink)', fontWeight: 400 }}>{m}</span>
                 </div>
               </FadeUp>
             ))}
@@ -148,10 +148,10 @@ export default function FormationProgramme({ p }: { p: Programme }) {
           <FadeUp>
             <div style={eyebrow}>Inclus</div>
             <h2 style={h2}>Ce qui est compris.</h2>
-            <ul style={{ margin: '0 0 2.5rem', paddingLeft: '1.2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.9, color: 'var(--ink)', fontWeight: 300 }}>
+            <ul style={{ margin: '0 0 2.5rem', paddingLeft: '1.2rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.9, color: 'var(--ink)', fontWeight: 400 }}>
               {p.inclus.map((x) => <li key={x}>{x}</li>)}
             </ul>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: 0 }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: 0 }}>
               <strong style={{ fontWeight: 600 }}>Financement.</strong> Convention de formation remise à l&apos;inscription
               pour prise en charge par votre entreprise, un Contrat Spécial de Formation (CSF) OFPPT ou un dossier GIAC.
             </p>
@@ -170,7 +170,7 @@ export default function FormationProgramme({ p }: { p: Programme }) {
             <FadeUp key={f.q} delay={i * 0.04}>
               <div style={{ borderTop: '1px solid var(--border)', padding: '1.6rem 0' }}>
                 <h3 style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.02rem', fontWeight: 600, color: 'var(--navy)', margin: '0 0 0.5rem' }}>{f.q}</h3>
-                <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.96rem', lineHeight: 1.75, color: 'var(--mid)', margin: 0, fontWeight: 300 }}>{f.a}</p>
+                <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.75, color: 'var(--mid)', margin: 0, fontWeight: 400 }}>{f.a}</p>
               </div>
             </FadeUp>
           ))}
@@ -182,14 +182,14 @@ export default function FormationProgramme({ p }: { p: Programme }) {
         <div className="section-inner" style={{ maxWidth: 820 }}>
           <FadeUp>
             <h2 style={{ ...h2, color: '#fff', margin: '0 0 1.25rem' }}>S&apos;inscrire ou demander un devis.</h2>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'rgba(235,232,225,0.6)', fontWeight: 300, margin: '0 0 2rem' }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'rgba(235,232,225,0.85)', fontWeight: 400, margin: '0 0 2rem' }}>
               Réponse sous 24h. Précisez votre besoin (inter-entreprise, intra, dates souhaitées).
             </p>
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <a href={trainingContactLink(WA, p.title)} target="_blank" rel="noopener noreferrer" style={cta(true)}>Demander via WhatsApp →</a>
               <a href={trainingContactLink(EMAIL, p.title)} style={cta(false)}>Par email</a>
             </div>
-            <p style={{ marginTop: '2.5rem', fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', color: 'rgba(235,232,225,0.55)', fontWeight: 300 }}>
+            <p style={{ marginTop: '2.5rem', fontFamily: 'Jost, sans-serif', fontSize: '1rem', color: 'rgba(235,232,225,0.85)', fontWeight: 400 }}>
               Voir le{' '}
               <Link to="/formation" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>catalogue complet des {PROGRAMMES.length} formations</Link>{' '}
               ou la{' '}
@@ -211,7 +211,7 @@ function cta(primary: boolean): React.CSSProperties {
     border: primary ? '1px solid var(--blue-bright)' : '1px solid rgba(255,255,255,0.25)',
     color: '#fff',
     fontFamily: 'Jost, sans-serif',
-    fontSize: '0.9rem',
+    fontSize: '1rem',
     fontWeight: 600,
     letterSpacing: '0.04em',
     textDecoration: 'none',

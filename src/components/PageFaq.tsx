@@ -31,9 +31,9 @@ function Item({ item }: { item: PageFaqItem }) {
         {open && (
           <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.35, ease }} style={{ overflow: 'hidden' }}>
             <div style={{ paddingBottom: '1.6rem', maxWidth: 780 }}>
-              <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>{item.a}</p>
+              <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>{item.a}</p>
               {item.link && (
-                <Link to={item.link.to} style={{ display: 'inline-block', marginTop: '0.9rem', fontFamily: 'DM Mono, monospace', fontSize: '0.68rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--navy)', textDecoration: 'none', borderBottom: '1px solid var(--navy)' }}>
+                <Link to={item.link.to} style={{ display: 'inline-block', marginTop: '0.9rem', fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--navy)', textDecoration: 'none', borderBottom: '1px solid var(--navy)' }}>
                   {item.link.label} →
                 </Link>
               )}
@@ -53,7 +53,7 @@ export default function PageFaq() {
     <section id="faq-page" style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
       <div className="section-inner">
         <div style={{ maxWidth: 640, marginBottom: '2.5rem' }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             Questions fréquentes
           </div>
           <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 4vw, 5rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>

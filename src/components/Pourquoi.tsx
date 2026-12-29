@@ -1,10 +1,7 @@
-import { useRef, useEffect } from 'react'
+import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { gsap } from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useLocale } from '../i18n/locale'
 
-gsap.registerPlugin(ScrollTrigger)
 
 const pilliers = [
   {
@@ -124,40 +121,9 @@ function FadeUp({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 }
 
 export default function Pourquoi() {
-  const methodRef = useRef<HTMLDivElement>(null)
-  const trackRef = useRef<HTMLDivElement>(null)
   const { locale, tr, href } = useLocale()
   const displayPilliers = locale === 'en' ? pilliers_en : pilliers
   const displaySteps = locale === 'en' ? steps_en : steps
-
-  useEffect(() => {
-    // Le scroll-jack horizontal pinné est un pattern desktop — sous 640px il
-    // fuit hors de son conteneur (débordement horizontal constaté sur toute
-    // la page) et l'UX de scroll-jack au toucher est de toute façon mauvaise.
-    // Le CSS mobile (index.css) bascule la piste en scroll horizontal natif à la place.
-    if (window.innerWidth < 640) return
-    const ctx = gsap.context(() => {
-      const section = methodRef.current
-      const track = trackRef.current
-      if (!section || !track) return
-      const scrollDist = track.scrollWidth - window.innerWidth + 160
-      if (scrollDist <= 0) return
-      gsap.to(track, {
-        x: -scrollDist,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: section,
-          start: 'top top',
-          end: () => `+=${scrollDist}`,
-          scrub: 1.5,
-          pin: true,
-          anticipatePin: 1,
-          invalidateOnRefresh: true,
-        },
-      })
-    })
-    return () => ctx.revert()
-  }, [])
 
   return (
     <>
@@ -167,9 +133,9 @@ export default function Pourquoi() {
           <FadeUp>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.55)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -183,7 +149,7 @@ export default function Pourquoi() {
                 lineHeight: 0.92,
                 letterSpacing: '-0.025em',
                 marginBottom: '2rem',
-                maxWidth: 16,
+                maxWidth: 820,
               }}
             >
               {tr("La place vide que nous avons décidé d'occuper.", 'The empty seat we decided to fill.')}
@@ -193,9 +159,9 @@ export default function Pourquoi() {
                 fontSize: '1.05rem',
                 color: 'var(--mid)',
                 maxWidth: 540,
-                marginBottom: '6rem',
+                marginBottom: '2rem',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
               }}
             >
               {tr(
@@ -221,9 +187,9 @@ export default function Pourquoi() {
                 >
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.65rem',
-                    letterSpacing: '0.14em',
-                    color: 'rgba(47,111,181,0.5)',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
+                    color: 'var(--blue-bright)',
                     textTransform: 'uppercase',
                     paddingTop: '0.35rem',
                   }}>
@@ -246,7 +212,7 @@ export default function Pourquoi() {
                       fontSize: '1rem',
                       color: 'var(--mid)',
                       lineHeight: 1.8,
-                      fontWeight: 300,
+                      fontWeight: 400,
                       maxWidth: 480,
                     }}
                   >
@@ -286,25 +252,25 @@ export default function Pourquoi() {
         </div>
       </div>
 
-      {/* ── Méthode 5 étapes — horizontal scroll ── */}
-      <div ref={methodRef} style={{ background: 'var(--navy)' }}>
+      {/* ── Méthode 5 étapes — grille ── */}
+      <div style={{ background: 'var(--navy)' }}>
         <div
           className="method-outer"
           style={{
-            height: '100svh',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'center',
-            padding: '0 5rem',
-            overflow: 'hidden',
+            padding: 'var(--sp)',
+            maxWidth: 1400,
+            margin: '0 auto',
           }}
         >
           <div style={{ marginBottom: '3rem', flexShrink: 0 }}>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(192,154,47,0.55)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--gold-light)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -329,33 +295,31 @@ export default function Pourquoi() {
           </div>
 
           <div className="method-track-wrap" style={{ overflow: 'visible', flexShrink: 0 }}>
-            <div ref={trackRef} className="method-track" style={{ display: 'flex', gap: '1px', width: 'max-content' }}>
+            <div className="method-track">
               {displaySteps.map((step, idx) => (
                 <div
                   key={step.num}
                   style={{
-                    width: '34vw',
-                    minWidth: 340,
                     background: idx === 2 ? 'var(--gold)' : 'rgba(255,255,255,0.03)',
                     borderTop: `2px solid ${idx === 2 ? 'var(--gold)' : 'rgba(255,255,255,0.06)'}`,
-                    padding: '3rem',
+                    padding: '2rem',
                     flexShrink: 0,
                   }}
                 >
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.6rem',
-                    letterSpacing: '0.18em',
-                    color: idx === 2 ? 'rgba(10,20,32,0.55)' : 'rgba(192,154,47,0.55)',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
+                    color: idx === 2 ? '#0e1f30' : 'var(--gold-light)',
                     textTransform: 'uppercase',
-                    marginBottom: '3rem',
+                    marginBottom: '1.25rem',
                   }}>
                     {tr(`Étape ${step.num}`, `Step ${step.num}`)}
                   </div>
                   <h3
                     style={{
                       fontFamily: 'Manrope, sans-serif',
-                      fontSize: 'clamp(2.5rem, 3.5vw, 4.5rem)',
+                      fontSize: 'clamp(1.5rem, 2.2vw, 2rem)',
                       fontWeight: 800,
                       lineHeight: 0.92,
                       letterSpacing: '-0.02em',
@@ -367,19 +331,19 @@ export default function Pourquoi() {
                   </h3>
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.65rem',
-                    letterSpacing: '0.1em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: idx === 2 ? 'rgba(10,20,32,0.5)' : 'rgba(192,154,47,0.5)',
+                    color: idx === 2 ? '#0e1f30' : 'var(--gold-light)',
                     marginBottom: '2rem',
                   }}>
                     {step.sub}
                   </div>
                   <p style={{
-                    fontSize: '0.92rem',
-                    color: idx === 2 ? 'rgba(10,20,32,0.65)' : 'rgba(245,243,238,0.65)',
+                    fontSize: '1rem',
+                    color: idx === 2 ? '#0e1f30' : 'rgba(245,243,238,0.85)',
                     lineHeight: 1.75,
-                    fontWeight: 300,
+                    fontWeight: 400,
                   }}>
                     {step.desc}
                   </p>
@@ -387,12 +351,11 @@ export default function Pourquoi() {
               ))}
 
               <div style={{
-                width: '34vw',
-                minWidth: 340,
+                gridColumn: '1 / -1',
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'center',
-                padding: '3rem',
+                padding: '2rem',
                 flexShrink: 0,
               }}>
                 <h3 style={{
@@ -406,11 +369,11 @@ export default function Pourquoi() {
                   {tr(<>Prêt à diagnostiquer votre supply chain&nbsp;?</>, <>Ready to diagnose your supply chain&nbsp;?</>)}
                 </h3>
                 <p style={{
-                  fontSize: '0.92rem',
-                  color: 'rgba(245,243,238,0.65)',
+                  fontSize: '1rem',
+                  color: 'rgba(245,243,238,0.85)',
                   marginBottom: '2.5rem',
                   lineHeight: 1.75,
-                  fontWeight: 300,
+                  fontWeight: 400,
                 }}>
                   {tr(
                     'Un premier échange de 30 minutes, sans engagement, pour qualifier votre situation.',

@@ -28,10 +28,10 @@ export default function DSCTeaser() {
           transition={{ duration: 0.5 }}
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(47,111,181,0.55)',
+            color: 'var(--blue-bright)',
             marginBottom: '1.5rem',
           }}
         >
@@ -62,7 +62,7 @@ export default function DSCTeaser() {
                 {tr('Pas un recrutement.', 'Not a hire.')}
               </span>
             </h2>
-            <p style={{ fontSize: '0.98rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, maxWidth: 480, marginBottom: '1.75rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, maxWidth: 480, marginBottom: '1.75rem' }}>
               {tr(
                 "Direction opérationnelle de votre supply chain en 3 phases — de l'audit à la passation — sans les délais ni le coût fixe d'un recrutement CDI.",
                 'Operational direction of your supply chain in 3 phases — from audit to handover — without the delays or fixed cost of a full-time hire.'
@@ -87,9 +87,9 @@ export default function DSCTeaser() {
             {chiffres.map((c) => (
               <div key={c.tag} style={{ borderLeft: '2px solid var(--blue-bright)', paddingLeft: '1.25rem' }}>
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.2rem, 2vw, 1.7rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1 }}>
-                  {c.price} <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', fontWeight: 400, letterSpacing: '0.08em', color: 'var(--mid)' }}>{c.unit}</span>
+                  {c.price} <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', fontWeight: 400, letterSpacing: '0.05em', color: 'var(--mid)' }}>{c.unit}</span>
                 </div>
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>
                   {c.tag}
                 </div>
               </div>

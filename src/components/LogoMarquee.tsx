@@ -43,8 +43,8 @@ export default function LogoMarquee() {
       <div
         style={{
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.6rem',
-          letterSpacing: '0.18em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           textTransform: 'uppercase',
           color: 'rgba(227,226,226,0.4)',
           textAlign: 'center',

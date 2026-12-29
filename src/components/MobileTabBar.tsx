@@ -49,8 +49,8 @@ export default function MobileTabBar() {
   const tabs = [
     { label: tr('Accueil', 'Home'), href: href('/'), icon: IconHome, match: (p: string) => p === '/' },
     // Unités métier (voir Nav.tsx) : Académie, Conseil, Digital.
-    { label: tr('Académie', 'Academy'), href: '/formation', icon: IconSchool, match: (p: string) => p === '/formation' || p.startsWith('/formation') || p.startsWith('/ingenierie-formation') },
     { label: tr('Conseil', 'Consulting'), href: href('/conseil'), icon: IconBriefcase, match: (p: string) => ['/conseil', '/prestations', '/direction-supply-chain-temps-partage', '/directeur-logistique-mi-temps', '/directeur-achats-mi-temps', '/dsc-vs-recrutement-cdi', '/accompagnement-oea'].includes(p) },
+    { label: tr('Académie', 'Academy'), href: '/formation', icon: IconSchool, match: (p: string) => p === '/formation' || p.startsWith('/formation') || p.startsWith('/ingenierie-formation') },
     { label: 'Digital', icon: IconTools, action: () => setToolsOpen(!toolsOpen), match: (p: string) => p === '/control-tower' || p.startsWith('/outils') || p.startsWith('/demo') },
     { label: tr('Menu', 'Menu'), icon: menuOpen ? IconX : IconMenu2, action: () => setMenuOpen(!menuOpen), match: () => false },
   ]
@@ -75,7 +75,7 @@ export default function MobileTabBar() {
           const content = (
             <>
               <Icon size={22} stroke={1.6} color={active ? 'var(--blue-bright)' : 'var(--mid)'} />
-              <span style={{ fontSize: '0.6rem', fontFamily: 'DM Mono, monospace', letterSpacing: '0.04em', color: active ? 'var(--blue-bright)' : 'var(--mid)' }}>
+              <span style={{ fontSize: '0.72rem', fontFamily: 'Jost, sans-serif', letterSpacing: 0, color: active ? 'var(--blue-bright)' : 'var(--mid)' }}>
                 {tab.label}
               </span>
             </>
@@ -136,7 +136,7 @@ export default function MobileTabBar() {
               }}
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
-                <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.6)' }}>
+                <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
                   Nextinotech Digital
                 </span>
                 <button onClick={() => setToolsOpen(false)} aria-label={tr('Fermer', 'Close')} style={{ background: 'none', border: 'none', padding: 0 }}>
@@ -159,7 +159,7 @@ export default function MobileTabBar() {
                   {label}
                 </Link>
               ))}
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.45)', margin: '1.25rem 0 0.75rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.45)', margin: '1.25rem 0 0.75rem' }}>
                 {tr('Simulateurs & démos gratuits', 'Free simulators & demos')}
               </div>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem' }}>

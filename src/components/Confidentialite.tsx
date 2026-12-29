@@ -135,7 +135,7 @@ export default function Confidentialite() {
     <section style={{ background: 'var(--paper)', padding: 'var(--sp-y) var(--sp-x)' }}>
       <div className="section-inner" style={{ maxWidth: 780 }}>
         <FadeUp>
-          <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1rem, 1.5vw, 1.15rem)', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 300, margin: '0 0 3rem' }}>
+          <p style={{ fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1rem, 1.5vw, 1.15rem)', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 400, margin: '0 0 3rem' }}>
             Cette page décrit quelles données Nextinotech collecte via ce site, pourquoi, avec qui elles sont
             partagées, et comment exercer vos droits.
           </p>
@@ -147,7 +147,7 @@ export default function Confidentialite() {
               <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.3rem, 2.4vw, 1.7rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--navy)', margin: '0 0 1rem' }}>
                 {s.titre}
               </h2>
-              <div className="legal-body" style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.98rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300 }}>
+              <div className="legal-body" style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400 }}>
                 {s.corps}
               </div>
             </div>

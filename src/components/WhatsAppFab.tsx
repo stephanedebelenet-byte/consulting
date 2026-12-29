@@ -57,7 +57,7 @@ export default function WhatsAppFab() {
         }
         .wa-fab:hover .wa-fab-label { opacity: 1; transform: translateX(0); }
         @media (max-width: 767px) {
-          .wa-fab { left: 1rem; right: auto; bottom: calc(64px + 0.9rem); width: 50px; height: 50px; }
+          .wa-fab { right: 0.75rem; bottom: calc(64px + 0.75rem); width: 48px; height: 48px; }
           .wa-fab-label { display: none; }
         }
       `}</style>

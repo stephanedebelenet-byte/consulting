@@ -1,6 +1,4 @@
-﻿import { useEffect, useRef } from 'react'
-import { gsap } from 'gsap'
-import { useLocale } from '../i18n/locale'
+﻿import { useLocale } from '../i18n/locale'
 
 const ROW1 = [
   'Renault-Nissan',
@@ -67,32 +65,6 @@ function MarqueeRow({
   direction?: 1 | -1
   accentEvery?: number
 }) {
-  const trackRef = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    const track = trackRef.current!
-    const totalWidth = track.scrollWidth / 2
-
-    const tween = gsap.to(track, {
-      x: direction === 1 ? -totalWidth : totalWidth,
-      duration: direction === 1 ? 32 : 28,
-      ease: 'none',
-      repeat: -1,
-      modifiers: {
-        x: gsap.utils.unitize((x: string) => {
-          const v = parseFloat(x) % totalWidth
-          return direction === 1 ? v : v
-        }),
-      },
-    })
-
-    if (direction === -1) {
-      gsap.set(track, { x: -totalWidth / 2 })
-    }
-
-    return () => { tween.kill() }
-  }, [direction])
-
   const doubled = [...items, ...items]
 
   return (
@@ -104,30 +76,31 @@ function MarqueeRow({
       }}
     >
       <div
-        ref={trackRef}
+        className="marquee-track"
         style={{
+          animationDirection: direction === 1 ? 'normal' : 'reverse',
           display: 'flex',
           width: 'max-content',
-          willChange: 'transform',
         }}
       >
         {doubled.map((item, i) => (
           <span
             key={i}
+            aria-hidden={i >= items.length || undefined}
             style={{
               display: 'inline-flex',
               alignItems: 'center',
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.68rem',
-              letterSpacing: '0.14em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: i % accentEvery === 0 ? 'rgba(227,226,226,0.85)' : 'rgba(227,226,226,0.28)',
+              color: i % accentEvery === 0 ? 'rgba(227,226,226,0.85)' : 'rgba(227,226,226,0.65)',
               whiteSpace: 'nowrap',
               padding: '0 2rem',
             }}
           >
             {item}
-            <span style={{ marginLeft: '2rem', color: 'rgba(227,226,226,0.2)' }}>◆</span>
+            <span aria-hidden="true" style={{ marginLeft: '2rem', color: 'var(--blue-bright-on-dark)' }}>◆</span>
           </span>
         ))}
       </div>

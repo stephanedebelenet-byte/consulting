@@ -77,7 +77,7 @@ export default function Contact() {
     padding: '0.85rem 1rem',
     color: 'var(--ink)',
     fontFamily: 'Jost, sans-serif',
-    fontSize: '0.9rem',
+    fontSize: '1rem',
     outline: 'none',
     transition: 'border-color 0.2s',
     boxSizing: 'border-box',
@@ -94,6 +94,7 @@ export default function Contact() {
 
       <div
         ref={ref}
+        className="contact-grid"
         style={{
           maxWidth: 1200, margin: '0 auto', padding: 'var(--sp)',
           display: 'grid', gridTemplateColumns: '1fr 1.1fr', gap: '6rem', alignItems: 'start',
@@ -101,11 +102,11 @@ export default function Contact() {
       >
         {/* Left — editorial */}
         <motion.div
-          initial={{ opacity: 0, x: -40 }}
-          animate={inView ? { opacity: 1, x: 0 } : {}}
+          initial={{ opacity: 0, y: 12 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
-          <div className="section-tag" style={{ color: 'rgba(47,111,181,0.9)' }}>{tr('Prenons contact', "Let's talk")}</div>
+          <div className="section-tag" style={{ color: 'var(--blue-bright)' }}>{tr('Prenons contact', "Let's talk")}</div>
           <h2 style={{
             fontFamily: 'Manrope, sans-serif',
             fontSize: 'clamp(2.2rem, 4vw, 4rem)',
@@ -141,15 +142,15 @@ export default function Contact() {
             ]).map(({ tag, label, href }) => (
               <div key={label} style={{ display: 'flex', alignItems: 'baseline', gap: '1rem' }}>
                 <span style={{
-                  fontFamily: 'DM Mono, monospace', fontSize: '0.55rem',
-                  letterSpacing: '0.14em', textTransform: 'uppercase',
-                  color: 'rgba(47,111,181,0.7)', flexShrink: 0, width: 28,
+                  fontFamily: 'DM Mono, monospace', fontSize: '0.82rem',
+                  letterSpacing: '0.05em', textTransform: 'uppercase',
+                  color: 'var(--blue-bright)', flexShrink: 0, width: 48,
                 }}>{tag}</span>
                 {href
-                  ? <a href={href} style={{ fontSize: '0.9rem', color: 'var(--mid)', textDecoration: 'none', transition: 'color 0.2s' }}
+                  ? <a href={href} style={{ fontSize: '1rem', color: 'var(--mid)', textDecoration: 'none', transition: 'color 0.2s' }}
                       onMouseEnter={e => ((e.target as HTMLElement).style.color = 'var(--blue-bright)')}
                       onMouseLeave={e => ((e.target as HTMLElement).style.color = 'var(--mid)')}>{label}</a>
-                  : <span style={{ fontSize: '0.9rem', color: 'var(--mid)' }}>{label}</span>
+                  : <span style={{ fontSize: '1rem', color: 'var(--mid)' }}>{label}</span>
                 }
               </div>
             ))}
@@ -174,7 +175,7 @@ export default function Contact() {
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </a>
-            <p style={{ marginTop: '0.6rem', fontSize: '0.78rem', color: 'var(--mid)', fontFamily: 'DM Mono, monospace', letterSpacing: '0.03em' }}>
+            <p style={{ marginTop: '0.6rem', fontSize: '0.82rem', color: 'var(--mid)', fontFamily: 'DM Mono, monospace', letterSpacing: '0.03em' }}>
               {tr('Technopark Casablanca — 3ème étage · Route de Nouaceur, Casablanca', 'Technopark Casablanca — 3rd floor · Route de Nouaceur, Casablanca')}
             </p>
           </div>
@@ -182,14 +183,15 @@ export default function Contact() {
 
         {/* Right — form */}
         <motion.div
-          initial={{ opacity: 0, x: 40 }}
-          animate={inView ? { opacity: 1, x: 0 } : {}}
+          className="contact-form"
+          initial={{ opacity: 0, y: 12 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
         >
           <div style={{
             background: '#ffffff',
             border: '1px solid rgba(27,53,84,0.12)',
-            padding: '3rem',
+            padding: 'clamp(1.5rem, 4vw, 3rem)',
             position: 'relative',
             overflow: 'hidden',
             boxShadow: '0 2px 12px rgba(0,0,0,0.04)',
@@ -212,12 +214,12 @@ export default function Contact() {
                   <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.4rem', color: 'var(--navy)', marginBottom: '0.75rem' }}>
                     {tr('Message envoyé.', 'Message sent.')}
                   </h3>
-                  <p style={{ color: 'var(--mid)', fontSize: '0.9rem', lineHeight: 1.7 }}>
+                  <p style={{ color: 'var(--mid)', fontSize: '1rem', lineHeight: 1.7 }}>
                     {tr("Nous revenons vers vous sous 24h ouvrées pour fixer l'échange découverte.", 'We will get back to you within 24 business hours to schedule the discovery call.')}
                   </p>
                   <button
                     onClick={() => { setStatus('idle'); setForm({ nom: '', email: '', tel: '', besoin: '', message: '' }) }}
-                    style={{ marginTop: '2rem', background: 'none', border: '1px solid rgba(47,111,181,0.4)', color: 'var(--blue-bright)', padding: '0.6rem 1.4rem', cursor: 'pointer', fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.12em', textTransform: 'uppercase' }}
+                    style={{ marginTop: '2rem', background: 'none', border: '1px solid rgba(47,111,181,0.4)', color: 'var(--blue-bright)', padding: '0.6rem 1.4rem', cursor: 'pointer', fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase' }}
                   >
                     {tr('Nouveau message', 'New message')}
                   </button>
@@ -229,10 +231,10 @@ export default function Contact() {
                   </div>
 
                   {/* Nom + Email */}
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                  <div className="contact-fields" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                     <FieldWrap label={tr('Nom *', 'Name *')} error={errors.nom}>
                       <input
-                        type="text" placeholder="Ahmed" value={form.nom}
+                        type="text" autoComplete="name" placeholder="Ahmed" value={form.nom}
                         onChange={e => setForm(f => ({ ...f, nom: e.target.value }))}
                         onFocus={e => (e.target.style.borderColor = 'rgba(47,111,181,0.6)')}
                         onBlur={e => (e.target.style.borderColor = errors.nom ? 'rgba(200,60,60,0.55)' : 'rgba(27,53,84,0.16)')}
@@ -241,7 +243,7 @@ export default function Contact() {
                     </FieldWrap>
                     <FieldWrap label="Email *" error={errors.email}>
                       <input
-                        type="email" placeholder={tr('vous@entreprise.ma', 'you@company.com')} value={form.email}
+                        type="email" autoComplete="email" placeholder={tr('vous@entreprise.ma', 'you@company.com')} value={form.email}
                         onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
                         onFocus={e => (e.target.style.borderColor = 'rgba(47,111,181,0.6)')}
                         onBlur={e => (e.target.style.borderColor = errors.email ? 'rgba(200,60,60,0.55)' : 'rgba(27,53,84,0.16)')}
@@ -251,10 +253,10 @@ export default function Contact() {
                   </div>
 
                   {/* Téléphone + Besoin */}
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                  <div className="contact-fields" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                     <FieldWrap label={tr('Téléphone', 'Phone')}>
                       <input
-                        type="tel" placeholder="+212 6XX XXX XXX" value={form.tel}
+                        type="tel" autoComplete="tel" placeholder="+212 6XX XXX XXX" value={form.tel}
                         onChange={e => setForm(f => ({ ...f, tel: e.target.value }))}
                         onFocus={e => (e.target.style.borderColor = 'rgba(47,111,181,0.6)')}
                         onBlur={e => (e.target.style.borderColor = 'rgba(27,53,84,0.16)')}
@@ -265,7 +267,7 @@ export default function Contact() {
                       <select
                         value={form.besoin}
                         onChange={e => setForm(f => ({ ...f, besoin: e.target.value }))}
-                        style={{ ...inputStyle('besoin'), appearance: 'none', cursor: 'pointer', color: form.besoin ? 'var(--ink)' : 'rgba(27,53,84,0.35)' }}
+                        style={{ ...inputStyle('besoin'), appearance: 'none', cursor: 'pointer', color: form.besoin ? 'var(--ink)' : 'var(--mid)' }}
                       >
                         <option value="" disabled>{tr('Choisir...', 'Choose...')}</option>
                         {besoins.map(b => <option key={b} value={b} style={{ background: '#ffffff', color: 'var(--ink)' }}>{b}</option>)}
@@ -286,7 +288,7 @@ export default function Contact() {
                   </FieldWrap>
 
                   {status === 'error' && (
-                    <p style={{ color: 'rgba(200,60,60,0.85)', fontSize: '0.82rem', fontFamily: 'DM Mono, monospace' }}>
+                    <p style={{ color: 'rgba(200,60,60,0.85)', fontSize: '0.95rem', fontFamily: 'DM Mono, monospace' }}>
                       {tr('Erreur d’envoi. Écrivez-nous directement à contact@nextinotech.com', 'Sending error. Email us directly at contact@nextinotech.com')}
                     </p>
                   )}
@@ -301,7 +303,7 @@ export default function Contact() {
                       border: 'none',
                       padding: '1rem 2rem',
                       fontWeight: 700,
-                      fontSize: '0.9rem',
+                      fontSize: '1rem',
                       cursor: status === 'sending' ? 'wait' : 'pointer',
                       letterSpacing: '0.04em',
                       fontFamily: 'Jost, sans-serif',
@@ -312,7 +314,7 @@ export default function Contact() {
                     {status === 'sending' ? tr('Envoi en cours...', 'Sending...') : tr('Envoyer ma demande →', 'Send my request →')}
                   </motion.button>
 
-                  <p style={{ textAlign: 'center', fontSize: '0.72rem', color: 'var(--mid)', fontFamily: 'DM Mono, monospace', letterSpacing: '0.08em' }}>
+                  <p style={{ textAlign: 'center', fontSize: '0.82rem', color: 'var(--mid)', fontFamily: 'DM Mono, monospace', letterSpacing: '0.05em' }}>
                     {tr('GRATUIT · SANS ENGAGEMENT · RÉPONSE SOUS 24H', 'FREE · NO OBLIGATION · REPLY WITHIN 24H')}
                   </p>
                 </motion.form>
@@ -327,16 +329,15 @@ export default function Contact() {
 
 function FieldWrap({ label, error, children }: { label: string; error?: string; children: React.ReactNode }) {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-      <label style={{
-        fontFamily: 'DM Mono, monospace', fontSize: '0.58rem',
-        letterSpacing: '0.14em', textTransform: 'uppercase',
-        color: error ? 'rgba(200,60,60,0.8)' : 'rgba(47,111,181,0.75)',
+    <label style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+      <span style={{
+        fontSize: '1rem', fontWeight: 500,
+        color: error ? '#b3302f' : 'var(--navy)',
       }}>
         {label}
-        {error && <span style={{ marginLeft: '0.5rem', fontSize: '0.55rem' }}>{error}</span>}
-      </label>
+        {error && <span style={{ marginLeft: '0.5rem', fontSize: '0.82rem' }}>{error}</span>}
+      </span>
       {children}
-    </div>
+    </label>
   )
 }

@@ -44,7 +44,7 @@ export default function EvenementPage() {
             >
               Une question avant de vous inscrire ?
             </div>
-            <div style={{ fontSize: '0.9rem', color: 'var(--mid)', fontWeight: 300 }}>
+            <div style={{ fontSize: '1rem', color: 'var(--mid)', fontWeight: 400 }}>
               Écrivez-nous — réponse sous 24h.
             </div>
           </div>

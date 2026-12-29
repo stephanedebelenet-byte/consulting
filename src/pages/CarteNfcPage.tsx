@@ -55,7 +55,7 @@ export default function CarteNfcPage() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.05rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.6rem' }}>
                   {p.title}
                 </div>
-                <div style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.65, fontWeight: 300 }}>
+                <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.65, fontWeight: 400 }}>
                   {p.desc}
                 </div>
               </div>
@@ -83,7 +83,7 @@ export default function CarteNfcPage() {
             >
               Envie d'essayer ?
             </div>
-            <div style={{ fontSize: '0.9rem', color: 'var(--mid)', fontWeight: 300 }}>
+            <div style={{ fontSize: '1rem', color: 'var(--mid)', fontWeight: 400 }}>
               Pour vous-même ou pour toute une équipe — sur devis.
             </div>
           </div>

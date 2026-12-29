@@ -110,8 +110,8 @@ function RefCard({ r, index }: RefCardProps) {
           top: '1.5rem',
           left: '1.5rem',
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.6rem',
-          letterSpacing: '0.16em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           textTransform: 'uppercase',
           color: 'var(--blue-bright)',
           background: 'rgba(10,20,32,0.7)',
@@ -136,10 +136,10 @@ function RefCard({ r, index }: RefCardProps) {
           {r.client}
         </h3>
         <p style={{
-          fontSize: '0.9rem',
+          fontSize: '1rem',
           color: 'var(--dark-muted)',
           lineHeight: 1.75,
-          fontWeight: 300,
+          fontWeight: 400,
           marginBottom: '1.5rem',
           maxWidth: r.span === 2 ? 560 : undefined,
         }}>
@@ -150,8 +150,8 @@ function RefCard({ r, index }: RefCardProps) {
           alignItems: 'center',
           gap: '0.5rem',
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.62rem',
-          letterSpacing: '0.1em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           textTransform: 'uppercase',
           color: 'var(--blue-bright)',
         }}>
@@ -178,8 +178,8 @@ function LogoWall() {
     >
       <div style={{
         fontFamily: 'DM Mono, monospace',
-        fontSize: '0.62rem',
-        letterSpacing: '0.18em',
+        fontSize: '0.82rem',
+        letterSpacing: '0.05em',
         textTransform: 'uppercase',
         color: 'var(--dark-muted)',
         marginBottom: '2.5rem',
@@ -256,9 +256,9 @@ export default function References() {
           >
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.45)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -290,7 +290,7 @@ export default function References() {
               fontSize: '1rem',
               color: 'var(--dark-muted)',
               lineHeight: 1.8,
-              fontWeight: 300,
+              fontWeight: 400,
               maxWidth: 440,
               margin: 0,
             }}
@@ -335,8 +335,8 @@ export default function References() {
             fontFamily: 'Manrope, sans-serif',
             fontSize: 'clamp(1.2rem, 2vw, 1.8rem)',
             fontStyle: 'italic',
-            fontWeight: 300,
-            color: 'rgba(27,53,84,0.55)',
+            fontWeight: 400,
+            color: 'var(--mid)',
             margin: 0,
           }}>
             Votre secteur n&apos;est peut-être pas encore dans la liste.

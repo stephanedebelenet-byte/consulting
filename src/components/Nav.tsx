@@ -115,8 +115,8 @@ const CABINET_ITEMS_EN: SimpleItem[] = [
 ]
 
 const NAV_ENTRIES_EN: NavEntry[] = [
-  { kind: 'dropdown', id: 'academie', label: 'Academy' },
   { kind: 'dropdown', id: 'conseil', label: 'Consulting' },
+  { kind: 'dropdown', id: 'academie', label: 'Academy' },
   { kind: 'dropdown', id: 'digital', label: 'Digital' },
   { kind: 'dropdown', id: 'cabinet', label: 'Firm' },
   { kind: 'link', id: 'carriere', label: 'Careers', href: '/carriere' },
@@ -125,15 +125,15 @@ const NAV_ENTRIES_EN: NavEntry[] = [
 
 type GroupId = 'academie' | 'conseil' | 'digital' | 'cabinet'
 
-// Les 3 unités métier en tête, dans l'ordre historique du site (la formation
-// d'abord), puis Cabinet, Carrière et Ressources en accès secondaires.
+// Les 3 unités métier en tête, le conseil d'abord puis la formation (mission
+// principale du cabinet, 29/12/2026), puis Cabinet, Carrière et Ressources en accès secondaires.
 type NavEntry =
   | { kind: 'dropdown'; id: GroupId; label: string }
   | { kind: 'link'; id: 'carriere' | 'ressources'; label: string; href: string }
 
 const NAV_ENTRIES: NavEntry[] = [
-  { kind: 'dropdown', id: 'academie', label: 'Académie' },
   { kind: 'dropdown', id: 'conseil', label: 'Conseil' },
+  { kind: 'dropdown', id: 'academie', label: 'Académie' },
   { kind: 'dropdown', id: 'digital', label: 'Digital' },
   { kind: 'dropdown', id: 'cabinet', label: 'Cabinet' },
   { kind: 'link', id: 'carriere', label: 'Carrière', href: '/carriere' },
@@ -159,7 +159,7 @@ function SimpleList({ items, onNavigate }: { items: SimpleItem[]; onNavigate: ()
             }}
           >
             {item.label}
-            <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.28)' }}>
+            <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.28)' }}>
               {tr('Bientôt', 'Soon')}
             </span>
           </span>
@@ -286,7 +286,7 @@ function NavGroup({ id, label, active, openId, setOpenId }: { id: GroupId; label
             }}
           >
             {unitNames[id] && (
-              <div style={{ padding: '1rem 1.25rem 0.25rem', fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--mid)' }}>
+              <div style={{ padding: '1rem 1.25rem 0.25rem', fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--mid)' }}>
                 {unitNames[id]}
               </div>
             )}
@@ -306,7 +306,7 @@ function NavGroup({ id, label, active, openId, setOpenId }: { id: GroupId; label
             />
             {id === 'digital' && (
               <>
-                <div style={{ padding: '0.75rem 1.25rem 0', fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.45)' }}>
+                <div style={{ padding: '0.75rem 1.25rem 0', fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.45)' }}>
                   {tr('Simulateurs & démos gratuits', 'Free simulators & demos')}
                 </div>
                 <ToolsGrid onNavigate={() => setOpenId(null)} />
@@ -562,7 +562,7 @@ export default function Nav() {
                   ] as const
               ).map(([unit, items]) => (
                 <div key={unit} style={{ marginBottom: '2rem' }}>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.4)', marginBottom: '0.75rem' }}>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.4)', marginBottom: '0.75rem' }}>
                     {unit}
                   </div>
                   {items.map(({ label, href: itemHref }, i) => (
@@ -581,7 +581,7 @@ export default function Nav() {
               ))}
 
               <div style={{ marginBottom: '2rem' }}>
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.4)', marginBottom: '0.75rem' }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', letterSpacing: '0.04em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.4)', marginBottom: '0.75rem' }}>
                   {tr('Cabinet', 'Firm')}
                 </div>
                 {(locale === 'en' ? CABINET_ITEMS_EN : CABINET_ITEMS).map(({ label, href: itemHref }, i) => (
@@ -628,7 +628,7 @@ export default function Nav() {
                     display: 'inline-block',
                     fontFamily: 'DM Mono, monospace',
                     fontSize: '0.75rem',
-                    letterSpacing: '0.08em',
+                    letterSpacing: '0.04em',
                     color: 'var(--mid)',
                     textDecoration: 'none',
                     border: '1px solid rgba(27,53,84,0.18)',
@@ -645,8 +645,8 @@ export default function Nav() {
               transition={{ delay: 0.5 }}
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.65rem',
-                letterSpacing: '0.12em',
+                fontSize: '0.72rem',
+                letterSpacing: '0.04em',
                 textTransform: 'uppercase',
                 color: 'rgba(27,53,84,0.35)',
                 display: 'flex', gap: '1.5rem', flexWrap: 'wrap', marginBottom: 'auto',

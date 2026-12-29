@@ -123,10 +123,10 @@ function StickyCard({
         <div style={{ position: 'relative', zIndex: 2 }}>
           <div style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.18em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(47,111,181,0.65)',
+            color: 'var(--blue-bright)',
             marginBottom: '0.75rem',
           }}>
             {item.type}
@@ -159,10 +159,10 @@ function StickyCard({
               }} />
               <span style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.62rem',
-                letterSpacing: '0.08em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.55)',
+                color: 'var(--mid)',
               }}>
                 {item.duration}
               </span>
@@ -181,10 +181,10 @@ function StickyCard({
               }} />
               <span style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.62rem',
-                letterSpacing: '0.08em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.55)',
+                color: 'var(--mid)',
               }}>
                 {item.audience}
               </span>
@@ -194,10 +194,10 @@ function StickyCard({
 
         {/* Center — description */}
         <p style={{
-          fontSize: '0.92rem',
+          fontSize: '1rem',
           color: 'var(--dark-muted)',
           lineHeight: 1.8,
-          fontWeight: 300,
+          fontWeight: 400,
           position: 'relative',
           zIndex: 2,
         }}>
@@ -229,10 +229,10 @@ function StickyCard({
           </div>
           <div style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.56rem',
-            letterSpacing: '0.12em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(27,53,84,0.4)',
+            color: 'var(--mid)',
             textAlign: 'right',
             marginBottom: '1.75rem',
           }}>
@@ -243,9 +243,9 @@ function StickyCard({
             to="/formation"
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.68rem',
+              fontSize: '0.82rem',
               fontWeight: 600,
-              letterSpacing: '0.1em',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
               color: 'var(--navy)',
               textDecoration: 'none',
@@ -290,10 +290,10 @@ export default function Formation() {
         >
           <div style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(47,111,181,0.5)',
+            color: 'var(--blue-bright)',
             marginBottom: '1.5rem',
           }}>
             07 / Formation & Enseignement
@@ -327,7 +327,7 @@ export default function Formation() {
                 fontSize: '1rem',
                 color: 'var(--dark-muted)',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
                 maxWidth: 440,
                 margin: '0 0 1.25rem',
               }}>
@@ -336,10 +336,10 @@ export default function Formation() {
               </p>
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.6rem',
-                letterSpacing: '0.14em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(47,111,181,0.6)',
+                color: 'var(--blue-bright)',
               }}>
                 39 programmes · 7 domaines — Supply Chain, Opérationnel, Lean, Management, Finance, Projet, Carrière
               </div>
@@ -405,7 +405,7 @@ export default function Formation() {
               background: 'var(--blue-bright)',
               color: '#ffffff',
               fontFamily: 'Jost, sans-serif',
-              fontSize: '0.9rem',
+              fontSize: '1rem',
               fontWeight: 700,
               textDecoration: 'none',
               letterSpacing: '0.04em',

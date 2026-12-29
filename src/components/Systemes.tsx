@@ -167,9 +167,9 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
           transition={{ delay: index * 0.07 }}
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.18em',
-            color: 'rgba(47,111,181,0.45)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
           }}
         >
@@ -183,9 +183,9 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: index * 0.07 }}
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.85rem',
+            fontSize: '0.95rem',
             fontWeight: 500,
-            letterSpacing: '0.1em',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             color: 'var(--blue-bright)',
             whiteSpace: 'nowrap',
@@ -214,7 +214,7 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
         <div style={{
           fontFamily: 'DM Mono, monospace',
           fontSize: '1.1rem',
-          color: open ? 'var(--blue-bright)' : 'rgba(27,53,84,0.3)',
+          color: open ? 'var(--blue-bright)' : 'var(--mid)',
           transition: 'color 0.2s, transform 0.3s',
           transform: open ? 'rotate(45deg)' : 'none',
           lineHeight: 1,
@@ -235,10 +235,10 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
           >
             <div style={{ paddingBottom: '3.5rem', paddingLeft: 64 + 40 }}>
               <p style={{
-                fontSize: '0.95rem',
+                fontSize: '1rem',
                 color: 'var(--dark-muted)',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
                 marginBottom: '2.5rem',
               }}>
                 {s.tagline}
@@ -264,10 +264,10 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
                     {/* Tier name */}
                     <div style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.6rem',
-                      letterSpacing: '0.18em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
-                      color: tier.featured ? 'rgba(47,111,181,0.8)' : 'rgba(27,53,84,0.5)',
+                      color: tier.featured ? 'rgba(47,111,181,0.8)' : 'var(--mid)',
                       marginBottom: '0.75rem',
                     }}>
                       {tier.name}
@@ -289,10 +289,10 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
                     {/* Duration */}
                     <div style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.62rem',
-                      letterSpacing: '0.1em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
-                      color: 'rgba(27,53,84,0.5)',
+                      color: 'var(--mid)',
                       marginBottom: '1.25rem',
                       paddingBottom: '1.25rem',
                       borderBottom: '1px solid rgba(27,53,84,0.08)',
@@ -302,10 +302,10 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
 
                     {/* Description */}
                     <div style={{
-                      fontSize: '0.88rem',
-                      color: 'rgba(27,53,84,0.7)',
+                      fontSize: '0.95rem',
+                      color: 'var(--mid)',
                       lineHeight: 1.65,
-                      fontWeight: 300,
+                      fontWeight: 400,
                     }}>
                       {tier.desc}
                     </div>
@@ -318,10 +318,10 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
                   {s.results.map((r) => (
                     <div key={r} style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.62rem',
-                      letterSpacing: '0.1em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
-                      color: 'rgba(47,111,181,0.6)',
+                      color: 'var(--blue-bright)',
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.5rem',
@@ -335,8 +335,8 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
                     to={s.demoLink}
                     style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.68rem',
-                      letterSpacing: '0.08em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
                       color: 'var(--navy)',
                       border: '1px solid var(--navy)',
@@ -354,8 +354,8 @@ function SystemRow({ s, index }: { s: typeof systems[0]; index: number }) {
                     to={href(s.moreLink)}
                     style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.68rem',
-                      letterSpacing: '0.08em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
                       color: '#fff',
                       background: 'var(--blue-bright)',
@@ -393,9 +393,9 @@ export default function Systemes() {
           <div>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.45)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -417,7 +417,7 @@ export default function Systemes() {
             fontSize: '1rem',
             color: 'var(--dark-muted)',
             lineHeight: 1.8,
-            fontWeight: 300,
+            fontWeight: 400,
             maxWidth: 440,
           }}>
             {tr(
