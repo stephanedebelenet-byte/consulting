@@ -357,7 +357,7 @@ export const BLOG_INDEX = [
     "title": "Projet 2027 et TIC sur les cigarettes électroniques",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "L’article 5 du projet publié inscrit les cigarettes électroniques au tableau des taxes intérieures de consommation, avec une quotité proposée de 100…",
+    "description": "Loi de finances 2027 : la taxe intérieure de consommation sur les cigarettes électroniques est fixée à 100 DH par unité au 1er janvier 2027. Calcul et pièces.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -366,7 +366,7 @@ export const BLOG_INDEX = [
     "title": "Viandes et animaux vivants dans le projet 2027",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "L’article 3 du projet mentionne les animaux domestiques vivants des espèces bovine, ovine, caprine et camélidé ainsi que leurs viandes et abats,…",
+    "description": "Loi de finances 2027 : animaux vivants, viandes et abats bovins, ovins, caprins et camélidés importés en franchise de droits et exonérés de TVA à l’importation.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -375,7 +375,7 @@ export const BLOG_INDEX = [
     "title": "Projet 2027 et régime douanier du Mondial 2030",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "L’article 6 du projet prévoit un régime douanier de faveur lié à la Coupe du monde 2030.",
+    "description": "Loi de finances 2027 : qui peut importer en franchise pour la Coupe du monde 2030, quelles taxes sont exonérées, jusqu’à quelle date et à quelles conditions.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -384,7 +384,7 @@ export const BLOG_INDEX = [
     "title": "Préparer la transition tarifaire entre décembre et janvier",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Une commande émise en décembre peut être déclarée en janvier.",
+    "description": "Commande de décembre, déclaration de janvier : quel tarif douanier s’applique au Maroc ? La date qui compte est celle de l’enregistrement de la déclaration.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -402,7 +402,7 @@ export const BLOG_INDEX = [
     "title": "Revente en l’état et biens d’investissement : classifier les flux",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Le projet d’avance à l’importation vise certaines marchandises revendues en l’état et exclut notamment les biens d’investissement.",
+    "description": "L’avance fiscale de 3 % à l’importation vise les marchandises revendues en l’état et exclut les biens d’investissement. Comment séparer les deux flux.",
     "image": "/images/hero-warehouse.webp"
   },
   {

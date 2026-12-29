@@ -11,7 +11,7 @@ schema: "Article"
 
 [Lire en arabe](/ar/blog/guide-fr-ar-09)
 
-Au 11 novembre 2026, cette analyse porte sur le projet publié le 23 octobre. Vérifiez le texte définitif et ses modalités avant toute modification des déclarations.
+**Mise à jour du 29 décembre 2026 : la loi de finances 2027 est votée et publiée.** La méthode ci-dessous reste la même : passez vos lignes du statut « projet » au statut « texte publié ».
 
 ## Mesures à préparer
 
@@ -21,7 +21,7 @@ Un registre opérationnel relie une disposition à une décision. Saisissez la r
 
 Pour l’avance à l’importation, associez la ligne juridique au calcul de trésorerie et aux cas exclus. Avant de clôturer, exigez un test sur une déclaration type et une comparaison avec le résultat attendu. Suivez chaque semaine le nombre de changements sans responsable ni preuve.
 
-[Ministère des Finances, projet de loi de finances 2027](https://www.finances.gov.ma/Publication/db/2027/corps-PLF2027-fr.pdf)
+[Source officielle : Bulletin officiel n° 7568 bis, loi de finances n° 60-26 pour 2027](https://www.finances.gov.ma/Publication/db/2027/BO_7568-bis_Fr.pdf)
 
 ## À lire ensuite
 
