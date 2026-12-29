@@ -10,6 +10,8 @@ import { useEffect } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { PRESTATIONS_ANCHORS } from '../components/ServicesRedirect'
 import { useLocale } from '../i18n/locale'
+import OfferGuide from '../components/OfferGuide'
+import { CONSEIL_GUIDE } from '../data/offerGuides'
 import ServiceAnswers from '../components/ServiceAnswers'
 import { FAMILLES, MISSIONS, missionsDe } from '../data/missions'
 
@@ -64,6 +66,7 @@ export default function ConseilPage() {
           </div>
         </section>
       )}
+      {locale === 'fr' && <OfferGuide sections={CONSEIL_GUIDE} maxWidth={1040} bg="var(--paper)" />}
       <ServiceAnswers scope="conseil" />
       <Pourquoi />
       <Statement text={tr('Le bon logiciel ne vaut rien sans la bonne méthode.', 'The right software is worthless without the right method.')} bg="var(--paper)" />

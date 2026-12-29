@@ -838,7 +838,7 @@ export const PROGRAMMES = [
     num: '31',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Gestion des Stocks et des Approvisionnements',
     subtitle: 'Fiabiliser les paramètres de réapprovisionnement, le stock de sécurité et le niveau de service à partir de vos données.',
     duration: '2 jours (indicatif)',
@@ -865,7 +865,7 @@ export const PROGRAMMES = [
     num: '32',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Prévision de la Demande et Planification des Approvisionnements',
     subtitle: 'Construire une prévision exploitable, mesurer ses erreurs et traduire les besoins en décisions d’approvisionnement.',
     duration: '2 jours (indicatif)',
@@ -892,7 +892,7 @@ export const PROGRAMMES = [
     num: '33',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Performance et Risques Fournisseurs — SRM',
     subtitle: 'Segmenter les fournisseurs critiques, évaluer leur performance et préparer des plans de maîtrise des risques.',
     duration: '2 jours (indicatif)',
@@ -919,7 +919,7 @@ export const PROGRAMMES = [
     num: '34',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Power BI pour la Logistique et la Supply Chain',
     subtitle: 'Transformer des exports ERP ou Excel en tableaux de bord logistiques lisibles et actualisables.',
     duration: '2 jours (indicatif)',
@@ -946,7 +946,7 @@ export const PROGRAMMES = [
     num: '35',
     domaine: 'operationnel',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Logistique E-commerce et Fulfillment',
     subtitle: 'Organiser la préparation de commandes unitaires, l’expédition, le dernier kilomètre et les retours.',
     duration: '2 jours (indicatif)',
@@ -973,7 +973,7 @@ export const PROGRAMMES = [
     num: '36',
     domaine: 'operationnel',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Logistique de la Chaîne du Froid et des Produits Sensibles',
     subtitle: 'Maîtriser les points de contrôle du stockage et du transport sous température dirigée, selon le secteur concerné.',
     duration: '2 jours (indicatif)',
@@ -1000,7 +1000,7 @@ export const PROGRAMMES = [
     num: '37',
     domaine: 'operationnel',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Transport Routier : Coûts, Flotte et Performance',
     subtitle: 'Comprendre le coût complet d’une opération transport et structurer le suivi des transporteurs et de la flotte.',
     duration: '2 jours (indicatif)',
@@ -1027,7 +1027,7 @@ export const PROGRAMMES = [
     num: '38',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Risques et Continuité de la Supply Chain',
     subtitle: 'Identifier les dépendances critiques, prioriser les scénarios de rupture et préparer des réponses opérationnelles.',
     duration: '2 jours (indicatif)',
@@ -1054,7 +1054,7 @@ export const PROGRAMMES = [
     num: '39',
     domaine: 'sc',
     format: 'intra',
-    badge: 'Proposition · à valider',
+    badge: 'Intra-entreprise · sur devis',
     title: 'Qualité des Données de Référence Supply Chain',
     subtitle: 'Fiabiliser les données articles, fournisseurs et sites qui alimentent vos ERP, prévisions, stocks et outils logistiques.',
     duration: '1 jour (indicatif)',
@@ -1348,13 +1348,15 @@ export function programmeFaq(p: Programme): { q: string; a: string }[] {
           ? 'Tarif par participant, en inter-entreprise.'
           : p.format === 'coaching'
             ? 'Facturation par session.'
-            : 'Tarif forfaitaire pour un groupe de votre entreprise, contenu adapté à votre secteur.'
+            : p.unit.includes('participant')
+              ? 'Tarif par participant, en intra-entreprise, contenu adapté à votre site.'
+              : 'Tarif forfaitaire pour un groupe de votre entreprise, contenu adapté à votre secteur.'
       } Le prix comprend : ${listeFr(p.inclus)}.`,
     },
     {
       q: `À qui s'adresse la formation ${t} ?`,
       a: `Elle s'adresse en priorité aux profils suivants : ${listeFr(p.public)}. ${
-        p.group === 'Sur mesure' ? 'La taille du groupe est définie avec vous.' : `Groupe de ${p.group}, pour garder des échanges individualisés.`
+        p.group === 'Sur mesure' ? 'La taille du groupe est définie avec vous.' : `Groupe : ${p.group.toLowerCase()}, pour garder des échanges individualisés.`
       }`,
     },
     {
@@ -1582,5 +1584,5 @@ export const importCourseSchema = {
 
 export const catalogueMeta = {
   title: 'Formations Supply Chain, Lean, Management, Finance, Projet & Carrière — Nextinotech',
-  description: "39 programmes de formation sur 7 domaines : Supply Chain, Opérationnel, Lean, Management, Finance, Gestion de Projet, Carrière & Bien-être. Inter et intra-entreprise. Calendrier 2026 et programmation 2027 sur demande.",
+  description: "39 programmes de formation sur 7 domaines : Supply Chain, Opérationnel, Lean, Management, Finance, Gestion de Projet, Carrière & Bien-être. Inter et intra-entreprise. Programmation 2027 sur demande.",
 }

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 
@@ -122,7 +122,10 @@ export default function PageHero({
         <h1 style={{ margin: 0, marginBottom: subtitle ? '2.5rem' : 0 }}>
           <div style={{ overflow: 'hidden' }}>
             {words.map((word, i) => (
-              <span key={i} style={{ display: 'inline-block', overflow: 'hidden', marginRight: '0.3em' }}>
+              // L'espace après chaque mot est nécessaire : sans lui, le H1 est lu
+              // « Cabinetdeconseil » par les moteurs et les lecteurs d'écran.
+              <Fragment key={i}>
+              <span style={{ display: 'inline-block', overflow: 'hidden', marginRight: '0.25em' }}>
                 <motion.span
                   initial={{ y: '110%' }}
                   animate={{ y: '0%' }}
@@ -140,7 +143,8 @@ export default function PageHero({
                 >
                   {word}
                 </motion.span>
-              </span>
+              </span>{' '}
+              </Fragment>
             ))}
           </div>
 

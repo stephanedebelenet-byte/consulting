@@ -68,6 +68,15 @@ const OFFERS: Record<string, OfferLink> = {
   formBurnout: { to: '/formation/prevenir-burnout', label: 'Formation Prévenir le Burnout', desc: '1 jour, gérer son énergie et sa charge.' },
   formMaturite: { to: '/formation/maturite-logistique', label: 'Formation Maturité Logistique', desc: '1 jour à Casablanca, grille de maturité fournie.' },
   formDistance: { to: '/formation/cursus-sc-distance', label: 'Cursus Supply Chain 100 % à distance', desc: '6 semaines en visioconférence, 4 500 MAD TTC.' },
+  formStocks: { to: '/formation/gestion-stocks-approvisionnements', label: 'Formation Gestion des Stocks et Approvisionnements', desc: 'Stock de sécurité, point de commande et ABC/XYZ sur vos données.' },
+  formPrevision: { to: '/formation/prevision-demande-approvisionnements', label: 'Formation Prévision de la Demande', desc: 'Méthodes simples, mesure des erreurs et plan d’approvisionnement.' },
+  formSrm: { to: '/formation/performance-risques-fournisseurs-srm', label: 'Formation Performance et Risques Fournisseurs', desc: 'Évaluer, suivre et sécuriser son panel fournisseurs.' },
+  formPowerBi: { to: '/formation/power-bi-logistique-supply-chain', label: 'Formation Power BI Logistique & Supply Chain', desc: 'Tableaux de bord construits sur des données logistiques.' },
+  formEcom: { to: '/formation/logistique-ecommerce-fulfillment', label: 'Formation Logistique E-commerce', desc: 'Préparation, expédition et retours des commandes en ligne.' },
+  formFroid: { to: '/formation/logistique-chaine-froid-produits-sensibles', label: 'Formation Chaîne du Froid', desc: 'Produits sensibles : températures, contrôles et traçabilité.' },
+  formTransport: { to: '/formation/transport-routier-couts-performance', label: 'Formation Transport Routier : Coûts et Performance', desc: 'Prix de revient, flotte et indicateurs de transport.' },
+  formRisques: { to: '/formation/risques-continuite-supply-chain', label: 'Formation Risques et Continuité Supply Chain', desc: 'Repérer les points faibles et préparer un plan de continuité.' },
+  formDonnees: { to: '/formation/qualite-donnees-reference-supply-chain', label: 'Formation Qualité des Données Supply Chain', desc: 'Fiabiliser articles, fournisseurs et nomenclatures.' },
 }
 
 const VILLES: [RegExp, string, string][] = [
@@ -82,6 +91,16 @@ const VILLES: [RegExp, string, string][] = [
 // Motif (sur texte sans accents, en minuscules) → offres, par ordre de
 // pertinence. Les motifs précis passent avant les motifs larges.
 const RULES: [RegExp, (keyof typeof OFFERS)[]][] = [
+  // Formations ajoutées au catalogue : sans règle, elles ne recevaient aucun lien (29/12/2026).
+  [/power bi/, ['formPowerBi', 'formFinance']],
+  [/chaine du froid|temperature dirigee|frigorifique/, ['formFroid', 'dirLog']],
+  [/e-?commerce|fulfillment/, ['formEcom', 'formPrepa']],
+  [/gestion des stocks|stock de securite|point de commande|abc.?xyz|methode abc|formule de wilson/, ['formStocks', 'conseil', 'demoAps']],
+  [/prevision de la demande|previsions de vente|\bmape\b/, ['formPrevision', 'formSop', 'demoAps']],
+  [/risques? fournisseurs?|evaluation (des )?fournisseurs?|\bsrm\b/, ['formSrm', 'dirAchats']],
+  [/cout de revient du transport|transport routier/, ['formTransport', 'demoTms', 'dirLog']],
+  [/plan de continuite|continuite d'activite|resilience/, ['formRisques', 'dsc']],
+  [/master data|donnees de reference|qualite des donnees/, ['formDonnees', 'formAmoa']],
   [/control tower|tour de controle/, ['controlTower', 'demoWms', 'demoTms']],
   [/\boea\b|operateur economique agree/, ['oea', 'formDouane']],
   [/douan|dedouan|admission temporaire|regime suspensif|incoterm|credit documentaire|transitaire/, ['formDouane', 'oea', 'formImport']],
@@ -154,8 +173,26 @@ export function missionLinkFor(post: { title: string; keywords?: string; descrip
   return { to: `/missions/${hit.id}`, label: hit.titre, desc: `${hit.accroche.split('. ')[0].replace(/\.$/, '')}. ${hit.duree}.` }
 }
 
+// Articles très lus dont le rapprochement automatique par mots-clés tombait sur
+// une offre hors sujet (Search Console, 29/12/2026). Début du titre au format slug.
+const PINNED: [string, (keyof typeof OFFERS)[]][] = [
+  ['formule-de-wilson', ['formStocks', 'conseil', 'demoAps']],
+  ['gestion-des-stocks-les-12-methodes', ['formStocks', 'conseil', 'demoAps']],
+  ['fifo-fefo-lifo', ['formStocks', 'demoWms', 'conseil']],
+  ['certification-apics-cpim', ['formDdmrp', 'formStocks', 'formCatalogue']],
+  ['certification-pmp', ['formProjet', 'formAmoa', 'formCatalogue']],
+  ['grille-salariale', ['formRl', 'carriere', 'formCarriere']],
+  ['salaire-responsable-logistique', ['formRl', 'carriere', 'formCarriere']],
+  ['devenir-consultant-freelance', ['formAmoa', 'formCarriere', 'carriere']],
+  ['surestaries', ['formDouane', 'formImport', 'dirLog']],
+  ['certificat-d-origine-eur1', ['formDouane', 'formImport', 'oea']],
+]
+
 /** Les 3 offres les plus proches du sujet d'un article (titre prioritaire sur les mots-clés). */
 export function offerLinksFor(post: { title: string; keywords?: string; description?: string }): OfferLink[] {
+  const slug = foldText(post.title)
+  const pinned = PINNED.find(([start]) => slug.startsWith(start))
+  if (pinned) return pinned[1].map((k) => OFFERS[k])
   const title = norm(post.title)
   const rest = norm(`${post.keywords ?? ''} ${post.description ?? ''}`)
   const score = new Map<string, number>()

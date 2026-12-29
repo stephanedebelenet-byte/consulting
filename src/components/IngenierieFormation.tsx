@@ -568,7 +568,7 @@ export default function IngenierieFormation() {
           </FadeUp>
           <FadeUp delay={0.02}>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '2rem' }}>
-              {['100% de dossiers de financement acceptés à ce jour', 'Statut tiers payant auprès des organismes financeurs', 'Dernier délai pour démarrer : 30 septembre 2026'].map((badge) => (
+              {['100% de dossiers de financement acceptés à ce jour', 'Statut tiers payant auprès des organismes financeurs', 'Plans de formation 2027 : dossiers en préparation'].map((badge) => (
                 <div
                   key={badge}
                   style={{
@@ -635,7 +635,7 @@ export default function IngenierieFormation() {
           </FadeUp>
           <FadeUp delay={0.22}>
             <p style={{ fontSize: '0.9rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, maxWidth: 780, marginBottom: '1.5rem' }}>
-              Le dépôt du dossier de financement GIAC/OFPPT doit intervenir avant le 31 octobre 2026. Notre mission dure 6 à 8 semaines, diagnostic compris — c&apos;est pourquoi nous ne pouvons plus accepter de nouvelle mission après le 30 septembre 2026 pour ce cycle : au-delà, il ne reste plus assez de temps pour livrer un dossier complet dans les délais. Nous vérifions le calendrier exact de votre GIAC sectoriel dès le premier échange. Comptez ensuite généralement quelques mois entre le dépôt d&apos;un dossier complet et le remboursement effectif ; nous vous donnons un calendrier prévisionnel personnalisé dès le diagnostic.
+              Pour 2027, les dates de dépôt sont à confirmer auprès de l&apos;OFPPT et du GIAC de votre secteur. Notre mission dure 6 à 8 semaines, diagnostic compris : lancez-la assez tôt pour déposer un dossier complet dans les délais. Nous vérifions le calendrier exact de votre GIAC sectoriel dès le premier échange. Comptez ensuite généralement quelques mois entre le dépôt d&apos;un dossier complet et le remboursement effectif ; nous vous donnons un calendrier prévisionnel personnalisé dès le diagnostic.
             </p>
           </FadeUp>
           <FadeUp delay={0.24}>
