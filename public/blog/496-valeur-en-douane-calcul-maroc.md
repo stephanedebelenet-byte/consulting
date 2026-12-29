@@ -33,6 +33,33 @@ Selon les cas, doivent être ajoutés au prix payé :
 
 ::stat:: CIF — la valeur rendue frontière (coût, assurance, fret) qui sert de base aux droits et taxes à l'import
 
+## Exemple de calcul de la valeur en douane
+
+Un importateur achète des marchandises **200 000 dirhams FOB**. Le fret jusqu'au port marocain coûte 18 000 dirhams et l'assurance 1 000 dirhams.
+
+| Élément | Montant |
+|---|---|
+| Prix payé au fournisseur (FOB) | 200 000 dirhams |
+| Fret jusqu'au Maroc | + 18 000 dirhams |
+| Assurance | + 1 000 dirhams |
+| **Valeur en douane** | **219 000 dirhams** |
+
+Avec un droit d'importation de 10 %, pris ici comme simple exemple, le droit est de 21 900 dirhams. Calculé sur le seul prix FOB, il serait de 20 000 dirhams : la déclaration serait fausse de 1 900 dirhams, avant même la TVA.
+
+Si la facture est en devises, la conversion se fait au taux publié par Bank Al-Maghrib le jour ouvrable qui précède l'enregistrement de la déclaration.
+
+## Que faut-il ajouter selon l'Incoterm ?
+
+| Incoterm de la facture | À ajouter pour obtenir la valeur en douane |
+|---|---|
+| EXW | Transport dans le pays de départ, chargement, fret et assurance jusqu'au Maroc |
+| FOB | Fret et assurance jusqu'au Maroc |
+| CFR | Assurance |
+| CIF | Rien en principe : fret et assurance sont déjà inclus |
+| DDP | Rien, et les droits, taxes et transport après importation se retirent s'ils sont distincts du prix |
+
+Dans tous les cas, vérifiez aussi les autres éléments de la liste ci-dessus, comme les moules ou les redevances. Pour choisir la bonne règle, voir [le guide des Incoterms au Maroc](/blog/incoterms-au-maroc-le-guide-pratique-pour-importateurs-et).
+
 ## Ce qui peut être déduit, sous conditions
 
 Certains frais peuvent ne pas être inclus s'ils sont distincts du prix et justifiés : frais de transport **après** l'arrivée au Maroc, droits et taxes marocains, certains frais de montage ou d'assistance technique après importation. La condition est qu'ils apparaissent séparément sur les documents.
@@ -51,9 +78,44 @@ L'administration peut écarter la valeur déclarée, notamment en l'absence de v
 
 > **Le meilleur argument pour défendre une valeur, c'est un dossier.** Contrat, bon de commande, échanges de négociation, preuve de paiement bancaire, facture de fret : quand la valeur est contestée, c'est ce dossier qui fait la différence. Je recommande de le constituer systématiquement, dès la commande, et pas au moment du contrôle.
 
+## Que se passe-t-il si la douane doute de votre valeur ?
+
+Le Code des douanes permet à l'administration de demander des justificatifs complémentaires. Vous devez alors prouver que la valeur déclarée correspond au montant total payé ou à payer. Répondez vite et par écrit, avec le contrat, la preuve de paiement et la facture de fret.
+
+Entre sociétés liées, le prix reste acceptable si le lien ne l'a pas influencé. L'importateur peut le montrer en comparant ce prix à celui de ventes à des acheteurs non liés, pour des marchandises identiques ou similaires, à peu près au même moment.
+
+## Nouveau en 2027 : une avance d'impôt de 3 % calculée sur la valeur en douane
+
+La loi de finances 2027 crée une avance d'impôt sur les sociétés ou sur le revenu pour les marchandises importées en vue d'une **revente en l'état**. Elle s'applique aux importations réalisées à partir du **1er juillet 2027** :
+
+- **Taux** : 3 % de la valeur en douane, versés au moment du dédouanement.
+- **Durée** : 24 mois à partir de la première importation. Après cette période, elle ne concerne plus que les importateurs qui ne présentent pas d'attestation de régularité fiscale.
+- **Dispense pendant ces 24 mois** : les entreprises dont le dernier chiffre d'affaires atteint 50 millions de dirhams hors TVA et qui présentent une attestation de régularité fiscale de moins de 90 jours.
+- **Exclusions** : les régimes économiques en douane et les biens d'investissement.
+
+Pour les 219 000 dirhams de l'exemple, l'avance serait de **6 570 dirhams**. Elle s'ajoute aux droits et à la TVA à payer pour sortir la marchandise.
+
 ## Pourquoi la valeur en douane intéresse la supply chain
 
 La valeur en douane pèse sur le coût de revient de chaque article importé. Une erreur répétée fausse les calculs de marge, le coût complet des fournisseurs et les arbitrages de sourcing. Elle intéresse donc autant l'acheteur que le comptable : voir [le coût total de possession](/blog/tco-cout-total-de-possession-la-methode-que-les-acheteurs). Et une valeur contestée immobilise la marchandise, avec des frais de retard au port : voir [surestaries et frais de magasinage](/blog/surestaries-et-frais-de-magasinage-au-port-les-eviter).
+
+## Questions fréquentes
+
+#### Comment calculer la valeur en douane d'une marchandise ?
+
+Partez du prix payé ou à payer au fournisseur. Ajoutez le fret, l'assurance et les frais de chargement et de manutention jusqu'à l'entrée au Maroc, puis les autres éléments prévus par le Code des douanes. Exemple : 200 000 dirhams FOB, 18 000 de fret et 1 000 d'assurance donnent 219 000 dirhams.
+
+#### La valeur en douane est-elle FOB ou CIF ?
+
+Au Maroc, elle correspond à une valeur de type CIF à l'importation : elle inclut le transport et l'assurance jusqu'à l'entrée sur le territoire. Une facture FOB doit donc être complétée.
+
+#### Quel taux de change utiliser pour la déclaration en douane ?
+
+Le taux publié par Bank Al-Maghrib le jour ouvrable précédant l'enregistrement de la déclaration, et non celui du jour de la facture ou du paiement.
+
+#### Les échantillons gratuits ont-ils une valeur en douane ?
+
+Oui, l'absence de prix ne veut pas dire valeur nulle. Sans vente, la valeur transactionnelle ne s'applique pas et la douane utilise les méthodes de substitution. Demandez à votre déclarant si une exonération est possible dans votre cas.
 
 ## Ce qu'il faut retenir
 
@@ -70,3 +132,4 @@ Vous voulez sécuriser vos déclarations en douane ? [Contactez-nous](/contact).
 **Sources consultées pour cet article :**
 - [ADII — Section 06 : Estimation de la valeur en douane des marchandises](https://www.douane.gov.ma/dms/loadDocument?documentId=30443)
 - [ADII — Code des douanes et impôts indirects](https://www.douane.gov.ma/code/Code_339_F.htm)
+- [Bulletin officiel n° 7568 bis — Loi de finances n° 60-26 pour l'année 2027 (PDF)](https://www.finances.gov.ma/Publication/db/2027/BO_7568-bis_Fr.pdf)
