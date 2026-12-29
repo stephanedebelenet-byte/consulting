@@ -19,7 +19,7 @@ description: "Janvier à mars 2027 : délais de paiement, loi de finances, plan 
 |---|---|---|
 | Loi de finances 2027 | Appliquer les nouveaux droits et taxes ; mettre à jour les prix de revient des produits importés | — |
 | Inventaire | Analyser les écarts, décider des ajustements et des dépréciations, préparer le dossier du commissaire aux comptes | [Écarts d'inventaire](/blog/ecarts-d-inventaire-les-analyser-les-expliquer-les) · [Déprécier un stock dormant](/blog/deprecier-un-stock-dormant-methode-et-exemple-chiffre) |
-| Délais de paiement | Préparer et déposer la déclaration du quatrième trimestre 2026 dans les délais fixés par la DGI | [La préparer pas à pas](/blog/declaration-des-delais-de-paiement-la-preparer-pas-a-pas) · [Le calcul de l'amende](/blog/combien-coute-un-retard-de-paiement-le-calcul-de-l-amende) |
+| Délais de paiement | Préparer et déposer la déclaration du quatrième trimestre 2026 avant la fin de janvier | [La préparer pas à pas](/blog/declaration-des-delais-de-paiement-la-preparer-pas-a-pas) · [Le calcul de l'amende](/blog/combien-coute-un-retard-de-paiement-le-calcul-de-l-amende) |
 | Formation | Déposer le plan de formation 2027 dans le cadre des contrats spéciaux de formation | [Le modèle de plan](/blog/plan-de-formation-achats-et-logistique-2027-le-modele) |
 | Export | Suivre les premières demandes des clients européens au titre du règlement déforestation, appliqué depuis le 30 décembre | [EUDR](/blog/deforestation-eudr-ce-que-vos-clients-europeens-vont-vous) |
 
@@ -54,7 +54,7 @@ Avant fin mars, programmez la déclaration du premier trimestre 2027 au titre de
 ## Questions fréquentes
 
 **Quelle est la date limite de la déclaration des délais de paiement du quatrième trimestre ?**
-Elle est fixée par la DGI. Vérifiez-la sur son portail et prévoyez la préparation dès la première semaine de janvier.
+La déclaration du 4e trimestre 2026 se dépose avant la fin de janvier 2027, avec le paiement de l'amende éventuelle. Prévoyez la préparation dès la première semaine de janvier.
 
 **Quand déposer le plan de formation CSF ?**
 En début d'année, selon le calendrier publié par l'OFPPT. Les formations prévues avant l'accord de financement risquent de ne pas être remboursées.

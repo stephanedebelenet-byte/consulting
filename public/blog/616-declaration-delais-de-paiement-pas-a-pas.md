@@ -11,7 +11,7 @@ description: "Préparer la déclaration des délais de paiement sans y passer un
 
 # Déclaration des délais de paiement : la préparer pas à pas
 
-**Les entreprises dont le chiffre d'affaires dépasse 2 millions de dirhams doivent déclarer à la direction générale des impôts les délais de paiement de leurs factures fournisseurs, et payer spontanément l'amende due sur les paiements en retard.** La déclaration est accompagnée d'un état des factures impayées, visé par un professionnel comptable. Sur le papier, il s'agit d'une extraction de données. En pratique, c'est un exercice qui révèle toutes les faiblesses du circuit fournisseurs : dates de factures introuvables, paiements partiels, avoirs non rapprochés. Ce guide décrit une préparation qui tient en deux à trois jours par trimestre une fois rodée.
+**Les entreprises dont le chiffre d'affaires dépasse 2 millions de dirhams doivent déclarer à la direction générale des impôts les délais de paiement de leurs factures fournisseurs, et payer spontanément l'amende due sur les paiements en retard.** La déclaration est accompagnée d'un état des factures impayées ou payées en retard, visé par un commissaire aux comptes, un expert-comptable ou un comptable agréé selon le chiffre d'affaires. Sur le papier, il s'agit d'une extraction de données. En pratique, c'est un exercice qui révèle toutes les faiblesses du circuit fournisseurs : dates de factures introuvables, paiements partiels, avoirs non rapprochés. Ce guide décrit une préparation qui tient en deux à trois jours par trimestre une fois rodée.
 
 Le cadre général (seuils, délais légaux, montant de l'amende) est expliqué dans [Délais de paiement au Maroc (loi 69-21) : règles et amendes](/blog/delais-de-paiement-au-maroc-loi-69-21-le-guide-pratique). Les modalités pratiques (formulaire, plateforme, échéances exactes) sont fixées par la DGI ; vérifiez la version en vigueur sur son portail avant chaque dépôt.
 
@@ -53,11 +53,11 @@ Pour chaque facture payée après son échéance, calculez le nombre de jours de
 
 ## Étape 5 : établir l'état des impayés
 
-L'état des factures échues et non payées à la fin de la période doit être visé par un professionnel comptable (expert-comptable ou comptable agréé). Prévoyez son intervention dans le calendrier : il doit pouvoir contrôler l'état, pas seulement le signer.
+L'état des factures payées hors délai ou encore impayées doit être visé. À partir de 50 millions de dirhams de chiffre d'affaires annuel hors TVA, le visa revient au **commissaire aux comptes**. En dessous, il revient à un **expert-comptable ou un comptable agréé**. L'état doit être visé même si aucune facture n'est en retard ([note circulaire n° 734 de la DGI](https://www.finances.gov.ma/Publication/depp/2023/note-circulaire734.pdf)). Prévoyez cette intervention dans le calendrier : le professionnel doit pouvoir contrôler l'état, pas seulement le signer.
 
 ## Étape 6 : déposer et archiver
 
-Déposez la déclaration dans les délais fixés et archivez : l'extraction, les contrôles, le calcul, l'état visé, l'accusé de dépôt et le justificatif de paiement. En cas de contrôle, c'est ce dossier qui sera demandé.
+Déposez la déclaration avant la fin du mois qui suit le trimestre (avant la fin de janvier 2027 pour le 4e trimestre 2026) et archivez : l'extraction, les contrôles, le calcul, l'état visé, l'accusé de dépôt et le justificatif de paiement. En cas de contrôle, c'est ce dossier qui sera demandé.
 
 ## Organiser la préparation chaque trimestre
 
@@ -75,10 +75,10 @@ La déclaration mesure les retards ; elle ne les réduit pas. Les causes que nou
 ## Questions fréquentes
 
 **Faut-il déclarer même sans aucun retard ?**
-Selon les informations publiées sur le dispositif, la déclaration est due par les entreprises concernées même en l'absence de retard. Vérifiez la règle applicable à votre situation auprès de la DGI.
+Oui. La note circulaire n° 734 de la DGI précise que l'absence de factures en retard ne dispense pas de la déclaration.
 
 **Qui vise l'état des impayés ?**
-Un professionnel comptable : expert-comptable inscrit à l'Ordre ou comptable agréé, selon la réglementation en vigueur.
+Le commissaire aux comptes à partir de 50 millions de dirhams de chiffre d'affaires annuel hors TVA ; un expert-comptable ou un comptable agréé en dessous de ce seuil.
 
 **Que faire si la date d'émission des factures n'est pas enregistrée ?**
 Reconstituer la date à partir des pièces pour la période en cours, et corriger immédiatement le processus de saisie pour les périodes suivantes.
