@@ -2,7 +2,7 @@
 title: "PLF 2027 au Maroc : ce qui pourrait changer en douane"
 date: "2026-11-11"
 author: "Nextinotech"
-description: "Les mesures douanières proposées et les décisions à préparer côté importation, transit et trésorerie."
+description: "Loi de finances 2027 votée : avance de 3 % à l’importation, tarif douanier modifié, cahier des charges des transitaires retiré. Ce qu’il faut préparer."
 image: "/images/hero-warehouse.webp"
 schema: "Article"
 ---
@@ -11,31 +11,37 @@ schema: "Article"
 
 [Lire en arabe](/ar/blog/plf-2027-douane-maroc)
 
-Au 11 novembre 2026, la commission des finances de la Chambre des représentants a approuvé la première partie du projet de loi de finances. Les mesures ci-dessous sont celles du projet publié le 23 octobre. Vérifiez le texte définitif et les modalités d’application avant de modifier vos déclarations ou vos prix.
+**Mise à jour du 29 décembre 2026 : la loi de finances 2027 est votée.** La loi n° 60-26 a été promulguée le 10 décembre 2026 et publiée au Bulletin officiel n° 7568 bis. Deux mesures du projet présenté en octobre ont changé : l’avance à l’importation passe de 5 % à **3 %**, et le cahier des charges des transitaires a été **retiré**. Cette page décrit le texte voté.
 
-## Trois changements à suivre
+| Mesure | Projet d’octobre | Loi votée |
+|---|---|---|
+| Avance à l’importation | 5 % pendant 60 mois | 3 % pendant 24 mois, dès le 1er juillet 2027 |
+| Agrément des transitaires | Cahier des charges obligatoire | Mesure retirée |
+| Tarif douanier | Lignes ciblées modifiées | Lignes ciblées modifiées, dès le 1er janvier 2027 |
 
-**Agrément des transitaires.** L’article 3 prévoit un cahier des charges établi par l’administration pour l’agrément. Pour les professionnels déjà agréés avant le 1er janvier 2027, le texte publié prévoit douze mois à compter de la publication du cahier des charges pour le déposer.
+## Trois points à suivre
 
-**Tarif et taxes à la consommation.** L’article 4 modifie des lignes ciblées du tarif des droits d’importation. Il vise notamment certaines levures mortes, des préparations pour l’alimentation animale et une catégorie précisément décrite de tubes en PET. L’article 5 concerne plusieurs taxes intérieures de consommation, dont celles relatives aux cigarettes électroniques. Faites la revue au niveau de la sous-position et de la description technique.
+**Avance à l’importation.** Les entreprises qui importent des marchandises pour les revendre en l’état versent, au moment du dédouanement, une avance d’IS ou d’IR égale à 3 % de la valeur en douane. La mesure s’applique aux importations réalisées à partir du 1er juillet 2027. Les régimes économiques en douane et les biens d’investissement sont exclus. Le dossier doit donc distinguer la finalité de l’achat, le régime déclaré et la date d’importation.
 
-**Avance à l’importation.** L’article 7 propose une avance d’IS ou d’IR de 5 % de la valeur en douane pour certaines importations destinées à la revente en l’état, à compter du 1er juillet 2027 selon le projet publié. Les opérations sous régimes économiques en douane et les biens d’investissement sont exclus de la proposition. Le dossier doit distinguer la finalité de l’achat, le régime déclaré et la date d’importation.
+**Tarif et taxes à la consommation.** L’article 4 modifie des lignes ciblées du tarif des droits d’importation à partir du 1er janvier 2027. Il vise notamment certaines levures mortes, des préparations pour l’alimentation animale et des catégories précisément décrites de tubes en PET. La loi modifie aussi les règles des taxes intérieures de consommation, dont celles des cigarettes électroniques. Faites la revue au niveau de la sous-position et de la description technique.
+
+**Agrément des transitaires.** Le cahier des charges prévu par le projet ne figure pas dans la loi votée. Selon la presse, la profession doit faire l’objet d’une loi à part. Il n’y a donc rien à déposer au 1er janvier 2027 à ce titre.
 
 ## Préparer les décisions de janvier et juillet
 
-Réunissez achats, transit, finance et système d’information. Faites remonter les références dont le classement est incertain, les commandes attendues autour des dates d’effet proposées et les importations susceptibles de mobiliser davantage de trésorerie. Pour chaque ligne, désignez une personne chargée de vérifier le texte définitif et d’autoriser le changement. Conservez le scénario actuel à côté du scénario projeté.
+Réunissez achats, transit, finance et système d’information. Faites remonter les références dont le classement est incertain, les commandes attendues autour des dates d’effet, le 1er janvier et le 1er juillet 2027, et les importations susceptibles de mobiliser davantage de trésorerie. Pour chaque ligne, désignez une personne chargée de vérifier le texte publié et d’autoriser le changement. Conservez le scénario actuel à côté du nouveau scénario.
 
 Une entreprise qui importe à la fois des pièces revendues et des équipements pour son propre usage devrait ventiler les deux flux dans son budget. Elle peut estimer l’impact de trésorerie du premier flux tout en documentant l’affectation des équipements du second. Un classement automatique de toutes les lignes d’un fournisseur comme « revente » fausserait le calcul.
 
 ## Sources officielles
 
-- [Projet publié le 23 octobre, articles 3 à 7](https://www.finances.gov.ma/Publication/db/2027/corps-PLF2027-fr.pdf)
-- [Vote en commission annoncé le 11 novembre](https://www.finances.gov.ma/am/Pages/detail-actualite.aspx?fiche=7855)
+- [Bulletin officiel n° 7568 bis, loi de finances n° 60-26 pour l’année 2027](https://www.finances.gov.ma/Publication/db/2027/BO_7568-bis_Fr.pdf)
+- [Le360 : transitaires en douane, le cahier des charges devra attendre une loi](https://fr.le360.ma/economie/transitaires-en-douane-le-cahier-des-charges-devra-attendre-une-loi_PYDY6C6XOZETXLYC5BVSNTJVWQ/)
 
 ## Approfondir chaque mesure
 
 - [Simuler l’avance fiscale et son effet sur la trésorerie](/blog/plf-2027-simuler-lavance-fiscale-a-limportation)
-- [Préparer le suivi de l’agrément des transitaires](/blog/plf-2027-agrement-des-transitaires-en-douane)
+- [Agrément des transitaires : la mesure retirée](/blog/plf-2027-agrement-des-transitaires-en-douane)
 - [Vérifier les changements du tarif douanier](/blog/plf-2027-verifier-les-changements-du-tarif-douanier)
 
 ## Former votre équipe import-export

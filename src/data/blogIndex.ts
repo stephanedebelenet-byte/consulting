@@ -771,7 +771,7 @@ export const BLOG_INDEX = [
     "title": "PLF 2027 : agrément des transitaires en douane",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Ce que le projet propose pour le cahier des charges et comment sécuriser la continuité des opérations.",
+    "description": "Le cahier des charges des transitaires a été retiré de la loi de finances 2027. Ce qui reste en vigueur et comment sécuriser vos dossiers en douane.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -780,7 +780,7 @@ export const BLOG_INDEX = [
     "title": "PLF 2027 : simuler l’avance fiscale à l’importation",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Un modèle de trésorerie pour l’avance de 5 % proposée sur certaines importations.",
+    "description": "Avance fiscale à l’importation : 3 % de la valeur en douane dès le 1er juillet 2027. Qui paie, qui est dispensé, et comment simuler l’effet sur la trésorerie.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -789,7 +789,7 @@ export const BLOG_INDEX = [
     "title": "PLF 2027 au Maroc : ce qui pourrait changer en douane",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Les mesures douanières proposées et les décisions à préparer côté importation, transit et trésorerie.",
+    "description": "Loi de finances 2027 votée : avance de 3 % à l’importation, tarif douanier modifié, cahier des charges des transitaires retiré. Ce qu’il faut préparer.",
     "image": "/images/hero-warehouse.webp"
   },
   {
@@ -798,7 +798,7 @@ export const BLOG_INDEX = [
     "title": "PLF 2027 : vérifier les changements du tarif douanier",
     "date": "2026-11-11",
     "author": "Nextinotech",
-    "description": "Une méthode pour rapprocher les lignes tarifaires proposées et les fiches produits.",
+    "description": "Loi de finances 2027 : les lignes du tarif douanier modifiées au 1er janvier, avec des exemples de taux et une méthode pour vérifier vos références.",
     "image": "/images/hero-warehouse.webp"
   },
   {
