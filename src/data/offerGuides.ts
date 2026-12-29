@@ -69,7 +69,7 @@ export const FORMATION_GUIDE: GuideSection[] = [
         ['Prendre un poste de responsable logistique', '[Responsable Logistique](/formation-rl)', '1 jour', '1 500 MAD TTC / participant'],
         ['Réussir une première importation', '[Première Importation](/formation-import)', '1 jour', '1 500 MAD TTC / participant'],
         ['Sécuriser les dossiers d’import-export', '[Douane & Logistique Internationale](/formation/douane-import-export)', '2 jours', '3 200 MAD TTC / participant'],
-        ['Réduire les stocks sans créer de ruptures', '[Gestion des stocks](/formation/gestion-stocks-approvisionnements)', '2 jours (indicatif)', 'Sur devis'],
+        ['Réduire les stocks sans créer de ruptures', '[Gestion des stocks](/formation/gestion-stocks-approvisionnements)', '2 jours', '3 200 MAD TTC / participant'],
         ['Choisir ou déployer un logiciel d’entrepôt', '[WMS · TMS · ERP](/formation/wms)', '2 jours', '32 000 – 48 000 MAD HT / groupe'],
         ['Former des caristes sur votre site', '[Préparation CACES R489](/formation/caces-cariste)', '3 à 5 jours', '2 500 MAD HT / participant'],
         ['Se former le soir, sans quitter son poste', '[Cursus à distance](/formation/cursus-sc-distance)', '6 semaines', '4 500 MAD TTC / participant'],
