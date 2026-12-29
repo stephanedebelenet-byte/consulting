@@ -112,7 +112,7 @@ Catalogue : https://nextinotech.com/missions — 42 missions classées par décl
 
 ## Nextinotech Académie — Catalogue Formations — 39 Programmes, 7 Domaines
 
-**Page catalogue :** https://nextinotech.com/formation — filtrable par domaine, calendrier 2027 des sessions (janvier à juin), autres dates sur demande. English version: https://nextinotech.com/en/training.
+**Page catalogue :** https://nextinotech.com/formation — filtrable par domaine, calendrier 2027 des sessions (janvier à décembre), autres dates sur demande. English version: https://nextinotech.com/en/training.
 
 ### Supply Chain (16 programmes)
 1. **Devenir Responsable Logistique** — programme phare, 1 jour, inter-entreprise, 1 500 MAD TTC/participant, Hôtel 5★ Casablanca. Page dédiée : https://nextinotech.com/formation-rl
@@ -125,10 +125,10 @@ Catalogue : https://nextinotech.com/missions — 42 missions classées par décl
 8. **IA Générative pour les Métiers Supply Chain & Achats** — 1 jour, inter-entreprise, 2 900 MAD TTC/participant, Casablanca (25 cas d'usage LLM, prompt engineering métier, automatisation documentaire factures/douane, gouvernance loi 09-08 / CNDP, plan à 90 jours)
 9. **Cursus Supply Chain Management — 100% à Distance** — parcours du soir de 6 semaines, inter-entreprise. Détails et tarif à vérifier au moment de la session.
 10. **Réussir sa Première Importation** — 1 jour pour porteurs de projet, fiche : https://nextinotech.com/formation-import.
-11. **Gestion des Stocks et des Approvisionnements** — durée indicative : 2 jours, intra-entreprise, devis selon périmètre ; seuils, stocks de sécurité, réapprovisionnement et indicateurs. Fiche : https://nextinotech.com/formation/gestion-stocks-approvisionnements.
-12. **Prévision de la Demande et Planification des Approvisionnements** — durée indicative : 2 jours, intra-entreprise, devis ; méthodes de prévision, biais, Excel et traduction en besoins. Fiche : https://nextinotech.com/formation/prevision-demande-approvisionnements.
+11. **Gestion des Stocks et des Approvisionnements** — 2 jours, inter-entreprise, 3 200 MAD TTC/participant (intra sur devis) ; seuils, stocks de sécurité, réapprovisionnement et indicateurs. Fiche : https://nextinotech.com/formation/gestion-stocks-approvisionnements.
+12. **Prévision de la Demande et Planification des Approvisionnements** — 2 jours, inter-entreprise, 3 200 MAD TTC/participant (intra sur devis) ; méthodes de prévision, biais, Excel et traduction en besoins. Fiche : https://nextinotech.com/formation/prevision-demande-approvisionnements.
 13. **Performance et Risques Fournisseurs — SRM** — durée indicative : 2 jours, intra-entreprise, devis ; segmentation, scorecards, risques et plans de progrès. Fiche : https://nextinotech.com/formation/performance-risques-fournisseurs-srm.
-14. **Power BI pour la Logistique et la Supply Chain** — durée indicative : 2 jours, intra-entreprise, devis ; Power Query, modèle de données, DAX et tableaux de bord. Fiche : https://nextinotech.com/formation/power-bi-logistique-supply-chain.
+14. **Power BI pour la Logistique et la Supply Chain** — 2 jours, inter-entreprise, 3 200 MAD TTC/participant (intra sur devis) ; Power Query, modèle de données, DAX et tableaux de bord. Fiche : https://nextinotech.com/formation/power-bi-logistique-supply-chain.
 15. **Risques et Continuité de la Supply Chain** — durée indicative : 2 jours, intra-entreprise, devis ; cartographie de criticité, scénarios de rupture et exercices de continuité. Fiche : https://nextinotech.com/formation/risques-continuite-supply-chain.
 16. **Qualité des Données de Référence Supply Chain** — durée indicative : 1 jour, intra-entreprise, devis ; référentiels article, fournisseur et site. Fiche : https://nextinotech.com/formation/qualite-donnees-reference-supply-chain.
 
@@ -165,7 +165,7 @@ Catalogue : https://nextinotech.com/missions — 42 missions classées par décl
 - **Formation Douane & Logistique Internationale** — 2 jours, inter-entreprise, 3 200 MAD TTC/participant ; dédouanement, Incoterms, transport multimodal et documents d’import-export. Fiche : https://nextinotech.com/formation/douane-import-export.
 - **Logistique E-commerce et Fulfillment** — durée indicative : 2 jours, intra-entreprise, devis ; préparation unitaire, expédition, livraison et retours. Fiche : https://nextinotech.com/formation/logistique-ecommerce-fulfillment.
 - **Logistique de la Chaîne du Froid et des Produits Sensibles** — durée indicative : 2 jours, intra-entreprise, devis ; contrôles et traçabilité adaptés au secteur. Fiche : https://nextinotech.com/formation/logistique-chaine-froid-produits-sensibles.
-- **Transport Routier : Coûts, Flotte et Performance** — durée indicative : 2 jours, intra-entreprise, devis ; coût complet, suivi de flotte et scorecard transporteur. Fiche : https://nextinotech.com/formation/transport-routier-couts-performance.
+- **Transport Routier : Coûts, Flotte et Performance** — 2 jours, inter-entreprise, 3 200 MAD TTC/participant (intra sur devis) ; coût complet, suivi de flotte et scorecard transporteur. Fiche : https://nextinotech.com/formation/transport-routier-couts-performance.
 
 Toutes les formations incluent un support de formation et une attestation Nextinotech ; les programmes inter-entreprises phares incluent un suivi WhatsApp de 30 jours post-formation.
 
