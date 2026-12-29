@@ -6,7 +6,7 @@ import { POSTES, getPoste, mailPoste } from '../data/postes'
 // Fiche d'un poste (/carriere/<id>). Le JobPosting est écrit dans le <head>
 // par routeMeta.ts : une offre par page, comme Google le demande.
 const h2: React.CSSProperties = { fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.6vw, 2.1rem)', fontWeight: 800, lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--navy)', margin: '0 0 1rem' }
-const text: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.75, color: 'var(--ink)', fontWeight: 300, margin: 0 }
+const text: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.75, color: 'var(--ink)', fontWeight: 400, margin: 0 }
 
 function Liste({ titre, items }: { titre: string; items: string[] }) {
   return (
@@ -34,7 +34,7 @@ export default function PostePage() {
             <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '1.25rem', margin: '0 0 2rem' }}>
               {[['Lieu', 'Casablanca, Technopark'], ['Contrat', 'CDI'], ['Niveau', p.niveau], ['Démarrage', 'Dès que possible']].map(([k, v]) => (
                 <div key={k}>
-                  <dt style={{ ...text, fontSize: '0.9rem', color: 'var(--mid)' }}>{k}</dt>
+                  <dt style={{ ...text, fontSize: '1rem', color: 'var(--mid)' }}>{k}</dt>
                   <dd style={{ ...text, fontWeight: 500, color: 'var(--navy)' }}>{v}</dd>
                 </div>
               ))}
@@ -49,7 +49,7 @@ export default function PostePage() {
             <h2 style={h2}>Comment postuler</h2>
             <p style={{ ...text, marginBottom: '1.5rem' }}>{p.candidature}</p>
             <a href={mailPoste(p)} className="btn-primary" style={{ whiteSpace: 'normal', textAlign: 'center' }}>Postuler par email →</a>
-            <p style={{ ...text, fontSize: '0.95rem', marginTop: '1.25rem' }}>
+            <p style={{ ...text, fontSize: '1rem', marginTop: '1.25rem' }}>
               Adresse : contact@nextinotech.com. Vos informations servent uniquement à étudier votre candidature. <Link to="/confidentialite" style={{ color: 'var(--blue-bright)' }}>Confidentialité</Link>
             </p>
           </div>

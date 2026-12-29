@@ -2,8 +2,8 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import type { GuideSection } from '../data/offerGuides'
 
-const text: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: 0 }
-const cell: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '0.92rem', lineHeight: 1.55, color: 'var(--ink)', textAlign: 'left', verticalAlign: 'top', padding: '0.85rem 1rem', borderBottom: '1px solid var(--border)' }
+const text: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: 0 }
+const cell: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.55, color: 'var(--ink)', textAlign: 'left', verticalAlign: 'top', padding: '0.85rem 1rem', borderBottom: '1px solid var(--border)' }
 const link: React.CSSProperties = { color: 'var(--blue-bright)', textDecoration: 'underline', textUnderlineOffset: '3px' }
 
 /** Transforme les liens [texte](/chemin) d'une chaîne en liens cliquables. */

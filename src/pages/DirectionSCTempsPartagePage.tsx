@@ -43,7 +43,7 @@ export default function DirectionSCTempsPartagePage() {
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 0.7 }}
           >
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)', marginBottom: '2rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '2rem' }}>
               Selon votre priorité
             </div>
             <div className="dsc-declinaisons-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2px', background: 'var(--border)' }}>
@@ -60,10 +60,10 @@ export default function DirectionSCTempsPartagePage() {
                   <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.15rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.6rem' }}>
                     {item.title}
                   </div>
-                  <div style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, marginBottom: '1.25rem' }}>
+                  <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400, marginBottom: '1.25rem' }}>
                     {item.desc}
                   </div>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
                     Découvrir →
                   </div>
                 </Link>

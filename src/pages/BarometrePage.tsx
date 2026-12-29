@@ -9,7 +9,7 @@ function btn(primary: boolean): React.CSSProperties {
     background: primary ? 'var(--blue-bright)' : 'transparent',
     border: `1px solid ${primary ? 'var(--blue-bright)' : 'var(--border)'}`,
     color: primary ? '#fff' : 'var(--navy)',
-    fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', fontWeight: 600, textDecoration: 'none',
+    fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 600, textDecoration: 'none',
   }
 }
 
@@ -25,7 +25,7 @@ function Actions() {
   )
 }
 
-const p: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.5vw, 1.2rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 300, margin: '0 0 1.75rem' }
+const p: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: 'clamp(1.05rem, 1.5vw, 1.2rem)', lineHeight: 1.8, color: 'var(--ink)', fontWeight: 400, margin: '0 0 1.75rem' }
 
 export default function BarometrePage() {
   return (

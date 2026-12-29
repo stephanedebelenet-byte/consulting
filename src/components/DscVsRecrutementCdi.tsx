@@ -57,7 +57,7 @@ export default function DscVsRecrutementCdi() {
         <div className="section-inner">
           <FadeUp>
             <div className="section-tag"><span>Comparatif · CDI vs Mandat</span></div>
-            <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.85, fontWeight: 300, maxWidth: 760, marginTop: '2rem' }}>
+            <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.85, fontWeight: 400, maxWidth: 760, marginTop: '2rem' }}>
               <strong style={{ fontWeight: 600 }}>Un Directeur Supply Chain en CDI coûte 600 000 à 900 000 MAD brut par an, plus environ 21 % de charges patronales, avec 4 à 6 mois entre la décision et la prise de poste.</strong> Un mandat Nextinotech démarre en 2 semaines, sans charges sociales ni risque RH, pour 180 000 à 550 000 MAD selon la taille de l&apos;entreprise et la durée du mandat — avec un exit propre prévu dès la signature. Les deux options répondent à des besoins différents, pas à un même problème avec deux prix.
             </p>
           </FadeUp>
@@ -71,10 +71,10 @@ export default function DscVsRecrutementCdi() {
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.6rem, 2.8vw, 2.4rem)', fontWeight: 800, color: 'var(--ink)', marginBottom: '1.25rem', letterSpacing: '-0.02em' }}>
               Le vrai coût d&apos;un recrutement DSC en CDI
             </h3>
-            <p style={{ fontSize: '0.98rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, marginBottom: '1.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, marginBottom: '1.5rem' }}>
               Le salaire brut affiché n&apos;est jamais le coût réel. Au Maroc, les charges patronales représentent environ 21% du salaire brut — CNSS, AMO, prestations familiales, taxe de formation professionnelle. Pour un Directeur Supply Chain à 600 000 – 900 000 MAD brut annuel, le coût employeur réel dépasse sensiblement ce montant affiché.
             </p>
-            <p style={{ fontSize: '0.98rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400 }}>
               Le délai de 4 à 6 mois n&apos;est pas non plus une moyenne pessimiste : c&apos;est le temps réaliste entre la définition du besoin, la recherche d&apos;un profil senior rare sur ce marché, le processus de sélection, et le préavis du candidat retenu chez son employeur actuel.
             </p>
           </FadeUp>
@@ -85,15 +85,15 @@ export default function DscVsRecrutementCdi() {
         <div className="section-inner" style={{ display: 'flex', gap: '3rem', flexWrap: 'wrap', maxWidth: 860 }}>
           <div>
             <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2rem, 3.5vw, 3rem)', fontWeight: 700, color: 'var(--navy)', lineHeight: 1 }}>21%</div>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Charges patronales (taux nominal)</div>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Charges patronales (taux nominal)</div>
           </div>
           <div>
             <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2rem, 3.5vw, 3rem)', fontWeight: 700, color: 'var(--navy)', lineHeight: 1 }}>4-6 mois</div>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Délai de recrutement réaliste</div>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Délai de recrutement réaliste</div>
           </div>
           <div>
             <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2rem, 3.5vw, 3rem)', fontWeight: 700, color: 'var(--blue-bright)', lineHeight: 1 }}>2 sem.</div>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Démarrage d&apos;un mandat Nextinotech</div>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.4rem' }}>Démarrage d&apos;un mandat Nextinotech</div>
           </div>
         </div>
       </div>
@@ -105,12 +105,12 @@ export default function DscVsRecrutementCdi() {
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.6rem, 2.8vw, 2.4rem)', fontWeight: 800, color: 'var(--ink)', marginBottom: '1.25rem', letterSpacing: '-0.02em' }}>
               Le mandat Nextinotech : un engagement délimité
             </h3>
-            <p style={{ fontSize: '0.98rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, marginBottom: '1.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, marginBottom: '1.5rem' }}>
               Un Mandat Pilotage (PME, 50 à 200 personnes) coûte 180 000 à 280 000 MAD HT sur 4 à 6 mois. Un Mandat Stratégique (ETI, 200 à 800 personnes) coûte 320 000 à 550 000 MAD HT sur 7 à 10 mois. Dans les deux cas, aucune charge sociale, aucun risque prud&apos;homal, et une passation organisée dès la troisième phase du mandat — l&apos;objectif n&apos;est jamais de rester indéfiniment, mais de rendre votre équipe autonome.
             </p>
           </FadeUp>
           <FadeUp delay={0.1}>
-            <blockquote style={{ borderLeft: '3px solid var(--blue-bright)', paddingLeft: '1.75rem', fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 300, fontStyle: 'italic', margin: '2rem 0 0' }}>
+            <blockquote style={{ borderLeft: '3px solid var(--blue-bright)', paddingLeft: '1.75rem', fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 400, fontStyle: 'italic', margin: '2rem 0 0' }}>
               Un CDI a du sens quand le besoin de direction supply chain est permanent et que le budget le permet. Un mandat a du sens quand le besoin est une transformation à mener — après quoi la fonction doit pouvoir tourner sans un directeur à temps plein.
             </blockquote>
           </FadeUp>
@@ -122,15 +122,15 @@ export default function DscVsRecrutementCdi() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ maxWidth: 960 }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)', marginBottom: '2.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '2.5rem' }}>
                 Le comparatif, critère par critère
               </div>
 
               <div className="dsc-compare-scroll">
                 <div className="dsc-compare-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', paddingBottom: '0.75rem', borderBottom: '1px solid rgba(27,53,84,0.12)' }}>
                   <div />
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.4)', padding: '0 1.5rem' }}>DSC en CDI</div>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--blue-bright)', padding: '0 1.5rem' }}>Mandat Nextinotech</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', padding: '0 1.5rem' }}>DSC en CDI</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', padding: '0 1.5rem' }}>Mandat Nextinotech</div>
                 </div>
 
                 {COMPARE.map((row, i) => (
@@ -143,13 +143,13 @@ export default function DscVsRecrutementCdi() {
                     className="dsc-compare-grid"
                     style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', padding: '1.25rem 0', borderBottom: '1px solid rgba(27,53,84,0.08)' }}
                   >
-                    <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.45)', display: 'flex', alignItems: 'center' }}>
+                    <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', display: 'flex', alignItems: 'center' }}>
                       {row.critere}
                     </div>
-                    <div style={{ fontSize: '0.88rem', color: 'rgba(27,53,84,0.45)', fontWeight: 300, lineHeight: 1.55, padding: '0 1.5rem', whiteSpace: 'pre-line' }}>
+                    <div style={{ fontSize: '0.95rem', color: 'var(--mid)', fontWeight: 400, lineHeight: 1.55, padding: '0 1.5rem', whiteSpace: 'pre-line' }}>
                       {row.cdi}
                     </div>
-                    <div style={{ fontSize: '0.88rem', color: 'var(--ink)', fontWeight: 400, lineHeight: 1.55, padding: '0 1.5rem', whiteSpace: 'pre-line' }}>
+                    <div style={{ fontSize: '0.95rem', color: 'var(--ink)', fontWeight: 400, lineHeight: 1.55, padding: '0 1.5rem', whiteSpace: 'pre-line' }}>
                       {row.essor}
                     </div>
                   </motion.div>
@@ -165,13 +165,13 @@ export default function DscVsRecrutementCdi() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', marginBottom: '3rem' }}>
-              <Link to="/direction-supply-chain-temps-partage" style={{ fontSize: '0.88rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
+              <Link to="/direction-supply-chain-temps-partage" style={{ fontSize: '0.95rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
                 ← Vue d&apos;ensemble Direction Supply Chain à Temps Partagé
               </Link>
-              <Link to="/directeur-logistique-mi-temps" style={{ fontSize: '0.88rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
+              <Link to="/directeur-logistique-mi-temps" style={{ fontSize: '0.95rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
                 Direction Logistique →
               </Link>
-              <Link to="/directeur-achats-mi-temps" style={{ fontSize: '0.88rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
+              <Link to="/directeur-achats-mi-temps" style={{ fontSize: '0.95rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
                 Direction Achats →
               </Link>
             </div>
@@ -182,7 +182,7 @@ export default function DscVsRecrutementCdi() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.8vw, 2.8rem)', fontWeight: 700, fontStyle: 'italic', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '0.5rem' }}>
                   Un besoin précis, pas encore tranché ?
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'var(--mid)', fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'var(--mid)', fontWeight: 400 }}>
                   Premier échange — 30 min — sans engagement.
                 </div>
               </div>

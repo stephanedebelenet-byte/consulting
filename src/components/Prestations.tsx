@@ -104,7 +104,7 @@ function FAQItem({ item }: { item: { q: string; a: string } }) {
             transition={{ duration: 0.35, ease }}
             style={{ overflow: 'hidden' }}
           >
-            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, paddingBottom: '1.75rem', maxWidth: 760 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, paddingBottom: '1.75rem', maxWidth: 760 }}>
               {item.a}
             </p>
           </motion.div>
@@ -143,9 +143,9 @@ function ServicesValeurAjoutee() {
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
-            color: 'rgba(47,111,181,0.55)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.25rem',
           }}
@@ -165,7 +165,7 @@ function ServicesValeurAjoutee() {
         >
           {tr('Services Logistiques à Valeur Ajoutée', 'Value-Added Logistics Services')}
         </h3>
-        <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
           {tr(
             'Sept prestations opérées directement par nos équipes, avec notre propre matériel — pas sous-traitées à un tiers.',
             'Seven services run directly by our teams, with our own equipment — never subcontracted.'
@@ -177,10 +177,10 @@ function ServicesValeurAjoutee() {
         {services.map((s) => (
           <div key={s.name} style={{ background: '#fff', padding: '2rem 1.75rem' }}>
             <s.icon size={22} stroke={1.6} color="var(--blue-bright)" style={{ marginBottom: '1rem' }} />
-            <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.98rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.5rem', lineHeight: 1.25 }}>
+            <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.5rem', lineHeight: 1.25 }}>
               {s.name}
             </div>
-            <div style={{ fontSize: '0.8rem', color: 'var(--mid)', lineHeight: 1.55, fontWeight: 300 }}>
+            <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.55, fontWeight: 400 }}>
               {s.desc}
             </div>
           </div>
@@ -189,10 +189,10 @@ function ServicesValeurAjoutee() {
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap', marginTop: '2rem' }}>
         <div>
-          <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.5)' }}>
+          <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)' }}>
             {tr('Prix · ', 'Price · ')}
           </span>
-          <span style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--ink)' }}>{tr('Sur devis', 'On quote')}</span>
+          <span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--ink)' }}>{tr('Sur devis', 'On quote')}</span>
         </div>
         <a
           href={href('/contact')}
@@ -294,9 +294,9 @@ function PackInventaire() {
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
-            color: 'rgba(47,111,181,0.55)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.25rem',
           }}
@@ -316,7 +316,7 @@ function PackInventaire() {
         >
           {pack.title}
         </h3>
-        <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
           {pack.desc}
         </p>
       </div>
@@ -340,8 +340,8 @@ function PackInventaire() {
             <div
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.58rem',
-                letterSpacing: '0.18em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: tier.featured ? 'rgba(47,111,181,0.75)' : 'rgba(95,102,114,0.6)',
                 marginBottom: '0.6rem',
@@ -376,8 +376,8 @@ function PackInventaire() {
                 <div
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.52rem',
-                    letterSpacing: '0.14em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: tier.featured ? 'rgba(227,226,226,0.28)' : 'rgba(95,102,114,0.45)',
                     marginBottom: '0.35rem',
@@ -393,8 +393,8 @@ function PackInventaire() {
                 <div
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.52rem',
-                    letterSpacing: '0.14em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: tier.featured ? 'rgba(227,226,226,0.28)' : 'rgba(95,102,114,0.45)',
                     marginBottom: '0.35rem',
@@ -411,8 +411,8 @@ function PackInventaire() {
             <div
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.55rem',
-                letterSpacing: '0.12em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: tier.featured ? 'rgba(227,226,226,0.35)' : 'rgba(95,102,114,0.5)',
                 marginBottom: '0.75rem',
@@ -425,15 +425,15 @@ function PackInventaire() {
                 <li
                   key={item}
                   style={{
-                    fontSize: '0.85rem',
+                    fontSize: '0.95rem',
                     padding: '0.5rem 0',
                     borderBottom: `1px solid ${tier.featured ? 'rgba(255,255,255,0.05)' : 'rgba(27,53,84,0.06)'}`,
                     display: 'flex',
                     alignItems: 'flex-start',
                     gap: '0.6rem',
-                    color: tier.featured ? 'rgba(235,232,225,0.65)' : 'var(--mid)',
+                    color: tier.featured ? 'rgba(235,232,225,0.85)' : 'var(--mid)',
                     lineHeight: 1.5,
-                    fontWeight: 300,
+                    fontWeight: 400,
                   }}
                 >
                   <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span>
@@ -448,9 +448,9 @@ function PackInventaire() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                fontSize: '0.72rem',
+                fontSize: '0.82rem',
                 fontWeight: 600,
-                letterSpacing: '0.1em',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 textDecoration: 'none',
                 color: tier.featured ? 'var(--blue-bright)' : 'var(--ink)',
@@ -484,16 +484,16 @@ function PackInventaire() {
           <div
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.58rem',
-              letterSpacing: '0.16em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.65)',
+              color: 'var(--blue-bright)',
               marginBottom: '0.6rem',
             }}
           >
             {tr('Vous êtes expert comptable ?', 'Are you an accounting firm?')}
           </div>
-          <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+          <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
             {tr(
               "Le Pack Inventaire sert aussi de tiers de comptage indépendant pour la certification de l'inventaire physique de fin d'exercice de vos clients : méthode tracée, écarts documentés, procès-verbal d'inventaire signé — sans lien avec la valorisation comptable.",
               "The Inventory Pack also serves as an independent counting party for certifying your clients' year-end physical inventory: a traced method, documented discrepancies, a signed inventory report — with no link to the accounting valuation."
@@ -506,9 +506,9 @@ function PackInventaire() {
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.5rem',
-            fontSize: '0.72rem',
+            fontSize: '0.82rem',
             fontWeight: 600,
-            letterSpacing: '0.1em',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             textDecoration: 'none',
             color: 'var(--ink)',
@@ -638,9 +638,9 @@ function PartenaireITOffer() {
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
-            color: 'rgba(47,111,181,0.55)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.25rem',
           }}
@@ -660,7 +660,7 @@ function PartenaireITOffer() {
         >
           {tr('Solutions IT, RFID & Data', 'IT, RFID & Data Solutions')}
         </h3>
-        <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
           {tr(
             <>Nextinotech s&apos;appuie sur un partenaire technique pour les projets Supply Chain
             nécessitant du développement logiciel, de l&apos;intégration ERP, du déploiement RFID/Track &amp; Trace
@@ -675,8 +675,8 @@ function PartenaireITOffer() {
             display: 'inline-block',
             marginTop: '1.25rem',
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.68rem',
-            letterSpacing: '0.08em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             color: 'var(--blue-bright)',
             textDecoration: 'none',
@@ -706,24 +706,24 @@ function PartenaireITOffer() {
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.18em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(47,111,181,0.6)',
+            color: 'var(--blue-bright)',
             marginBottom: '1.5rem',
           }}
         >
           {tr('Partenaire technique', 'Technical partner')}
         </div>
 
-        <p style={{ fontSize: '1.02rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 300, marginBottom: '1.75rem', maxWidth: 720 }}>
+        <p style={{ fontSize: '1.02rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 400, marginBottom: '1.75rem', maxWidth: 720 }}>
           {it.positioning}
         </p>
 
         <div className="partenaire-pillars-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2.5rem', marginBottom: '2.75rem' }}>
           {it.pillars.map((p) => (
             <div key={p.label}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.6)', marginBottom: '0.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '0.5rem' }}>
                 {p.label}
               </div>
               <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.9rem', lineHeight: 1.25 }}>
@@ -734,7 +734,7 @@ function PartenaireITOffer() {
                   <li
                     key={item}
                     style={{
-                      fontSize: '0.8rem',
+                      fontSize: '0.95rem',
                       padding: '0.45rem 0',
                       borderBottom: '1px solid rgba(27,53,84,0.06)',
                       display: 'flex',
@@ -742,7 +742,7 @@ function PartenaireITOffer() {
                       gap: '0.5rem',
                       color: 'var(--mid)',
                       lineHeight: 1.5,
-                      fontWeight: 300,
+                      fontWeight: 400,
                     }}
                   >
                     <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span>
@@ -755,19 +755,19 @@ function PartenaireITOffer() {
         </div>
 
         <div style={{ borderTop: '1px solid rgba(27,53,84,0.08)', paddingTop: '2rem', marginBottom: '2.5rem' }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.5)', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '1.25rem' }}>
             {tr('Méthode de déploiement', 'Deployment method')}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem' }}>
             {it.methode.map((m) => (
               <div key={m.num} style={{ flex: '1 1 150px', minWidth: 140 }}>
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.7rem', color: 'var(--blue-bright)', marginBottom: '0.4rem' }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', color: 'var(--blue-bright)', marginBottom: '0.4rem' }}>
                   {m.num}
                 </div>
-                <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.92rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.3rem' }}>
+                <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.3rem' }}>
                   {m.title}
                 </div>
-                <div style={{ fontSize: '0.78rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 300 }}>
+                <div style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 400 }}>
                   {m.desc}
                 </div>
               </div>
@@ -776,7 +776,7 @@ function PartenaireITOffer() {
         </div>
 
         <div style={{ borderTop: '1px solid rgba(27,53,84,0.08)', paddingTop: '2rem', marginBottom: '2.5rem' }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.5)', marginBottom: '1.1rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '1.1rem' }}>
             {tr('Références terrain du partenaire · industrie, logistique & institutions', "Partner's field references · industry, logistics & institutions")}
           </div>
           <div
@@ -830,7 +830,7 @@ function PartenaireITOffer() {
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '2rem', flexWrap: 'wrap' }}>
           <div>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.45)', marginBottom: '0.35rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.35rem' }}>
               {tr('Prix', 'Price')}
             </div>
             <div style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--ink)' }}>
@@ -844,9 +844,9 @@ function PartenaireITOffer() {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.5rem',
-              fontSize: '0.72rem',
+              fontSize: '0.82rem',
               fontWeight: 600,
-              letterSpacing: '0.1em',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
               textDecoration: 'none',
               color: 'var(--ink)',
@@ -881,9 +881,9 @@ export default function Prestations() {
           <div>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.55)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -907,7 +907,7 @@ export default function Prestations() {
             fontSize: '1rem',
             color: 'var(--mid)',
             lineHeight: 1.8,
-            fontWeight: 300,
+            fontWeight: 400,
             maxWidth: 440,
           }}>
             {tr(
@@ -925,7 +925,7 @@ export default function Prestations() {
 
         <div style={{ marginTop: '6rem' }}>
           <div style={{ maxWidth: 640, marginBottom: '3rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
               {tr('Questions fréquentes', 'Frequently Asked Questions')}
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>

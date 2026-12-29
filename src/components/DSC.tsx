@@ -109,10 +109,10 @@ export default function DSC() {
             transition={{ duration: 0.5 }}
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.55)',
+              color: 'var(--blue-bright)',
               marginBottom: '1.5rem',
             }}
           >
@@ -157,7 +157,7 @@ export default function DSC() {
                 fontSize: '1rem',
                 color: 'var(--mid)',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
                 marginBottom: '1.5rem',
               }}>
                 Pas de régie ouverte. Pas d&apos;abonnement mensuel sans fin.
@@ -166,8 +166,8 @@ export default function DSC() {
               </p>
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.62rem',
-                letterSpacing: '0.1em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--blue-bright)',
                 display: 'flex',
@@ -216,8 +216,8 @@ export default function DSC() {
                     alignItems: 'center',
                     justifyContent: 'center',
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.65rem',
-                    letterSpacing: '0.1em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     color: 'var(--blue-bright)',
                     flexShrink: 0,
                   }}>
@@ -225,10 +225,10 @@ export default function DSC() {
                   </div>
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.58rem',
-                    letterSpacing: '0.12em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(47,111,181,0.7)',
+                    color: 'var(--blue-bright)',
                   }}>
                     {p.duration}
                   </div>
@@ -253,7 +253,7 @@ export default function DSC() {
                     <li
                       key={item}
                       style={{
-                        fontSize: '0.85rem',
+                        fontSize: '0.95rem',
                         color: 'var(--mid)',
                         padding: '0.35rem 0',
                         display: 'flex',
@@ -275,10 +275,10 @@ export default function DSC() {
                 }}>
                   <span style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.58rem',
-                    letterSpacing: '0.1em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(47,111,181,0.7)',
+                    color: 'var(--blue-bright)',
                   }}>
                     Livrable ·&nbsp;
                   </span>
@@ -286,7 +286,7 @@ export default function DSC() {
                     fontFamily: 'Manrope, sans-serif',
                     fontStyle: 'italic',
                     fontWeight: 400,
-                    fontSize: '0.85rem',
+                    fontSize: '0.95rem',
                     color: 'var(--blue-bright)',
                   }}>
                     {p.deliverable}
@@ -337,10 +337,10 @@ export default function DSC() {
                 {/* Tag */}
                 <div style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.58rem',
-                  letterSpacing: '0.18em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
-                  color: m.featured ? 'rgba(192,154,47,0.65)' : 'rgba(95,102,114,0.6)',
+                  color: m.featured ? 'var(--gold-light)' : 'rgba(95,102,114,0.6)',
                   marginBottom: '0.6rem',
                 }}>
                   {m.tag}
@@ -372,8 +372,8 @@ export default function DSC() {
                 </div>
                 <div style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.58rem',
-                  letterSpacing: '0.12em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
                   color: m.featured ? 'rgba(227,226,226,0.3)' : 'rgba(95,102,114,0.45)',
                   marginBottom: '0',
@@ -396,8 +396,8 @@ export default function DSC() {
                     <div key={spec.label}>
                       <div style={{
                         fontFamily: 'DM Mono, monospace',
-                        fontSize: '0.52rem',
-                        letterSpacing: '0.14em',
+                        fontSize: '0.82rem',
+                        letterSpacing: '0.05em',
                         textTransform: 'uppercase',
                         color: m.featured ? 'rgba(227,226,226,0.28)' : 'rgba(95,102,114,0.45)',
                         marginBottom: '0.25rem',
@@ -405,7 +405,7 @@ export default function DSC() {
                         {spec.label}
                       </div>
                       <div style={{
-                        fontSize: '0.9rem',
+                        fontSize: '1rem',
                         fontWeight: 500,
                         color: m.featured ? 'rgba(235,232,225,0.8)' : 'var(--ink)',
                       }}>
@@ -421,15 +421,15 @@ export default function DSC() {
                     <li
                       key={item}
                       style={{
-                        fontSize: '0.87rem',
+                        fontSize: '0.95rem',
                         padding: '0.5rem 0',
                         borderBottom: `1px solid ${m.featured ? 'rgba(255,255,255,0.05)' : 'rgba(27,53,84,0.06)'}`,
                         display: 'flex',
                         alignItems: 'flex-start',
                         gap: '0.6rem',
-                        color: m.featured ? 'rgba(235,232,225,0.65)' : 'var(--mid)',
+                        color: m.featured ? 'rgba(235,232,225,0.85)' : 'var(--mid)',
                         lineHeight: 1.5,
-                        fontWeight: 300,
+                        fontWeight: 400,
                       }}
                     >
                       <span style={{ color: m.featured ? 'var(--gold)' : 'var(--blue-bright)', flexShrink: 0 }}>→</span>
@@ -445,9 +445,9 @@ export default function DSC() {
                     display: 'inline-flex',
                     alignItems: 'center',
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.72rem',
+                    fontSize: '0.82rem',
                     fontWeight: 600,
-                    letterSpacing: '0.1em',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     textDecoration: 'none',
                     color: 'var(--ink)',
@@ -482,10 +482,10 @@ export default function DSC() {
             <div>
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.55rem',
-                letterSpacing: '0.18em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(47,111,181,0.7)',
+                color: 'var(--blue-bright)',
                 marginBottom: '0.3rem',
               }}>
                 Grands groupes · +800 personnes
@@ -500,9 +500,9 @@ export default function DSC() {
               </div>
             </div>
             <div style={{
-              fontSize: '0.88rem',
+              fontSize: '0.95rem',
               color: 'var(--mid)',
-              fontWeight: 300,
+              fontWeight: 400,
               flex: '0 1 340px',
               lineHeight: 1.6,
             }}>
@@ -513,8 +513,8 @@ export default function DSC() {
               href="/contact"
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.68rem',
-                letterSpacing: '0.1em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--ink)',
                 textDecoration: 'none',
@@ -542,10 +542,10 @@ export default function DSC() {
           >
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.18em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.7)',
+              color: 'var(--blue-bright)',
               marginBottom: '2.5rem',
             }}>
               Recruter un DSC en CDI vs Mandat Nextinotech
@@ -562,18 +562,18 @@ export default function DSC() {
               <div />
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.58rem',
-                letterSpacing: '0.14em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.4)',
+                color: 'var(--mid)',
                 padding: '0 1.5rem',
               }}>
                 DSC en CDI
               </div>
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.58rem',
-                letterSpacing: '0.14em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--blue-bright)',
                 padding: '0 1.5rem',
@@ -599,19 +599,19 @@ export default function DSC() {
               >
                 <div style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.6rem',
-                  letterSpacing: '0.08em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
-                  color: 'rgba(27,53,84,0.45)',
+                  color: 'var(--mid)',
                   display: 'flex',
                   alignItems: 'center',
                 }}>
                   {row.critere}
                 </div>
                 <div style={{
-                  fontSize: '0.88rem',
-                  color: 'rgba(27,53,84,0.45)',
-                  fontWeight: 300,
+                  fontSize: '0.95rem',
+                  color: 'var(--mid)',
+                  fontWeight: 400,
                   lineHeight: 1.55,
                   padding: '0 1.5rem',
                   whiteSpace: 'pre-line',
@@ -619,7 +619,7 @@ export default function DSC() {
                   {row.cdi}
                 </div>
                 <div style={{
-                  fontSize: '0.88rem',
+                  fontSize: '0.95rem',
                   color: 'var(--ink)',
                   fontWeight: 400,
                   lineHeight: 1.55,
@@ -664,9 +664,9 @@ export default function DSC() {
                 Prêt à démarrer un mandat ?
               </div>
               <div style={{
-                fontSize: '0.9rem',
+                fontSize: '1rem',
                 color: 'var(--mid)',
-                fontWeight: 300,
+                fontWeight: 400,
               }}>
                 Premier échange — 30 min — sans engagement.
               </div>
@@ -677,8 +677,8 @@ export default function DSC() {
                 href="mailto:contact@nextinotech.com"
                 style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.7rem',
-                  letterSpacing: '0.1em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
                   color: 'var(--mid)',
                   textDecoration: 'none',

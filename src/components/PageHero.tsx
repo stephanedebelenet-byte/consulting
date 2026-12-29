@@ -1,5 +1,4 @@
-import { Fragment, type ReactNode } from 'react'
-import { motion } from 'framer-motion'
+import { type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 
 interface PageHeroProps {
@@ -11,14 +10,14 @@ interface PageHeroProps {
   bg?: string
   textColor?: string
   breadcrumb?: { label: string; to: string }
+  /** Boutons sous le sous-titre : le premier est l'action principale. */
+  actions?: { label: string; to: string }[]
   /** Couche décorative (ex. <HeroCarousel />) affichée derrière le contenu.
    *  Quand elle est fournie, `bg` n'est plus appliqué en fond de section —
    *  c'est la couche elle-même qui gère le fondu vers une couleur unie
    *  (voir HeroCarousel, qui se fond en blanc en bas). */
   backgroundLayer?: ReactNode
 }
-
-const ease = [0.16, 1, 0.3, 1] as const
 
 export default function PageHero({
   num,
@@ -29,11 +28,11 @@ export default function PageHero({
   bg = 'var(--navy)',
   textColor,
   breadcrumb,
+  actions,
   backgroundLayer,
 }: PageHeroProps) {
-  const words = title.split(' ')
   const isLight = bg === 'var(--paper)'
-  const accent = isLight ? 'var(--blue-bright)' : 'var(--blue-bright-on-dark)'
+  const accent = isLight ? 'var(--blue-bright)' : '#7fb3e6'
   const resolvedTextColor = textColor ?? (isLight ? 'var(--ink)' : '#f0ede8')
 
   return (
@@ -50,10 +49,7 @@ export default function PageHero({
     >
       {backgroundLayer}
       {/* Large faded number */}
-      <motion.div
-        initial={{ opacity: 0, x: 60 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 1.2, ease }}
+      <div
         style={{
           position: 'absolute',
           right: '3rem',
@@ -70,42 +66,36 @@ export default function PageHero({
         }}
       >
         {num}
-      </motion.div>
+      </div>
 
       <div className="section-inner" style={{ position: 'relative', zIndex: 2 }}>
         {/* Breadcrumb */}
         {breadcrumb && (
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease }}
+          <div
             style={{ marginBottom: '1.5rem' }}
           >
             <Link
               to={breadcrumb.to}
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.6rem',
-                letterSpacing: '0.18em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(47,111,181,0.5)',
+                color: 'var(--blue-bright)',
                 textDecoration: 'none',
               }}
             >
               ← {breadcrumb.label}
             </Link>
-          </motion.div>
+          </div>
         )}
 
         {/* Tag */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease, delay: 0.1 }}
+        <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.22em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             color: accent,
             marginBottom: '2rem',
@@ -116,93 +106,66 @@ export default function PageHero({
         >
           <span style={{ display: 'block', width: 24, height: 1, background: accent, opacity: 0.5 }} />
           {tag}
-        </motion.div>
+        </div>
 
-        {/* Title — word by word reveal */}
-        <h1 style={{ margin: 0, marginBottom: subtitle ? '2.5rem' : 0 }}>
-          <div style={{ overflow: 'hidden' }}>
-            {words.map((word, i) => (
-              // L'espace après chaque mot est nécessaire : sans lui, le H1 est lu
-              // « Cabinetdeconseil » par les moteurs et les lecteurs d'écran.
-              <Fragment key={i}>
-              <span style={{ display: 'inline-block', overflow: 'hidden', marginRight: '0.25em' }}>
-                <motion.span
-                  initial={{ y: '110%' }}
-                  animate={{ y: '0%' }}
-                  transition={{ duration: 0.9, ease, delay: 0.2 + i * 0.07 }}
-                  style={{
-                    display: 'inline-block',
-                    fontFamily: 'Manrope, sans-serif',
-                    fontSize: 'clamp(3rem, 7vw, 9rem)',
-                    fontWeight: 800,
-                    lineHeight: 0.92,
-                    letterSpacing: '-0.03em',
-                    color: resolvedTextColor,
-                    overflowWrap: 'anywhere',
-                  }}
-                >
-                  {word}
-                </motion.span>
-              </span>{' '}
-              </Fragment>
-            ))}
-          </div>
-
-          {titleItalic && (
-            <div style={{ overflow: 'hidden' }}>
-              <motion.span
-                initial={{ y: '110%' }}
-                animate={{ y: '0%' }}
-                transition={{ duration: 0.9, ease, delay: 0.2 + words.length * 0.07 }}
-                style={{
-                  display: 'inline-block',
-                  fontFamily: 'Manrope, sans-serif',
-                  fontSize: 'clamp(3rem, 7vw, 9rem)',
-                  fontWeight: 400,
-                  fontStyle: 'italic',
-                  lineHeight: 0.92,
-                  letterSpacing: '-0.03em',
-                  color: accent,
-                  overflowWrap: 'anywhere',
-                }}
-              >
-                {titleItalic}
-              </motion.span>
-            </div>
-          )}
+        <h1
+          style={{
+            margin: 0,
+            marginBottom: subtitle ? '1.75rem' : 0,
+            fontFamily: 'Manrope, sans-serif',
+            fontSize: 'clamp(2.2rem, 5vw, 4.75rem)',
+            fontWeight: 800,
+            lineHeight: 1.08,
+            letterSpacing: '-0.03em',
+            color: resolvedTextColor,
+            overflowWrap: 'break-word',
+            maxWidth: 1000,
+          }}
+        >
+          {title}
+          {titleItalic && <>{' '}<span style={{ fontWeight: 400, fontStyle: 'italic', color: accent, whiteSpace: titleItalic.length < 16 ? 'nowrap' : 'normal' }}>{titleItalic}</span></>}
         </h1>
 
         {/* Subtitle */}
         {subtitle && (
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease, delay: 0.5 }}
+          <p
             style={{
               fontFamily: 'Jost, sans-serif',
               fontSize: 'clamp(1rem, 1.3vw, 1.15rem)',
-              color: bg === 'var(--paper)' ? 'rgba(27,53,84,0.5)' : 'rgba(235,232,225,0.45)',
+              color: bg === 'var(--paper)' ? 'var(--mid)' : 'rgba(235,232,225,0.85)',
               lineHeight: 1.8,
-              fontWeight: 300,
+              fontWeight: 400,
               maxWidth: 560,
               margin: 0,
             }}
           >
             {subtitle}
-          </motion.p>
+          </p>
+        )}
+
+        {actions && (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '2rem' }}>
+            {actions.map((a, i) => (
+              <Link
+                key={a.to}
+                to={a.to}
+                className={i === 0 ? 'btn-primary' : 'btn-ghost'}
+                style={{ whiteSpace: 'normal', ...(i > 0 && !isLight ? { color: '#f0ede8', borderColor: 'rgba(255,255,255,0.45)', background: 'transparent' } : {}) }}
+              >
+                {a.label}
+              </Link>
+            ))}
+          </div>
         )}
 
         {/* Separator line */}
-        <motion.div
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 1.2, ease, delay: 0.6 }}
+        <div
           style={{
             height: 1,
             background: bg === 'var(--paper)'
               ? 'rgba(27,53,84,0.1)'
               : 'rgba(255,255,255,0.07)',
-            marginTop: '4rem',
+            marginTop: '3rem',
             transformOrigin: 'left',
           }}
         />

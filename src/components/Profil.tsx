@@ -166,8 +166,8 @@ export default function Profil() {
           top: '3rem',
           left: '4rem',
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.6rem',
-          letterSpacing: '0.2em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           color: 'rgba(168,200,236,0.9)',
           textTransform: 'uppercase',
         }}>
@@ -188,8 +188,8 @@ export default function Profil() {
           >
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.62rem',
-              letterSpacing: '0.18em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               color: 'rgba(168,200,236,0.9)',
               textTransform: 'uppercase',
               marginBottom: '1rem',
@@ -211,9 +211,9 @@ export default function Profil() {
 
             <p style={{
               fontSize: 'clamp(1rem, 1.3vw, 1.1rem)',
-              color: 'rgba(235,232,225,0.65)',
+              color: 'rgba(235,232,225,0.85)',
               lineHeight: 1.8,
-              fontWeight: 300,
+              fontWeight: 400,
               maxWidth: 520,
               marginTop: '1.5rem',
             }}>
@@ -274,8 +274,8 @@ export default function Profil() {
               </div>
               <div style={{
                 fontFamily: 'var(--mono)',
-                fontSize: '0.6rem',
-                letterSpacing: '0.14em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--mid)',
               }}>
@@ -338,18 +338,18 @@ export default function Profil() {
                 >
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.6rem',
-                    letterSpacing: '0.12em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(47,111,181,0.75)',
+                    color: 'var(--blue-bright)',
                     paddingTop: '0.1rem',
                   }}>
                     {c.label}
                   </div>
                   <div style={{
-                    fontSize: '0.9rem',
+                    fontSize: '1rem',
                     color: 'var(--mid)',
-                    fontWeight: 300,
+                    fontWeight: 400,
                     lineHeight: 1.6,
                   }}>
                     {c.value}
@@ -404,8 +404,8 @@ export default function Profil() {
                 }}>
                   <div style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.58rem',
-                    letterSpacing: '0.12em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: 'rgba(168,200,236,0.9)',
                     marginBottom: '0.4rem',
@@ -424,9 +424,9 @@ export default function Profil() {
                     {h.role}
                   </div>
                   <div style={{
-                    fontSize: '0.82rem',
-                    color: 'rgba(235,232,225,0.45)',
-                    fontWeight: 300,
+                    fontSize: '0.95rem',
+                    color: 'rgba(235,232,225,0.85)',
+                    fontWeight: 400,
                   }}>
                     {h.org}
                   </div>
@@ -456,8 +456,8 @@ export default function Profil() {
               href="mailto:contact@nextinotech.com"
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.7rem',
-                letterSpacing: '0.1em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--mid)',
                 textDecoration: 'none',

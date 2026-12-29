@@ -112,8 +112,8 @@ function ArticleCard({ article, index }: { article: (typeof ARTICLES)[0]; index:
           <div
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.62rem',
-              letterSpacing: '0.14em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
               color: 'var(--blue-bright)',
               display: 'flex',
@@ -127,9 +127,9 @@ function ArticleCard({ article, index }: { article: (typeof ARTICLES)[0]; index:
           <div
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.1em',
-              color: 'rgba(27,53,84,0.4)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--mid)',
               textTransform: 'uppercase',
             }}
           >
@@ -140,8 +140,8 @@ function ArticleCard({ article, index }: { article: (typeof ARTICLES)[0]; index:
         {/* Author byline */}
         <div
           style={{
-            fontSize: '0.75rem',
-            color: 'rgba(47,111,181,0.65)',
+            fontSize: '0.82rem',
+            color: 'var(--blue-bright)',
             marginBottom: '1rem',
             fontFamily: 'DM Mono, monospace',
             letterSpacing: '0.05em',
@@ -167,8 +167,8 @@ function ArticleCard({ article, index }: { article: (typeof ARTICLES)[0]; index:
         {/* Excerpt */}
         <p
           style={{
-            fontSize: '0.86rem',
-            color: 'rgba(27,53,84,0.6)',
+            fontSize: '0.95rem',
+            color: 'var(--mid)',
             lineHeight: 1.75,
             marginBottom: '2rem',
           }}
@@ -189,17 +189,17 @@ function ArticleCard({ article, index }: { article: (typeof ARTICLES)[0]; index:
           <span
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.62rem',
-              letterSpacing: '0.1em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.45)',
+              color: 'var(--blue-bright)',
             }}
           >
             {article.tag}
           </span>
           <span
             style={{
-              fontSize: '0.85rem',
+              fontSize: '0.95rem',
               color: 'var(--blue-bright)',
               fontWeight: 500,
               display: 'flex',
@@ -261,9 +261,9 @@ export default function Insights() {
           >
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.45)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -294,10 +294,10 @@ export default function Insights() {
             transition={{ duration: 0.6, delay: 0.3 }}
             style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.75rem',
-              letterSpacing: '0.1em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.7)',
+              color: 'var(--blue-bright)',
               textDecoration: 'none',
               display: 'flex',
               alignItems: 'center',
@@ -329,10 +329,10 @@ export default function Insights() {
           }}>
             <span style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.55rem',
-              letterSpacing: '0.22em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.55)',
+              color: 'var(--blue-bright)',
             }}>
               Vidéo · Logistique Amazon
             </span>
@@ -345,10 +345,10 @@ export default function Insights() {
             }} />
             <span style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.55rem',
-              letterSpacing: '0.18em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(27,53,84,0.45)',
+              color: 'var(--mid)',
             }}>
               YouTube
             </span>
@@ -401,7 +401,7 @@ export default function Insights() {
           transition={{ duration: 0.7, delay: 0.2 }}
           style={{
             marginTop: '4rem',
-            padding: '2.5rem 3rem',
+            padding: '2.5rem clamp(1.25rem, 4vw, 3rem)',
             border: '1px solid rgba(47,111,181,0.15)',
             background: 'rgba(47,111,181,0.03)',
             display: 'flex',
@@ -423,7 +423,7 @@ export default function Insights() {
             >
               Une question sur votre supply chain au Maroc ?
             </div>
-            <div style={{ fontSize: '0.85rem', color: 'var(--dark-muted)' }}>
+            <div style={{ fontSize: '0.95rem', color: 'var(--dark-muted)' }}>
               Décrivez votre besoin à notre équipe pour être orienté vers une ressource ou un accompagnement adapté.
             </div>
           </div>
@@ -437,7 +437,7 @@ export default function Insights() {
               background: 'transparent',
               border: '1px solid rgba(47,111,181,0.4)',
               color: 'var(--blue-bright)',
-              fontSize: '0.82rem',
+              fontSize: '0.95rem',
               fontWeight: 600,
               textDecoration: 'none',
               letterSpacing: '0.04em',

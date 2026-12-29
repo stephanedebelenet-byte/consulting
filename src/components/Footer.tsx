@@ -83,12 +83,12 @@ export default function Footer() {
                 alt="Nextinotech"
                 width={300}
                 height={99}
-                style={{ height: 40, width: 'auto', display: 'block', filter: 'brightness(0) invert(1)', opacity: 0.92 }}
+                style={{ height: 40, width: 'auto', display: 'block' }}
               />
             </a>
             <p
               style={{
-                fontSize: '0.88rem',
+                fontSize: '0.95rem',
                 color: 'var(--mid)',
                 lineHeight: 1.7,
                 maxWidth: 300,
@@ -108,10 +108,10 @@ export default function Footer() {
                   key={e}
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.65rem',
-                    letterSpacing: '0.1em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(27,53,84,0.55)',
+                    color: 'var(--mid)',
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.5rem',
@@ -128,10 +128,10 @@ export default function Footer() {
             <div
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.65rem',
-                letterSpacing: '0.15em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.45)',
+                color: 'var(--mid)',
                 marginBottom: '1.5rem',
               }}
             >
@@ -143,7 +143,7 @@ export default function Footer() {
                   <a
                     href={h(href)}
                     style={{
-                      fontSize: '0.88rem',
+                      fontSize: '0.95rem',
                       color: 'var(--mid)',
                       textDecoration: 'none',
                       transition: 'color 0.2s',
@@ -165,10 +165,10 @@ export default function Footer() {
             <div
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.65rem',
-                letterSpacing: '0.15em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.45)',
+                color: 'var(--mid)',
                 marginBottom: '1.5rem',
               }}
             >
@@ -180,7 +180,7 @@ export default function Footer() {
                   <a
                     href={h(href)}
                     style={{
-                      fontSize: '0.88rem',
+                      fontSize: '0.95rem',
                       color: 'var(--mid)',
                       textDecoration: 'none',
                       transition: 'color 0.2s',
@@ -202,10 +202,10 @@ export default function Footer() {
             <div
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.65rem',
-                letterSpacing: '0.15em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.45)',
+                color: 'var(--mid)',
                 marginBottom: '1.5rem',
               }}
             >
@@ -226,12 +226,12 @@ export default function Footer() {
                 <div key={label} style={{ display: 'flex', alignItems: 'baseline', gap: '0.75rem', minWidth: 0 }}>
                   <span style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.52rem',
-                    letterSpacing: '0.14em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(27,53,84,0.5)',
+                    color: 'var(--mid)',
                     flexShrink: 0,
-                    width: 26,
+                    width: 52,
                   }}>
                     {tag}
                   </span>
@@ -239,7 +239,7 @@ export default function Footer() {
                     <a
                       href={href}
                       style={{
-                        fontSize: '0.88rem',
+                        fontSize: '0.95rem',
                         color: 'var(--mid)',
                         textDecoration: 'none',
                         transition: 'color 0.2s',
@@ -256,7 +256,7 @@ export default function Footer() {
                       {label}
                     </a>
                   ) : (
-                    <span style={{ fontSize: '0.88rem', color: 'var(--mid)' }}>
+                    <span style={{ fontSize: '0.95rem', color: 'var(--mid)' }}>
                       {label}
                     </span>
                   )}
@@ -271,7 +271,7 @@ export default function Footer() {
                   background: 'var(--blue-bright)',
                   color: 'var(--dark)',
                   padding: '0.7rem 1.4rem',
-                  fontSize: '0.82rem',
+                  fontSize: '0.95rem',
                   fontWeight: 700,
                   textDecoration: 'none',
                   borderRadius: '2px',
@@ -302,8 +302,8 @@ export default function Footer() {
             justifyContent: 'space-between',
             flexWrap: 'wrap',
             gap: '0.75rem',
-            fontSize: '0.75rem',
-            color: 'rgba(27,53,84,0.4)',
+            fontSize: '0.82rem',
+            color: 'var(--mid)',
             fontFamily: 'DM Mono, monospace',
             letterSpacing: '0.06em',
           }}

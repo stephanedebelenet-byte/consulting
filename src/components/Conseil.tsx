@@ -343,9 +343,9 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
-            color: 'rgba(47,111,181,0.55)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.25rem',
           }}
@@ -365,7 +365,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
         >
           {title}
         </h3>
-        <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
           {desc}
         </p>
       </div>
@@ -380,7 +380,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
           boxShadow: '0 4px 20px rgba(0,0,0,0.05)',
         }}
       >
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.6)', marginBottom: '0.6rem' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.6rem' }}>
           {offer.tag}
         </div>
 
@@ -391,7 +391,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
         <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', margin: '0 0 1.75rem', paddingBottom: '1.5rem', borderBottom: '1px solid rgba(27,53,84,0.08)' }}>
           {offer.specs.map((spec) => (
             <div key={spec.label}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.45)', marginBottom: '0.35rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.35rem' }}>
                 {spec.label}
               </div>
               <div style={{ fontSize: '1rem', fontWeight: (spec.label === 'Prix' || spec.label === 'Price') ? 700 : 500, color: 'var(--ink)' }}>
@@ -401,7 +401,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
           ))}
         </div>
 
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.5)', marginBottom: '0.75rem' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.75rem' }}>
           {tr('Inclus', 'Included')}
         </div>
         <ul style={{ listStyle: 'none', padding: 0, marginBottom: '2rem' }}>
@@ -409,7 +409,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
             <li
               key={item}
               style={{
-                fontSize: '0.85rem',
+                fontSize: '0.95rem',
                 padding: '0.5rem 0',
                 borderBottom: '1px solid rgba(27,53,84,0.06)',
                 display: 'flex',
@@ -417,7 +417,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
                 gap: '0.6rem',
                 color: 'var(--mid)',
                 lineHeight: 1.5,
-                fontWeight: 300,
+                fontWeight: 400,
               }}
             >
               <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span>
@@ -432,9 +432,9 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.5rem',
-            fontSize: '0.72rem',
+            fontSize: '0.82rem',
             fontWeight: 600,
-            letterSpacing: '0.1em',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
             textDecoration: 'none',
             color: 'var(--ink)',
@@ -453,7 +453,7 @@ function SingleOfferSection({ eyebrow, title, desc, offer, ctaLabel, learnMore }
             style={{
               display: 'block',
               marginTop: '1.25rem',
-              fontSize: '0.8rem',
+              fontSize: '0.95rem',
               color: 'var(--mid)',
               textDecoration: 'none',
               borderBottom: '1px solid rgba(27,53,84,0.15)',
@@ -498,9 +498,9 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
           transition={{ delay: index * 0.07 }}
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.18em',
-            color: 'rgba(47,111,181,0.5)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
           }}
         >
@@ -526,9 +526,9 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
               {s.title}
             </div>
             <div style={{
-              fontSize: '0.9rem',
+              fontSize: '1rem',
               color: 'var(--mid)',
-              fontWeight: 300,
+              fontWeight: 400,
             }}>
               {s.tagline}
             </div>
@@ -562,7 +562,7 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
                 fontSize: '1rem',
                 color: 'var(--mid)',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
                 maxWidth: 600,
                 marginBottom: '2.5rem',
               }}>
@@ -576,8 +576,8 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
                     display: 'inline-block',
                     marginBottom: '2.5rem',
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.68rem',
-                    letterSpacing: '0.08em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: 'var(--blue-bright)',
                     textDecoration: 'none',
@@ -612,8 +612,8 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
                     {/* Tier name */}
                     <div style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.6rem',
-                      letterSpacing: '0.18em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
                       color: tier.featured ? 'rgba(47,111,181,0.7)' : 'rgba(95,102,114,0.6)',
                       marginBottom: '0.75rem',
@@ -637,10 +637,10 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
                     {/* Duration */}
                     <div style={{
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.65rem',
-                      letterSpacing: '0.1em',
+                      fontSize: '0.82rem',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
-                      color: tier.featured ? 'rgba(235,232,225,0.45)' : 'rgba(95,102,114,0.65)',
+                      color: tier.featured ? 'rgba(235,232,225,0.85)' : 'rgba(95,102,114,0.65)',
                       marginBottom: '2rem',
                       paddingBottom: '1.5rem',
                       borderBottom: `1px solid ${tier.featured ? 'rgba(255,255,255,0.06)' : 'rgba(27,53,84,0.08)'}`,
@@ -654,9 +654,9 @@ function ServiceRow({ s, index }: { s: typeof services[0]; index: number }) {
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '0.5rem',
-                        fontSize: '0.72rem',
+                        fontSize: '0.82rem',
                         fontWeight: 600,
-                        letterSpacing: '0.1em',
+                        letterSpacing: '0.05em',
                         textTransform: 'uppercase',
                         textDecoration: 'none',
                         color: tier.featured ? 'var(--blue-bright)' : 'var(--ink)',
@@ -742,7 +742,7 @@ function FAQItem({ item }: { item: { q: string; a: string } }) {
             transition={{ duration: 0.35, ease: faqEase }}
             style={{ overflow: 'hidden' }}
           >
-            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, paddingBottom: '1.75rem', maxWidth: 760 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, paddingBottom: '1.75rem', maxWidth: 760 }}>
               {item.a}
             </p>
           </motion.div>
@@ -774,9 +774,9 @@ export default function Conseil() {
           <div>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.2em',
-              color: 'rgba(47,111,181,0.55)',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
+              color: 'var(--blue-bright)',
               textTransform: 'uppercase',
               marginBottom: '1.5rem',
             }}>
@@ -800,7 +800,7 @@ export default function Conseil() {
             fontSize: '1rem',
             color: 'var(--mid)',
             lineHeight: 1.8,
-            fontWeight: 300,
+            fontWeight: 400,
             maxWidth: 440,
           }}>
             {tr(
@@ -825,7 +825,7 @@ export default function Conseil() {
 
         <div style={{ marginTop: '6rem' }}>
           <div style={{ maxWidth: 640, marginBottom: '3rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
               {tr('Questions fréquentes', 'Frequently Asked Questions')}
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>
@@ -839,7 +839,7 @@ export default function Conseil() {
           </div>
         </div>
 
-        <div style={{ marginTop: '4rem', display: 'flex', gap: '1rem' }}>
+        <div style={{ marginTop: '4rem', display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
           <a href={href('/contact')} className="btn-primary">{tr('Réserver un échange gratuit →', 'Book a free conversation →')}</a>
           <a href={href('/a-propos')} className="btn-outline">{tr('Notre approche', 'Our approach')}</a>
         </div>

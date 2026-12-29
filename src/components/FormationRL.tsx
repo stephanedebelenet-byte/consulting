@@ -188,7 +188,7 @@ function StatCounter({ value, suffix, label, trigger }: { value: number; suffix:
       }}>
         {count.toLocaleString('fr-FR')}<span style={{ color: 'var(--blue-bright)', fontSize: '0.55em', marginLeft: '0.15em' }}>{suffix}</span>
       </div>
-      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.14em', color: 'var(--mid)', textTransform: 'uppercase', marginTop: '0.4rem' }}>
+      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--mid)', textTransform: 'uppercase', marginTop: '0.4rem' }}>
         {label}
       </div>
     </div>
@@ -214,13 +214,13 @@ function FAQItem({ q, a, open, onClick }: { q: string; a: string; open: boolean;
           textAlign: 'left',
         }}
       >
-        <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', fontWeight: 500, color: 'var(--navy)', lineHeight: 1.4, flex: 1 }}>
+        <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 500, color: 'var(--navy)', lineHeight: 1.4, flex: 1 }}>
           {q}
         </span>
         <motion.span
           animate={{ rotate: open ? 45 : 0 }}
           transition={{ duration: 0.25 }}
-          style={{ color: 'var(--blue-bright)', fontSize: '1.4rem', fontWeight: 300, flexShrink: 0, display: 'inline-block', lineHeight: 1 }}
+          style={{ color: 'var(--blue-bright)', fontSize: '1.4rem', fontWeight: 400, flexShrink: 0, display: 'inline-block', lineHeight: 1 }}
         >
           +
         </motion.span>
@@ -235,7 +235,7 @@ function FAQItem({ q, a, open, onClick }: { q: string; a: string; open: boolean;
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
             className="frl-faq-body"
           >
-            <p style={{ padding: '0 2rem 1.75rem 2rem', fontSize: '0.875rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>
+            <p style={{ padding: '0 2rem 1.75rem 2rem', fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>
               {a}
             </p>
           </motion.div>
@@ -311,7 +311,7 @@ function DownloadForm() {
     padding: '0.85rem 1rem',
     color: 'var(--navy)',
     fontFamily: 'Jost, sans-serif',
-    fontSize: '0.9rem',
+    fontSize: '1rem',
     outline: 'none',
     transition: 'border-color 0.2s',
     boxSizing: 'border-box',
@@ -328,7 +328,7 @@ function DownloadForm() {
         <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.2rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.5rem' }}>
           Demande reçue.
         </h3>
-        <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
           Nous vous envoyons le programme complet par email sous 24h.
         </p>
       </motion.div>
@@ -345,7 +345,7 @@ function DownloadForm() {
           onChange={e => setForm({ ...form, nom: e.target.value })}
           style={inputStyle('nom')}
         />
-        {errors.nom && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
+        {errors.nom && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
       </div>
       <div>
         <input
@@ -355,7 +355,7 @@ function DownloadForm() {
           onChange={e => setForm({ ...form, email: e.target.value })}
           style={inputStyle('email')}
         />
-        {errors.email && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
+        {errors.email && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
       </div>
       <div className="frl-2col" style={{ gap: '1.1rem' }}>
         <input
@@ -379,7 +379,7 @@ function DownloadForm() {
         style={{
           display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem',
           padding: '1rem 2rem', background: 'var(--blue-bright)', color: '#ffffff', border: 'none',
-          fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 700,
+          fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700,
           letterSpacing: '0.03em', cursor: status === 'sending' ? 'default' : 'pointer',
           opacity: status === 'sending' ? 0.7 : 1, transition: 'background 0.2s, opacity 0.2s',
           marginTop: '0.25rem',
@@ -388,11 +388,11 @@ function DownloadForm() {
         {status === 'sending' ? 'Envoi en cours…' : 'Recevoir le programme complet →'}
       </button>
       {status === 'error' && (
-        <div style={{ fontSize: '0.8rem', color: '#c83c3c' }}>
+        <div style={{ fontSize: '0.95rem', color: '#c83c3c' }}>
           Une erreur est survenue. Réessayez, ou écrivez-nous directement à contact@nextinotech.com.
         </div>
       )}
-      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.06em', color: 'var(--mid)' }}>
+      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', color: 'var(--mid)' }}>
         Vos coordonnées servent uniquement à vous envoyer le programme et à répondre à votre demande.
       </div>
     </form>
@@ -408,7 +408,7 @@ function DownloadForm() {
    même service et même schéma que DownloadForm plus haut dans ce fichier. */
 const smallBtn: React.CSSProperties = {
   display: 'inline-flex', alignItems: 'center', padding: '0.7rem 1.4rem',
-  fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.1em',
+  fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em',
   textTransform: 'uppercase', textDecoration: 'none',
 }
 
@@ -455,19 +455,19 @@ function InscriptionSection() {
     width: '100%', background: '#ffffff',
     border: `1px solid ${errors[field] ? 'rgba(200,60,60,0.55)' : 'var(--border)'}`,
     padding: '0.85rem 1rem', color: 'var(--navy)', fontFamily: 'Jost, sans-serif',
-    fontSize: '0.9rem', outline: 'none', transition: 'border-color 0.2s', boxSizing: 'border-box',
+    fontSize: '1rem', outline: 'none', transition: 'border-color 0.2s', boxSizing: 'border-box',
   })
 
   return (
     <section id="inscription" style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
       <div className="section-inner" style={{ maxWidth: 640 }}>
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
           Inscription
         </div>
         <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 1rem' }}>
           S&apos;inscrire à la formation.
         </h2>
-        <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 300, margin: '0 0 2.5rem' }}>
+        <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', lineHeight: 1.8, color: 'var(--mid)', fontWeight: 400, margin: '0 0 2.5rem' }}>
           1 500 MAD TTC par participant. Remplissez le formulaire ci-dessous.
           Nous vous confirmons votre place par email sous 24h.
         </p>
@@ -478,7 +478,7 @@ function InscriptionSection() {
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.3rem', fontWeight: 800, color: 'var(--navy)', margin: '0 0 0.6rem' }}>
               Demande d&apos;inscription envoyée.
             </h3>
-            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, margin: 0 }}>
+            <p style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, margin: 0 }}>
               Nous vous confirmons votre place par email sous 24h. Merci de nous transmettre votre preuve de
               paiement à contact@nextinotech.com ou via WhatsApp.
             </p>
@@ -486,7 +486,7 @@ function InscriptionSection() {
         ) : (
           <form onSubmit={handleSubmit} noValidate style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
             {status === 'error' && (
-              <div style={{ background: 'rgba(200,60,60,0.06)', border: '1px solid rgba(200,60,60,0.4)', padding: '0.9rem 1.1rem', fontSize: '0.82rem', color: '#c83c3c', lineHeight: 1.6 }}>
+              <div style={{ background: 'rgba(200,60,60,0.06)', border: '1px solid rgba(200,60,60,0.4)', padding: '0.9rem 1.1rem', fontSize: '0.95rem', color: '#c83c3c', lineHeight: 1.6 }}>
                 L&apos;envoi n&apos;a pas abouti. Réessayez, ou écrivez-nous directement à contact@nextinotech.com
                 (WhatsApp possible).
               </div>
@@ -500,7 +500,7 @@ function InscriptionSection() {
                 onChange={e => setForm({ ...form, nom: e.target.value })}
                 style={inputStyle('nom')}
               />
-              {errors.nom && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
+              {errors.nom && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
             </div>
             <div>
               <input
@@ -510,7 +510,7 @@ function InscriptionSection() {
                 onChange={e => setForm({ ...form, email: e.target.value })}
                 style={inputStyle('email')}
               />
-              {errors.email && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
+              {errors.email && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
             </div>
             <div className="frl-2col" style={{ gap: '1.1rem' }}>
               <div>
@@ -521,7 +521,7 @@ function InscriptionSection() {
                   onChange={e => setForm({ ...form, tel: e.target.value })}
                   style={inputStyle('tel')}
                 />
-                {errors.tel && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.tel}</div>}
+                {errors.tel && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.tel}</div>}
               </div>
               <input
                 type="text"
@@ -543,18 +543,18 @@ function InscriptionSection() {
             <button
               type="submit"
               disabled={status === 'sending'}
-              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '1rem 2rem', background: 'var(--blue-bright)', color: '#ffffff', border: 'none', fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 700, letterSpacing: '0.03em', cursor: status === 'sending' ? 'default' : 'pointer', opacity: status === 'sending' ? 0.7 : 1 }}
+              style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '1rem 2rem', background: 'var(--blue-bright)', color: '#ffffff', border: 'none', fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700, letterSpacing: '0.03em', cursor: status === 'sending' ? 'default' : 'pointer', opacity: status === 'sending' ? 0.7 : 1 }}
             >
               {status === 'sending' ? 'Envoi en cours…' : 'Envoyer mon inscription →'}
             </button>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.06em', color: 'var(--mid)', lineHeight: 1.6 }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', color: 'var(--mid)', lineHeight: 1.6 }}>
               Envoi vers contact@nextinotech.com. Vos données servent uniquement au traitement de votre inscription.
             </div>
           </form>
         )}
 
         <div style={{ marginTop: '2rem', display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
-          <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--mid)' }}>Ou directement :</span>
+          <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)' }}>Ou directement :</span>
           <a href={WA_LINK} target="_blank" rel="noopener noreferrer" style={{ ...smallBtn, background: 'var(--blue-bright)', color: '#ffffff', border: '1px solid var(--blue-bright)' }}>WhatsApp</a>
           <a href={EMAIL_LINK} style={{ ...smallBtn, background: 'transparent', color: 'var(--navy)', border: '1px solid var(--border)' }}>Par email</a>
         </div>
@@ -579,7 +579,7 @@ const UrgencyBadge = ({ label }: { label: string }) => (
     }}
   >
     <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#2f6fb5', display: 'inline-block', animation: 'pulse 1.5s infinite' }} />
-    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
+    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
       {label}
     </span>
   </motion.div>
@@ -607,7 +607,7 @@ export default function FormationRL() {
   }, [])
 
   return (
-    <div className="grain" style={{ background: 'var(--paper)', minHeight: '100vh', color: 'var(--navy)' }}>
+    <div style={{ background: 'var(--paper)', minHeight: '100vh', color: 'var(--navy)' }}>
       <PageMeta
         title="Formation Responsable Logistique — Casablanca | Nextinotech"
         description="Formation intensive d’une journée pour devenir Responsable Logistique à Casablanca. Tarif tout inclus, formateur expérimenté et prochaines dates de session publiées selon le calendrier disponible."
@@ -621,7 +621,7 @@ export default function FormationRL() {
           <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--navy)' }}>
             Devenir Responsable Logistique
           </div>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.15rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.15rem' }}>
             1 500 MAD · 1 journée · Hôtel 5★ · {placesLabel}
           </div>
         </div>
@@ -630,7 +630,7 @@ export default function FormationRL() {
           style={{
             display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
             padding: '0.75rem 2rem', background: 'var(--blue-bright)', color: '#ffffff',
-            fontFamily: 'Jost, sans-serif', fontSize: '0.85rem', fontWeight: 700,
+            fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', fontWeight: 700,
             textDecoration: 'none', letterSpacing: '0.04em', whiteSpace: 'nowrap',
             transition: 'background 0.2s',
           }}
@@ -656,7 +656,7 @@ export default function FormationRL() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.05 }}
-              style={{ display: 'block', fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '2rem' }}
+              style={{ display: 'block', fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '2rem' }}
             >
               Formation terrain · 1 journée · Casablanca · Hôtel 5★
             </motion.div>
@@ -683,7 +683,7 @@ export default function FormationRL() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              style={{ fontSize: 'clamp(1rem, 1.5vw, 1.2rem)', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, maxWidth: 520, marginBottom: '3rem' }}
+              style={{ fontSize: 'clamp(1rem, 1.5vw, 1.2rem)', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, maxWidth: 520, marginBottom: '3rem' }}
             >
               La formation Responsable Logistique de référence au Maroc : une journée intensive pour maîtriser les méthodes, les outils et les réflexes du pilotage logistique. Animée par un expert avec 20+ ans de terrain au Maroc et en Europe. Sessions à Casablanca — format intra-entreprise à Rabat, Tanger, Marrakech et Agadir. Tout inclus.
             </motion.p>
@@ -726,7 +726,7 @@ export default function FormationRL() {
               />
             </div>
             <div style={{ position: 'absolute', bottom: '-1.5rem', left: '-1.5rem', background: 'var(--blue-bright)', padding: '1.25rem 1.75rem' }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.75)', marginBottom: '0.3rem' }}>★ Programme phare</div>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.85)', marginBottom: '0.3rem' }}>★ Programme phare</div>
               <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.15rem', fontWeight: 800, color: '#ffffff', lineHeight: 1 }}>1 500 MAD TTC</div>
             </div>
           </motion.div>
@@ -740,7 +740,7 @@ export default function FormationRL() {
           {['20+ ans de terrain', '110+ missions réalisées', 'DDMRP Certified', 'TBS · ISCAE · ENCG · EMI', 'Task Force COVID-19', 'Hôtel 5★ inclus'].map(item => (
             <div key={item} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
               <span style={{ color: 'var(--blue-bright)', fontSize: '0.45rem' }}>◆</span>
-              <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.55)' }}>{item}</span>
+              <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.85)' }}>{item}</span>
             </div>
           ))}
         </div>
@@ -753,7 +753,7 @@ export default function FormationRL() {
         <div className="section-inner">
           <div className="frl-comp" style={{ marginBottom: '4rem' }}>
             <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.8 }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                 01 / Pour qui
               </div>
               <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4.5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -781,7 +781,7 @@ export default function FormationRL() {
               >
                 <div style={{ fontSize: '2rem', marginBottom: '1.25rem' }}>{c.icon}</div>
                 <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.2rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.75rem', lineHeight: 1.2 }}>{c.titre}</h3>
-                <p style={{ fontSize: '0.88rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>{c.desc}</p>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>{c.desc}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -792,7 +792,7 @@ export default function FormationRL() {
       <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-60px' }} transition={{ duration: 0.8 }} style={{ marginBottom: '4rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               02 / Programme de la journée
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 6rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -833,7 +833,7 @@ export default function FormationRL() {
                 }} />
 
                 {/* Time */}
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.08em', color: item.type === 'module' ? 'var(--blue-bright)' : 'rgba(47,111,181,0.5)', minWidth: 56, paddingTop: '0.2rem', flexShrink: 0 }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: item.type === 'module' ? 'var(--blue-bright)' : 'rgba(47,111,181,0.5)', minWidth: 56, paddingTop: '0.2rem', flexShrink: 0 }}>
                   {item.heure}
                 </div>
 
@@ -841,21 +841,21 @@ export default function FormationRL() {
                 <div style={{ flex: 1 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: item.desc ? '0.4rem' : 0 }}>
                     {item.num && (
-                      <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.1em', color: 'var(--blue-bright)', background: 'rgba(47,111,181,0.1)', padding: '0.15rem 0.5rem', flexShrink: 0 }}>
+                      <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', background: 'rgba(47,111,181,0.1)', padding: '0.15rem 0.5rem', flexShrink: 0 }}>
                         {item.num}
                       </span>
                     )}
-                    <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: item.type === 'module' ? 600 : 400, color: item.type === 'module' ? 'var(--navy)' : 'var(--mid)', lineHeight: 1.3 }}>
+                    <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: item.type === 'module' ? 600 : 400, color: item.type === 'module' ? 'var(--navy)' : 'var(--mid)', lineHeight: 1.3 }}>
                       {item.label}
                     </div>
                   </div>
                   {item.desc && item.type === 'module' && (
-                    <p style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, margin: 0 }}>
+                    <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, margin: 0 }}>
                       {item.desc}
                     </p>
                   )}
                   {item.desc && item.type === 'break' && item.desc && (
-                    <p style={{ fontSize: '0.75rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 300, margin: 0, fontStyle: 'italic' }}>
+                    <p style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 400, margin: 0, fontStyle: 'italic' }}>
                       {item.desc}
                     </p>
                   )}
@@ -872,7 +872,7 @@ export default function FormationRL() {
         <div className="section-inner">
           <div className="frl-comp">
             <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                 03 / Compétences acquises
               </div>
               <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 2rem' }}>
@@ -880,7 +880,7 @@ export default function FormationRL() {
                 <span style={{ fontStyle: 'italic', fontWeight: 400, color: 'var(--blue-bright)' }}>maîtriserez</span><br />
                 à la sortie.
               </h2>
-              <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>
                 Pas de théorie abstraite. Des compétences directement applicables le lendemain matin, dans votre propre contexte.
               </p>
             </motion.div>
@@ -897,10 +897,10 @@ export default function FormationRL() {
                   variants={listItemVariantsXRev}
                   style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem', padding: '1.25rem 1.5rem', background: '#ffffff', borderLeft: '2px solid var(--blue-bright)' }}
                 >
-                  <span style={{ color: 'var(--blue-bright)', fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', minWidth: 24, marginTop: '0.1rem' }}>
+                  <span style={{ color: 'var(--blue-bright)', fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', minWidth: 24, marginTop: '0.1rem' }}>
                     {String(i + 1).padStart(2, '0')}
                   </span>
-                  <span style={{ fontSize: '0.9rem', color: 'var(--navy)', lineHeight: 1.5 }}>{c}</span>
+                  <span style={{ fontSize: '1rem', color: 'var(--navy)', lineHeight: 1.5 }}>{c}</span>
                 </motion.div>
               ))}
             </motion.div>
@@ -917,29 +917,29 @@ export default function FormationRL() {
             </motion.div>
 
             <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.15 }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                 04 / Débouchés & carrière
               </div>
               <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4.5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 1.5rem' }}>
                 Un tremplin,<br />
                 <span style={{ fontStyle: 'italic', fontWeight: 400, color: 'var(--blue-bright)' }}>pas un aboutissement.</span>
               </h2>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, margin: '0 0 1.25rem', maxWidth: 520 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, margin: '0 0 1.25rem', maxWidth: 520 }}>
                 Cette journée structure les compétences déjà acquises sur le terrain — coordination, gestion d'entrepôt, encadrement d'équipe transport — pour vous positionner sur un poste de Responsable Logistique.
               </p>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, margin: '0 0 2.5rem', maxWidth: 520 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, margin: '0 0 2.5rem', maxWidth: 520 }}>
                 Pour poursuivre votre progression vers la Direction Supply Chain, Nextinotech propose deux prolongements naturels : le catalogue complet de formations, et l'accompagnement Direction Supply Chain à Temps Partagé pour les organisations déjà pilotées.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem', alignItems: 'flex-start' }}>
                 <Link
                   to="/formation"
-                  style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none' }}
+                  style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none' }}
                 >
                   Voir le catalogue complet des formations →
                 </Link>
                 <Link
                   to="/direction-supply-chain-temps-partage"
-                  style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none' }}
+                  style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none' }}
                 >
                   Direction Supply Chain à Temps Partagé →
                 </Link>
@@ -953,7 +953,7 @@ export default function FormationRL() {
       <section style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }} style={{ marginBottom: '4rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               05 / Ce qui est inclus
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 6rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -977,8 +977,8 @@ export default function FormationRL() {
                 style={{ padding: '2.5rem 2rem', background: '#ffffff', borderTop: '2px solid var(--blue-bright)' }}
               >
                 <div style={{ fontSize: '2rem', marginBottom: '1rem' }}>{item.icon}</div>
-                <h3 style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', fontWeight: 600, color: 'var(--navy)', marginBottom: '0.5rem' }}>{item.label}</h3>
-                <p style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.65, fontWeight: 300, margin: 0 }}>{item.desc}</p>
+                <h3 style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 600, color: 'var(--navy)', marginBottom: '0.5rem' }}>{item.label}</h3>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.65, fontWeight: 400, margin: 0 }}>{item.desc}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -992,9 +992,9 @@ export default function FormationRL() {
               { label: 'Langue', value: 'Français', detail: 'Cas en contexte marocain' },
             ].map(d => (
               <div key={d.label}>
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '0.5rem' }}>{d.label}</div>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '0.5rem' }}>{d.label}</div>
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.6rem', fontWeight: 700, color: 'var(--navy)', lineHeight: 1 }}>{d.value}</div>
-                <div style={{ fontSize: '0.8rem', color: 'var(--mid)', marginTop: '0.35rem' }}>{d.detail}</div>
+                <div style={{ fontSize: '0.95rem', color: 'var(--mid)', marginTop: '0.35rem' }}>{d.detail}</div>
               </div>
             ))}
           </motion.div>
@@ -1005,7 +1005,7 @@ export default function FormationRL() {
       <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }} style={{ marginBottom: '3rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               06 / Aperçu terrain
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4.5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -1047,7 +1047,7 @@ export default function FormationRL() {
             <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.1rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.35rem' }}>
               Annulation sans frais jusqu'à 7 jours avant
             </div>
-            <div style={{ fontSize: '0.85rem', color: 'var(--mid)', fontWeight: 300 }}>
+            <div style={{ fontSize: '0.95rem', color: 'var(--mid)', fontWeight: 400 }}>
               Report possible à la session suivante. Si la session est annulée de notre côté — remboursement intégral immédiat, sans question.
             </div>
           </div>
@@ -1058,14 +1058,14 @@ export default function FormationRL() {
       <section style={{ background: 'var(--blue-bright)', padding: 'var(--sp-y) var(--sp-x)' }}>
         <div className="section-inner" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '3rem' }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.6)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.85)', marginBottom: '1rem' }}>
               {placesLabel}
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 6rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: '#ffffff', margin: '0 0 1rem' }}>
               Votre prochaine<br />
               <span style={{ fontStyle: 'italic', fontWeight: 400 }}>session vous attend.</span>
             </h2>
-            <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.75)', fontWeight: 300, margin: 0, maxWidth: 440 }}>
+            <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.85)', fontWeight: 400, margin: 0, maxWidth: 440 }}>
               Places limitées à 16 participants pour garantir la qualité. Répondez maintenant pour sécuriser la vôtre.
             </p>
           </motion.div>
@@ -1074,7 +1074,7 @@ export default function FormationRL() {
               href="#inscription"
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.6rem',
-                padding: '1.25rem 3rem', background: 'var(--navy)', color: '#fff',
+                padding: '1.25rem clamp(1.25rem, 4vw, 3rem)', background: 'var(--navy)', color: '#fff',
                 fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700,
                 textDecoration: 'none', letterSpacing: '0.04em', transition: 'background 0.2s',
               }}
@@ -1083,10 +1083,10 @@ export default function FormationRL() {
             >
               S&apos;inscrire — formulaire &amp; RIB →
             </a>
-            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.7)', textDecoration: 'none' }}>
+            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.85)', textDecoration: 'none' }}>
               Ou via WhatsApp / email → contact@nextinotech.com
             </a>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.55)', marginTop: '0.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.85)', marginTop: '0.5rem' }}>
               Réponse sous 24h · Aucun engagement avant confirmation écrite
             </div>
           </motion.div>
@@ -1097,7 +1097,7 @@ export default function FormationRL() {
       <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <motion.div initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }} style={{ marginBottom: '4rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               07 / Questions fréquentes
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 5.5rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -1125,14 +1125,14 @@ export default function FormationRL() {
       <section style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
         <div className="section-inner" style={{ maxWidth: 620 }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }} style={{ marginBottom: '2.5rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               08 / Programme complet
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 1rem' }}>
               Recevez le programme<br />
               <span style={{ fontStyle: 'italic', fontWeight: 400, color: 'var(--blue-bright)' }}>détaillé par email.</span>
             </h2>
-            <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>
               Renseignez vos coordonnées, nous vous envoyons le déroulé complet de la journée (modules, horaires, tarifs) sous 24h.
             </p>
           </motion.div>

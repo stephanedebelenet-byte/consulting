@@ -178,16 +178,16 @@ function SystemRow({ s, index }: { s: SystemDef; index: number }) {
           cursor: 'pointer',
         }}
       >
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', color: 'rgba(47,111,181,0.45)', textTransform: 'uppercase' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase' }}>
           {s.num}
         </div>
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.85rem', fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', whiteSpace: 'nowrap' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.95rem', fontWeight: 500, letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', whiteSpace: 'nowrap' }}>
           {s.name}
         </div>
         <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.3rem, 2.2vw, 2.5rem)', fontWeight: 800, lineHeight: 1.0, letterSpacing: '-0.02em', color: 'var(--navy)' }}>
           {s.fullName}
         </div>
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '1.1rem', color: open ? 'var(--blue-bright)' : 'rgba(27,53,84,0.3)', transition: 'color 0.2s, transform 0.3s', transform: open ? 'rotate(45deg)' : 'none', lineHeight: 1, userSelect: 'none' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '1.1rem', color: open ? 'var(--blue-bright)' : 'var(--mid)', transition: 'color 0.2s, transform 0.3s', transform: open ? 'rotate(45deg)' : 'none', lineHeight: 1, userSelect: 'none' }}>
           +
         </div>
       </button>
@@ -202,10 +202,10 @@ function SystemRow({ s, index }: { s: SystemDef; index: number }) {
             style={{ overflow: 'hidden' }}
           >
             <div style={{ paddingBottom: '3.5rem', paddingLeft: 64 + 40, maxWidth: 820 }}>
-              <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, marginBottom: '1.5rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, marginBottom: '1.5rem' }}>
                 {s.definition}
               </p>
-              <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, marginBottom: '2rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, marginBottom: '2rem' }}>
                 <strong style={{ color: 'var(--navy)', fontWeight: 600 }}>{tr('Dans le control tower : ', 'In the control tower: ')}</strong>
                 {s.role}
               </p>
@@ -213,8 +213,8 @@ function SystemRow({ s, index }: { s: SystemDef; index: number }) {
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginBottom: s.link ? '2rem' : 0 }}>
                 {s.dataFeed.map((d) => (
                   <span key={d} style={{
-                    fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.06em', textTransform: 'uppercase',
-                    color: 'rgba(47,111,181,0.75)', border: '1px solid rgba(47,111,181,0.3)', padding: '0.5rem 0.85rem',
+                    fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', textTransform: 'uppercase',
+                    color: 'var(--blue-bright)', border: '1px solid rgba(47,111,181,0.3)', padding: '0.5rem 0.85rem',
                   }}>
                     {d}
                   </span>
@@ -223,7 +223,7 @@ function SystemRow({ s, index }: { s: SystemDef; index: number }) {
 
               {s.link && (
                 <Link to={s.link.to} style={{
-                  fontFamily: 'DM Mono, monospace', fontSize: '0.68rem', letterSpacing: '0.08em', textTransform: 'uppercase',
+                  fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase',
                   color: 'var(--navy)', border: '1px solid var(--navy)', padding: '0.65rem 1.1rem', textDecoration: 'none', whiteSpace: 'nowrap',
                 }}>
                   {s.link.label} →
@@ -252,16 +252,16 @@ function OfferTiers() {
           padding: '2.5rem', position: 'relative',
         }}>
           {tier.featured && <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 3, background: 'var(--blue-bright)' }} />}
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: tier.featured ? 'rgba(47,111,181,0.8)' : 'rgba(27,53,84,0.5)', marginBottom: '0.75rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: tier.featured ? 'rgba(47,111,181,0.8)' : 'var(--mid)', marginBottom: '0.75rem' }}>
             {tier.name}
           </div>
           <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.1rem, 1.8vw, 1.45rem)', fontWeight: 800, lineHeight: 1.15, letterSpacing: '-0.02em', color: tier.featured ? 'var(--blue-bright)' : 'var(--navy)', marginBottom: '0.6rem' }}>
             {tier.price}
           </div>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(27,53,84,0.5)', marginBottom: '1.25rem', paddingBottom: '1.25rem', borderBottom: '1px solid rgba(27,53,84,0.08)' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '1.25rem', paddingBottom: '1.25rem', borderBottom: '1px solid rgba(27,53,84,0.08)' }}>
             {tier.duration}
           </div>
-          <div style={{ fontSize: '0.88rem', color: 'rgba(27,53,84,0.7)', lineHeight: 1.65, fontWeight: 300 }}>
+          <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.65, fontWeight: 400 }}>
             {tier.desc}
           </div>
         </div>
@@ -321,7 +321,7 @@ function FAQItem({ item }: { item: { q: string; a: string } }) {
       <AnimatePresence initial={false}>
         {open && (
           <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.35, ease: faqEase }} style={{ overflow: 'hidden' }}>
-            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, paddingBottom: '1.75rem', maxWidth: 760 }}>{item.a}</p>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, paddingBottom: '1.75rem', maxWidth: 760 }}>{item.a}</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -340,7 +340,7 @@ const BLOG_LINKS = [
 
 /* ─── En exploitation : vidéo + captures de la plateforme ────────── */
 
-const labelStyle = { fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' } as const
+const labelStyle = { fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' } as const
 
 function Showcase() {
   const { locale, tr } = useLocale()
@@ -353,7 +353,7 @@ function Showcase() {
         <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 4vw, 5rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.02em', color: 'var(--ink)', margin: '0 0 1.5rem' }}>
           {tr('La tour de contrôle, écran par écran.', 'The control tower, screen by screen.')}
         </h2>
-        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, margin: 0 }}>
           {tr(
             <>Une flotte de transport de matériaux suivie en temps réel : position et statut de chaque porteur,
             trajets et rotations, carburant, maintenance, planification, conformité des conducteurs.
@@ -380,7 +380,7 @@ function Showcase() {
           aria-label={v.name}
           style={{ display: 'block', width: '100%', height: 'auto' }}
         />
-        <figcaption style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, padding: '1rem 1.25rem' }}>
+        <figcaption style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400, padding: '1rem 1.25rem' }}>
           {v.description}
         </figcaption>
       </figure>
@@ -392,7 +392,7 @@ function Showcase() {
             <a href={s.src} target="_blank" rel="noopener" style={{ display: 'block' }}>
               <img src={s.src} alt={s.alt} width={s.w} height={s.h} loading="lazy" decoding="async" style={{ display: 'block', width: '100%', height: 'auto' }} />
             </a>
-            <figcaption style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--navy)', padding: '1rem 1.25rem' }}>
+            <figcaption style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--navy)', padding: '1rem 1.25rem' }}>
               {s.title}
             </figcaption>
           </figure>
@@ -419,14 +419,14 @@ export default function ControlTower() {
         {/* Intro */}
         <div className="systemes-header-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'end', marginBottom: '6rem' }}>
           <div>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
               {tr('01 / Les 6 Systèmes', '01 / The 6 Systems')}
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.8rem, 5vw, 6.5rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: 'var(--ink)', margin: 0 }}>
               {tr('Une tour de contrôle, six sources de vérité.', 'One control tower, six sources of truth.')}
             </h2>
           </div>
-          <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, maxWidth: 440 }}>
+          <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, maxWidth: 440 }}>
             {tr(
               "WMS, TMS, IMS, AMS, IoT et IA ne se remplacent pas — ils alimentent chacun une brique précise du pilotage temps réel. Le control tower ne les duplique pas, il en extrait ce qui déclenche une décision.",
               "WMS, TMS, IMS, AMS, IoT and AI don't replace one another — each feeds a specific piece of real-time steering. The control tower doesn't duplicate them, it extracts what triggers a decision."
@@ -443,7 +443,7 @@ export default function ControlTower() {
 
         {/* Offre */}
         <div style={{ marginTop: '7rem', marginBottom: '3rem', maxWidth: 640 }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             {tr('02 / Notre Offre', '02 / Our Offer')}
           </div>
           <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>
@@ -451,7 +451,7 @@ export default function ControlTower() {
           </h3>
         </div>
         <OfferTiers />
-        <p style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, maxWidth: 640, marginBottom: '4rem' }}>
+        <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, maxWidth: 640, marginBottom: '4rem' }}>
           {tr(
             "Chaque palier inclut la sélection ou l'intégration des systèmes sources (WMS, TMS, IMS, AMS, IoT) nécessaires, la définition des seuils d'alerte et la formation des équipes à leur exploitation.",
             "Each tier includes selecting or integrating the necessary source systems (WMS, TMS, IMS, AMS, IoT), defining alert thresholds and training teams to run them."
@@ -460,7 +460,7 @@ export default function ControlTower() {
 
         {/* Formation */}
         <div style={{ marginBottom: '3rem', maxWidth: 640 }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             {tr('03 / Formation', '03 / Training')}
           </div>
           <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>
@@ -471,14 +471,14 @@ export default function ControlTower() {
           {formationLinks.map((f) => (
             <Link key={f.to} to={href(f.to)} style={{ display: 'block', padding: '2rem', border: '1px solid rgba(27,53,84,0.12)', textDecoration: 'none', background: '#fff' }}>
               <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', fontWeight: 600, color: 'var(--navy)', marginBottom: '0.75rem' }}>{f.title}</div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300 }}>{f.desc}</div>
+              <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400 }}>{f.desc}</div>
             </Link>
           ))}
         </div>
 
         {/* Conseil */}
         <div style={{ marginBottom: '3rem', maxWidth: 640 }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             {tr('04 / Conseil & Accompagnement', '04 / Advisory & Support')}
           </div>
           <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>
@@ -489,7 +489,7 @@ export default function ControlTower() {
           {conseilLinks.map((c) => (
             <a key={c.to} href={href(c.to)} style={{ display: 'block', padding: '2rem', border: '1px solid rgba(27,53,84,0.12)', textDecoration: 'none', background: '#fff' }}>
               <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', fontWeight: 600, color: 'var(--navy)', marginBottom: '0.75rem' }}>{c.title}</div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300 }}>{c.desc}</div>
+              <div style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400 }}>{c.desc}</div>
             </a>
           ))}
         </div>
@@ -497,7 +497,7 @@ export default function ControlTower() {
         {/* FAQ */}
         <div style={{ marginTop: '2rem' }}>
           <div style={{ maxWidth: 640, marginBottom: '3rem' }}>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
               {tr('Questions fréquentes', 'Frequently Asked Questions')}
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.6rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)', margin: 0 }}>
@@ -513,13 +513,13 @@ export default function ControlTower() {
 
         {/* Ressources */}
         <div style={{ marginTop: '5rem', paddingTop: '3rem', borderTop: '1px solid rgba(27,53,84,0.1)' }}>
-          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
+          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             {tr('Pour aller plus loin', 'To go further')}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem' }}>
             {BLOG_LINKS.map((b) => (
               <Link key={b.to} to={b.to} style={{
-                fontFamily: 'DM Mono, monospace', fontSize: '0.68rem', letterSpacing: '0.06em', textTransform: 'uppercase',
+                fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', textTransform: 'uppercase',
                 color: 'var(--navy)', border: '1px solid rgba(27,53,84,0.2)', padding: '0.65rem 1.1rem', textDecoration: 'none',
               }}>
                 {b.title}{locale === 'en' ? ' (FR)' : ''} →

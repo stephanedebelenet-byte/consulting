@@ -32,7 +32,7 @@ function ExperienceBar() {
             <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', fontWeight: 800, color: 'var(--blue-bright)', lineHeight: 1, marginBottom: '0.5rem' }}>
               {s.value}
             </div>
-            <div style={{ fontSize: '0.78rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 300 }}>
+            <div style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.5, fontWeight: 400 }}>
               {s.label}
             </div>
           </div>
@@ -56,7 +56,7 @@ function CallToActionBar() {
           style={{
             display: 'inline-flex', alignItems: 'center', gap: '0.6rem',
             padding: '0.9rem 1.75rem', background: '#25d366', color: '#fff', textDecoration: 'none',
-            fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 700,
+            fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700,
           }}
         >
           <IconBrandWhatsapp size={20} stroke={2} />
@@ -68,7 +68,7 @@ function CallToActionBar() {
             display: 'inline-flex', alignItems: 'center', gap: '0.6rem',
             padding: '0.9rem 1.75rem', background: 'var(--navy)', color: '#fff',
             border: '1px solid var(--navy)', textDecoration: 'none',
-            fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 700,
+            fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700,
           }}
         >
           <IconPhoneCall size={20} stroke={2} />
@@ -218,7 +218,7 @@ function LeadForm() {
     padding: '0.85rem 1rem',
     color: 'var(--navy)',
     fontFamily: 'Jost, sans-serif',
-    fontSize: '0.9rem',
+    fontSize: '1rem',
     outline: 'none',
     transition: 'border-color 0.2s',
     boxSizing: 'border-box',
@@ -235,7 +235,7 @@ function LeadForm() {
         <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.2rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.5rem' }}>
           Demande reçue.
         </h3>
-        <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
+        <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
           Nous revenons vers vous sous 24h ouvrées pour caler un premier échange.
         </p>
       </motion.div>
@@ -246,16 +246,16 @@ function LeadForm() {
     <form onSubmit={handleSubmit} noValidate style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
       <div>
         <input type="text" placeholder="Nom complet *" value={form.nom} onChange={e => setForm({ ...form, nom: e.target.value })} style={inputStyle('nom')} />
-        {errors.nom && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
+        {errors.nom && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.nom}</div>}
       </div>
       <div>
         <input type="email" placeholder="Email professionnel *" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} style={inputStyle('email')} />
-        {errors.email && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
+        {errors.email && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.email}</div>}
       </div>
       <div className="frl-2col" style={{ gap: '1.1rem' }}>
         <div>
           <input type="tel" placeholder="Téléphone *" value={form.tel} onChange={e => setForm({ ...form, tel: e.target.value })} style={inputStyle('tel')} />
-          {errors.tel && <div style={{ fontSize: '0.72rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.tel}</div>}
+          {errors.tel && <div style={{ fontSize: '0.82rem', color: '#c83c3c', marginTop: '0.3rem' }}>{errors.tel}</div>}
         </div>
         <input type="text" placeholder="Entreprise" value={form.entreprise} onChange={e => setForm({ ...form, entreprise: e.target.value })} style={inputStyle('entreprise')} />
       </div>
@@ -266,7 +266,7 @@ function LeadForm() {
         style={{
           display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem',
           padding: '1rem 2rem', background: 'var(--blue-bright)', color: '#ffffff', border: 'none',
-          fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 700,
+          fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 700,
           letterSpacing: '0.03em', cursor: status === 'sending' ? 'default' : 'pointer',
           opacity: status === 'sending' ? 0.7 : 1, transition: 'background 0.2s, opacity 0.2s',
           marginTop: '0.25rem',
@@ -275,11 +275,11 @@ function LeadForm() {
         {status === 'sending' ? 'Envoi en cours…' : 'Demander mon diagnostic gratuit →'}
       </button>
       {status === 'error' && (
-        <div style={{ fontSize: '0.8rem', color: '#c83c3c' }}>
+        <div style={{ fontSize: '0.95rem', color: '#c83c3c' }}>
           Une erreur est survenue. Réessayez, ou écrivez-nous directement à contact@nextinotech.com.
         </div>
       )}
-      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.06em', color: 'var(--mid)' }}>
+      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.06em', color: 'var(--mid)' }}>
         Premier échange gratuit et sans engagement — 30 minutes.
       </div>
     </form>
@@ -299,12 +299,12 @@ function PhaseCard({ phase, index }: { phase: Phase; index: number }) {
         <div style={{
           width: 36, height: 36, border: '1px solid rgba(47,111,181,0.4)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
-          fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.1em',
+          fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em',
           color: 'var(--blue-bright)', flexShrink: 0,
         }}>
           {phase.num}
         </div>
-        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)' }}>
+        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
           {phase.duration}
         </div>
       </div>
@@ -315,10 +315,10 @@ function PhaseCard({ phase, index }: { phase: Phase; index: number }) {
         {phase.activities.map((a) => (
           <div key={a.code} style={{ paddingBottom: '1rem', borderBottom: '1px solid rgba(27,53,84,0.08)' }}>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', marginBottom: '0.35rem' }}>
-              <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', color: 'var(--blue-bright)', flexShrink: 0 }}>{a.code}.</span>
-              <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--ink)' }}>{a.title}</span>
+              <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', color: 'var(--blue-bright)', flexShrink: 0 }}>{a.code}.</span>
+              <span style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--ink)' }}>{a.title}</span>
             </div>
-            <p style={{ fontSize: '0.76rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, margin: 0, paddingLeft: '1rem' }}>
+            <p style={{ fontSize: '0.82rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400, margin: 0, paddingLeft: '1rem' }}>
               {a.livrable}
             </p>
           </div>
@@ -348,10 +348,10 @@ export default function IngenierieFormation() {
               </h2>
             </FadeUp>
             <FadeUp delay={0.15}>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, marginBottom: '1.5rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, marginBottom: '1.5rem' }}>
                 Croissance rapide, turnover, management intermédiaire qui manque d&apos;autonomie, budget de formation dépensé sans lien avec la stratégie : ce sont les symptômes d&apos;un plan de formation absent ou mal construit. L&apos;ingénierie de formation part de vos vrais besoins — pas d&apos;un catalogue — pour transformer ce budget en investissement mesurable.
               </p>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
                 <span style={{ display: 'block', width: 24, height: 1, background: 'var(--blue-bright)' }} />
                 Diagnostic terrain · Plan de formation · Dossier GIAC / OFPPT
               </div>
@@ -368,7 +368,7 @@ export default function IngenierieFormation() {
         <div className="section-inner" style={{ padding: '0 var(--sp-x)' }}>
           <FadeUp>
             <div style={{ borderLeft: '3px solid var(--blue-bright)', padding: '0.5rem 0 0.5rem 1.75rem', maxWidth: 760 }}>
-              <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 300, fontStyle: 'italic', margin: 0 }}>
+              <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 400, fontStyle: 'italic', margin: 0 }}>
                 Notre engagement : un rapport qui relie chaque action de formation recommandée à un objectif stratégique ou à un dysfonctionnement identifié sur le terrain — pas une liste de programmes tirée d&apos;un catalogue.
               </p>
             </div>
@@ -380,13 +380,13 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--dark-2)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.55)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Le catalogue
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.6rem, 2.8vw, 2.4rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '1.25rem', maxWidth: 640 }}>
               Un plan de formation ne se limite pas à un seul métier.
             </h3>
-            <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, maxWidth: 680, marginBottom: '2.25rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, maxWidth: 680, marginBottom: '2.25rem' }}>
               Supply Chain, management, finance, RH, marketing, production, qualité… le diagnostic couvre l&apos;ensemble des métiers de votre entreprise. Certains thèmes sont livrés directement par Nextinotech, les autres sont sourcés auprès de notre réseau de partenaires formateurs — toujours sans commission sur les formations recommandées.
             </p>
           </FadeUp>
@@ -398,7 +398,7 @@ export default function IngenierieFormation() {
                   style={{
                     display: 'flex', alignItems: 'center', gap: '0.5rem',
                     padding: '0.5rem 0.9rem', background: '#fff', border: '1px solid rgba(27,53,84,0.08)',
-                    fontSize: '0.78rem', color: 'var(--ink)', fontWeight: 500,
+                    fontSize: '0.82rem', color: 'var(--ink)', fontWeight: 500,
                   }}
                 >
                   <span>{m.icon}</span>
@@ -409,7 +409,7 @@ export default function IngenierieFormation() {
                 style={{
                   display: 'flex', alignItems: 'center',
                   padding: '0.5rem 0.9rem', background: 'transparent', border: '1px dashed rgba(27,53,84,0.2)',
-                  fontSize: '0.78rem', color: 'var(--mid)', fontWeight: 500,
+                  fontSize: '0.82rem', color: 'var(--mid)', fontWeight: 500,
                 }}
               >
                 + {METIERS_CATALOGUE.length - 12} autres métiers
@@ -426,7 +426,7 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--paper)' }}>
         <div className="section-inner" style={{ padding: '0 var(--sp-x)' }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.55)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Méthodologie
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.8rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '2.5rem' }}>
@@ -445,13 +445,13 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--dark)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
         <div className="frl-comp section-inner" style={{ alignItems: 'center' }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Votre espace de suivi
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '1.5rem' }}>
               NextiSuivi — votre dossier, en temps réel.
             </h3>
-            <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, marginBottom: '1.75rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, marginBottom: '1.75rem' }}>
               Chaque mission est pilotée sur NextiSuivi, notre plateforme conçue exclusivement pour le suivi des dossiers de financement GIAC et OFPPT — pas un outil générique détourné de son usage. Vous suivez l&apos;avancement de votre dossier étape par étape, du diagnostic au remboursement, et vous échangez directement avec votre consultant sans jongler entre emails et appels.
             </p>
             <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 1.5rem' }}>
@@ -460,13 +460,13 @@ export default function IngenierieFormation() {
                 'Messagerie directe avec votre consultant Nextinotech',
                 'Documents et échéances de votre dossier centralisés au même endroit',
               ].map((item) => (
-                <li key={item} style={{ fontSize: '0.9rem', padding: '0.6rem 0', borderBottom: '1px solid rgba(27,53,84,0.08)', display: 'flex', alignItems: 'flex-start', gap: '0.7rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300 }}>
+                <li key={item} style={{ fontSize: '1rem', padding: '0.6rem 0', borderBottom: '1px solid rgba(27,53,84,0.08)', display: 'flex', alignItems: 'flex-start', gap: '0.7rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400 }}>
                   <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span>
                   {item}
                 </li>
               ))}
             </ul>
-            <p style={{ fontSize: '0.8rem', color: 'var(--dark-muted)', lineHeight: 1.6, fontWeight: 300, margin: 0 }}>
+            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.6, fontWeight: 400, margin: 0 }}>
               Vos données restent confidentielles, conformément à la loi 09-08 sur la protection des données personnelles — accès réservé à votre équipe et à votre consultant.
             </p>
           </FadeUp>
@@ -489,16 +489,16 @@ export default function IngenierieFormation() {
                 { label: 'Dossier GIAC / OFPPT', status: 'À venir', pct: 0 },
               ].map((row) => (
                 <div key={row.label}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'rgba(235,232,225,0.7)', marginBottom: '0.5rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: 'rgba(235,232,225,0.85)', marginBottom: '0.5rem' }}>
                     <span>{row.label}</span>
-                    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', color: 'var(--blue-bright)' }}>{row.status}</span>
+                    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', color: 'var(--blue-bright)' }}>{row.status}</span>
                   </div>
                   <div style={{ height: 4, background: 'rgba(255,255,255,0.1)' }}>
                     <div style={{ height: '100%', width: `${row.pct}%`, background: 'var(--blue-bright)' }} />
                   </div>
                 </div>
               ))}
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(235,232,225,0.3)', marginTop: '0.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(235,232,225,0.3)', marginTop: '0.5rem' }}>
                 Aperçu illustratif — NextiSuivi
               </div>
             </div>
@@ -510,7 +510,7 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--paper)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
         <div className="frl-comp section-inner" style={{ alignItems: 'start' }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.55)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Ce que vous recevez
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.6rem, 2.6vw, 2.2rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '1.75rem' }}>
@@ -518,7 +518,7 @@ export default function IngenierieFormation() {
             </h3>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
               {LIVRABLES.map((item) => (
-                <li key={item} style={{ fontSize: '0.9rem', padding: '0.75rem 0', borderBottom: '1px solid rgba(27,53,84,0.08)', display: 'flex', alignItems: 'flex-start', gap: '0.7rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300 }}>
+                <li key={item} style={{ fontSize: '1rem', padding: '0.75rem 0', borderBottom: '1px solid rgba(27,53,84,0.08)', display: 'flex', alignItems: 'flex-start', gap: '0.7rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 400 }}>
                   <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span>
                   {item}
                 </li>
@@ -528,7 +528,7 @@ export default function IngenierieFormation() {
 
           <FadeUp delay={0.1}>
             <div style={{ background: '#fff', border: '1px solid rgba(27,53,84,0.1)', padding: '2.5rem', boxShadow: '0 4px 20px rgba(0,0,0,0.05)' }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.6)', marginBottom: '0.6rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.6rem' }}>
                 PME & ETI · 20 à 300 collaborateurs
               </div>
               <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.35rem', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '1.5rem' }}>
@@ -536,15 +536,15 @@ export default function IngenierieFormation() {
               </div>
               <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', margin: '0 0 1.75rem', paddingBottom: '1.5rem', borderBottom: '1px solid rgba(27,53,84,0.08)' }}>
                 <div>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.45)', marginBottom: '0.35rem' }}>Prix</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.35rem' }}>Prix</div>
                   <div style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--ink)' }}>Sur devis</div>
                 </div>
                 <div>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(95,102,114,0.45)', marginBottom: '0.35rem' }}>Durée</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '0.35rem' }}>Durée</div>
                   <div style={{ fontSize: '1rem', fontWeight: 500, color: 'var(--ink)' }}>6 à 8 semaines</div>
                 </div>
               </div>
-              <p style={{ fontSize: '0.85rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, marginBottom: '1.75rem' }}>
+              <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, marginBottom: '1.75rem' }}>
                 Devis établi après un premier échange gratuit de 30 minutes, sur la base de votre effectif, de votre nombre de sites et de vos objectifs.
               </p>
               <Link to="#diagnostic" className="btn-primary" style={{ display: 'inline-flex', alignItems: 'center' }}>
@@ -559,7 +559,7 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--dark-2)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
               Le financement, concrètement
             </div>
             <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.8rem, 3.2vw, 2.8rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '1.75rem', maxWidth: 760 }}>
@@ -575,7 +575,7 @@ export default function IngenierieFormation() {
                     display: 'inline-flex', alignItems: 'center', gap: '0.5rem',
                     padding: '0.55rem 1.1rem', background: 'rgba(47,111,181,0.12)',
                     border: '1px solid rgba(47,111,181,0.35)',
-                    fontFamily: 'DM Mono, monospace', fontSize: '0.68rem', letterSpacing: '0.04em',
+                    fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.04em',
                     color: 'var(--blue-bright)',
                   }}
                 >
@@ -585,7 +585,7 @@ export default function IngenierieFormation() {
             </div>
           </FadeUp>
           <FadeUp delay={0.05}>
-            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, maxWidth: 780, marginBottom: '2.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, maxWidth: 780, marginBottom: '2.5rem' }}>
               Chaque entreprise marocaine verse une Taxe de Formation Professionnelle (1,6% de la masse salariale), que le budget formation soit utilisé ou non. Sans dossier structuré et déposé à temps, cet argent reste une charge sèche — il ne revient jamais.
             </p>
           </FadeUp>
@@ -595,7 +595,7 @@ export default function IngenierieFormation() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '2.4rem', fontWeight: 800, color: 'var(--blue-bright)', marginBottom: '0.5rem' }}>
                   Jusqu&apos;à 80%
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'rgba(235,232,225,0.7)', lineHeight: 1.6, fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'rgba(235,232,225,0.85)', lineHeight: 1.6, fontWeight: 400 }}>
                   du coût de l&apos;ingénierie de formation elle-même pris en charge par le GIAC de votre secteur, lorsqu&apos;elle fait suite à un diagnostic — <strong>exactement la structure de notre mission en 4 phases</strong>. 70% si l&apos;ingénierie n&apos;est pas précédée d&apos;une étude, plafond 100 000 MAD HT, renouvelable chaque année.
                 </div>
               </div>
@@ -605,7 +605,7 @@ export default function IngenierieFormation() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '2.4rem', fontWeight: 800, color: 'var(--blue-bright)', marginBottom: '0.5rem' }}>
                   Jusqu&apos;à 70%
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'rgba(235,232,225,0.7)', lineHeight: 1.6, fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'rgba(235,232,225,0.85)', lineHeight: 1.6, fontWeight: 400 }}>
                   des coûts pédagogiques du plan de formation qui découle du diagnostic, remboursés via le Contrat Spécial de Formation (CSF) de l&apos;OFPPT — dans la limite de votre TFP déclarée.
                 </div>
               </div>
@@ -615,7 +615,7 @@ export default function IngenierieFormation() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.5rem', fontWeight: 800, color: 'var(--blue-bright)', marginBottom: '0.5rem', lineHeight: 1.15 }}>
                   Tiers payant
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'rgba(235,232,225,0.7)', lineHeight: 1.6, fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'rgba(235,232,225,0.85)', lineHeight: 1.6, fontWeight: 400 }}>
                   Nextinotech est reconnu tiers payant auprès des organismes financeurs (GIAC / OFPPT) : la part prise en charge peut être réglée directement par l&apos;organisme, sans que vous ayez à avancer l&apos;intégralité de la facture en attendant un remboursement.
                 </div>
               </div>
@@ -623,30 +623,30 @@ export default function IngenierieFormation() {
           </div>
           <FadeUp delay={0.15}>
             <div style={{ borderLeft: '3px solid var(--blue-bright)', padding: '0.5rem 0 0.5rem 1.75rem', maxWidth: 780, marginBottom: '2.5rem' }}>
-              <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.75, fontStyle: 'italic', margin: 0 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontStyle: 'italic', margin: 0 }}>
                 Ces taux dépendent de votre adhésion au GIAC de votre secteur (ex. GIAC TRANSLOG pour le transport et la logistique) et de votre situation vis-à-vis de la TFP et de la CNSS — nous vérifions votre éligibilité exacte dès le premier échange, avant tout engagement.
               </p>
             </div>
           </FadeUp>
           <FadeUp delay={0.2}>
-            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, maxWidth: 780, marginBottom: '1.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, maxWidth: 780, marginBottom: '1.5rem' }}>
               Nous montons ce dossier avec vous du premier entretien jusqu&apos;à la présentation des justificatifs de remboursement — pas seulement la rédaction du plan de formation. C&apos;est un travail administratif exigeant, avec des délais de dépôt à respecter : la plupart des PME marocaines qui perdent ce financement ne le perdent pas faute d&apos;éligibilité, mais faute de dossier monté et déposé dans les règles et dans les temps.
             </p>
           </FadeUp>
           <FadeUp delay={0.22}>
-            <p style={{ fontSize: '0.9rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, maxWidth: 780, marginBottom: '1.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, maxWidth: 780, marginBottom: '1.5rem' }}>
               Pour 2027, les dates de dépôt sont à confirmer auprès de l&apos;OFPPT et du GIAC de votre secteur. Notre mission dure 6 à 8 semaines, diagnostic compris : lancez-la assez tôt pour déposer un dossier complet dans les délais. Nous vérifions le calendrier exact de votre GIAC sectoriel dès le premier échange. Comptez ensuite généralement quelques mois entre le dépôt d&apos;un dossier complet et le remboursement effectif ; nous vous donnons un calendrier prévisionnel personnalisé dès le diagnostic.
             </p>
           </FadeUp>
           <FadeUp delay={0.24}>
-            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, maxWidth: 780, marginBottom: '1.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, maxWidth: 780, marginBottom: '1.5rem' }}>
               La plupart des cabinets d&apos;ingénierie de formation touchent par ailleurs une commission sur les formations qu&apos;ils recommandent — un conflit d&apos;intérêt qui biaise le diagnostic. Chez Nextinotech, aucune commission sur les formations recommandées : notre seule allégeance est votre business case. Et parce que nous sommes des consultants terrain en Supply Chain depuis plus de 20 ans, nous savons distinguer un vrai déficit de compétence d&apos;un simple problème d&apos;organisation ou de process.
             </p>
           </FadeUp>
           <FadeUp delay={0.28}>
             <Link
               to="/formation"
-              style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.7rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none', borderBottom: '1px solid rgba(47,111,181,0.3)', paddingBottom: '2px' }}
+              style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none', borderBottom: '1px solid rgba(47,111,181,0.3)', paddingBottom: '2px' }}
             >
               Voir le catalogue de formations Nextinotech →
             </Link>
@@ -660,13 +660,13 @@ export default function IngenierieFormation() {
       <section id="diagnostic" style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
         <div className="section-inner" style={{ maxWidth: 640 }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Diagnostic gratuit
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 1rem' }}>
               Parlons de vos équipes.
             </h2>
-            <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, marginBottom: '2.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, marginBottom: '2.5rem' }}>
               Un premier échange de 30 minutes, sans engagement, pour évaluer si l&apos;ingénierie de formation est pertinente pour votre situation.
             </p>
           </FadeUp>
@@ -680,7 +680,7 @@ export default function IngenierieFormation() {
       <div style={{ background: 'var(--dark-2)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
         <div className="section-inner" style={{ maxWidth: 820 }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.55)', marginBottom: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1rem' }}>
               Questions fréquentes
             </div>
           </FadeUp>
@@ -689,7 +689,7 @@ export default function IngenierieFormation() {
               <FadeUp key={f.q} delay={i * 0.05}>
                 <div style={{ padding: '1.75rem 0', borderBottom: '1px solid rgba(27,53,84,0.1)' }}>
                   <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.05rem', fontWeight: 700, color: 'var(--ink)', marginBottom: '0.6rem' }}>{f.q}</div>
-                  <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, margin: 0 }}>{f.a}</p>
+                  <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, margin: 0 }}>{f.a}</p>
                 </div>
               </FadeUp>
             ))}

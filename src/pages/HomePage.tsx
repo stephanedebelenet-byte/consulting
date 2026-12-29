@@ -161,18 +161,18 @@ export default function HomePage() {
             {accompagnements.map((a, i) => (
               <FadeUp key={a.num} delay={i * 0.1}>
                 <div style={{ background: '#ffffff', padding: 'clamp(2rem, 3vw, 3rem)', height: '100%', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
                     {a.num} · {a.eyebrow}
                   </div>
                   <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.4vw, 2rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '1rem', lineHeight: 1.1 }}>
                     {a.title}
                   </div>
-                  <div style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, marginBottom: '1.75rem' }}>
+                  <div style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, marginBottom: '1.75rem' }}>
                     {a.tagline}
                   </div>
                   <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                     {a.points.map((p) => (
-                      <li key={p} style={{ fontSize: '0.82rem', color: 'var(--navy)', display: 'flex', alignItems: 'baseline', gap: '0.6rem' }}>
+                      <li key={p} style={{ fontSize: '0.95rem', color: 'var(--navy)', display: 'flex', alignItems: 'baseline', gap: '0.6rem' }}>
                         <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span> {p}
                       </li>
                     ))}
@@ -182,9 +182,9 @@ export default function HomePage() {
                     style={{
                       marginTop: 'auto',
                       fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.72rem',
+                      fontSize: '0.82rem',
                       fontWeight: 600,
-                      letterSpacing: '0.08em',
+                      letterSpacing: '0.05em',
                       textTransform: 'uppercase',
                       textDecoration: 'none',
                       color: 'var(--navy)',
@@ -236,15 +236,15 @@ export default function HomePage() {
                 >
                   {insight.title}
                 </h2>
-                <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, maxWidth: 560, margin: '0 0 1.5rem' }}>
+                <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, maxWidth: 560, margin: '0 0 1.5rem' }}>
                   {insight.lede}
                 </p>
                 <Link
                   to={`/blog/${insight.slug}`}
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.75rem',
-                    letterSpacing: '0.08em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
                     color: 'var(--blue-bright)',
                     textDecoration: 'none',
@@ -268,13 +268,13 @@ export default function HomePage() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '2rem', marginBottom: '2.5rem' }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.5)' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.85)' }}>
                 {tr('Ils nous font confiance', 'They trust us')}
               </div>
               <div style={{ display: 'flex', gap: '3rem' }}>
                 <div>
                   <div className="stat-value" style={{ color: '#ffffff' }}>110+</div>
-                  <div className="stat-label" style={{ color: 'rgba(245,243,238,0.5)' }}>{tr('Missions réalisées', 'Missions completed')}</div>
+                  <div className="stat-label" style={{ color: 'rgba(245,243,238,0.85)' }}>{tr('Missions réalisées', 'Missions completed')}</div>
                 </div>
               </div>
             </div>
@@ -303,8 +303,8 @@ export default function HomePage() {
                 to={href('/references')}
                 style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.7rem',
-                  letterSpacing: '0.1em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
                   color: 'var(--blue-bright-on-dark)',
                   textDecoration: 'none',
@@ -341,7 +341,7 @@ export default function HomePage() {
                 >
                   {tr('Prochaines sessions de formation.', 'Upcoming training sessions.')}
                 </h2>
-                <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, maxWidth: 480, margin: '0 0 1.75rem' }}>
+                <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, maxWidth: 480, margin: '0 0 1.75rem' }}>
                   {tr('Des programmes animés par des consultants de terrain, pas des formateurs académiques.', 'Programs led by field consultants, not academic trainers.')}
                 </p>
                 <Link to={href('/formation')} className="btn-primary">
@@ -353,7 +353,7 @@ export default function HomePage() {
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, minWidth: 'min(100%, 320px)' }}>
                 {prochaines.map((x) => (
                   <li key={`${x.id}-${x.startDate}`} style={{ borderTop: '1px solid var(--border)', padding: '1rem 0' }}>
-                    <div style={{ fontSize: '0.95rem', color: 'var(--mid)' }}>{x.date}</div>
+                    <div style={{ fontSize: '1rem', color: 'var(--mid)' }}>{x.date}</div>
                     <Link to={href(ficheUrl(x.id))} style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--navy)' }}>{x.titre}</Link>
                   </li>
                 ))}
@@ -367,7 +367,7 @@ export default function HomePage() {
       <section style={{ background: 'var(--ink)', padding: 'var(--sp-y-md) var(--sp-x)' }}>
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.5)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'rgba(245,243,238,0.85)', marginBottom: '1.5rem' }}>
               {tr('Prochaine étape', 'Next step')}
             </div>
             <h2
@@ -384,7 +384,7 @@ export default function HomePage() {
             >
               {tr('Parlons de votre Supply Chain.', "Let's talk about your Supply Chain.")}
             </h2>
-            <p style={{ fontSize: '1rem', color: 'rgba(245,243,238,0.55)', lineHeight: 1.8, fontWeight: 300, maxWidth: 480, margin: '0 0 2.5rem' }}>
+            <p style={{ fontSize: '1rem', color: 'rgba(245,243,238,0.85)', lineHeight: 1.8, fontWeight: 400, maxWidth: 480, margin: '0 0 2.5rem' }}>
               {tr('Un premier échange gratuit, sans engagement, pour évaluer si nous pouvons vous aider.', 'A first call, free and with no obligation, to see if we can help.')}
             </p>
             <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>

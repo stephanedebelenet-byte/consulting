@@ -54,7 +54,7 @@ function FAQItem({ item }: { item: { q: string; a: string } }) {
             transition={{ duration: 0.35, ease }}
             style={{ overflow: 'hidden' }}
           >
-            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, paddingBottom: '1.75rem', maxWidth: 760 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, paddingBottom: '1.75rem', maxWidth: 760 }}>
               {item.a}
             </p>
           </motion.div>
@@ -70,8 +70,8 @@ function FAQSection({ num, title, items }: { num: string; title: string; items: 
       <div
         style={{
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.6rem',
-          letterSpacing: '0.22em',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
           textTransform: 'uppercase',
           color: 'var(--mid)',
           marginBottom: '1.5rem',
@@ -103,7 +103,7 @@ function FAQSection({ num, title, items }: { num: string; title: string; items: 
 
 export default function Faq() {
   return (
-    <section style={{ background: '#ffffff', padding: '2rem 4rem 8rem', color: 'var(--navy)' }}>
+    <section style={{ background: '#ffffff', padding: '2rem var(--sp-x) var(--sp-y)', color: 'var(--navy)' }}>
       <div className="section-inner">
         <FAQSection num="01 / Conseil & Diagnostic" title="Missions de conseil." items={servicesFAQ} />
         <FAQSection num="02 / Formation" title="Programmes de formation." items={formationFAQ} />

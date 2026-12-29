@@ -72,9 +72,9 @@ export default function Impact() {
         <div style={{ marginBottom: '6rem' }}>
           <div style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
-            color: 'rgba(47,111,181,0.55)',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
+            color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.5rem',
           }}>
@@ -117,7 +117,7 @@ export default function Impact() {
                 fontSize: '1rem',
                 color: 'var(--dark-muted)',
                 lineHeight: 1.8,
-                fontWeight: 300,
+                fontWeight: 400,
                 maxWidth: 420,
               }}
             >
@@ -149,7 +149,7 @@ export default function Impact() {
               <div style={{
                 fontFamily: 'Manrope, sans-serif',
                 fontSize: 'clamp(3.5rem, 5.5vw, 6.5rem)',
-                fontWeight: 300,
+                fontWeight: 400,
                 fontStyle: 'italic',
                 lineHeight: 0.9,
                 color: 'var(--blue-bright)',
@@ -174,10 +174,10 @@ export default function Impact() {
               </div>
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.6rem',
-                letterSpacing: '0.12em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
-                color: 'rgba(27,53,84,0.38)',
+                color: 'var(--mid)',
               }}>
                 {m.sub}
               </div>
@@ -203,10 +203,10 @@ export default function Impact() {
             top: '1.25rem',
             left: '1.5rem',
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.55rem',
-            letterSpacing: '0.22em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             textTransform: 'uppercase',
-            color: 'rgba(47,111,181,0.5)',
+            color: 'var(--blue-bright)',
             zIndex: 2,
             pointerEvents: 'none',
           }}>
@@ -237,10 +237,10 @@ export default function Impact() {
           <div>
             <div style={{
               fontFamily: 'DM Mono, monospace',
-              fontSize: '0.6rem',
-              letterSpacing: '0.15em',
+              fontSize: '0.82rem',
+              letterSpacing: '0.05em',
               textTransform: 'uppercase',
-              color: 'rgba(47,111,181,0.7)',
+              color: 'var(--blue-bright)',
               marginBottom: '1.25rem',
             }}>
               Notre engagement
@@ -249,12 +249,12 @@ export default function Impact() {
               {['DDMRP Certifié', 'ENSA Agadir', 'KEDGE / UM6P', 'European Training Foundation'].map((tag) => (
                 <span key={tag} style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.6rem',
-                  letterSpacing: '0.08em',
+                  fontSize: '0.82rem',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
                   padding: '0.3rem 0.7rem',
                   border: '1px solid rgba(47,111,181,0.2)',
-                  color: 'rgba(47,111,181,0.55)',
+                  color: 'var(--blue-bright)',
                 }}>
                   {tag}
                 </span>
@@ -265,9 +265,9 @@ export default function Impact() {
           <blockquote style={{
             fontFamily: 'Manrope, sans-serif',
             fontSize: 'clamp(1.3rem, 2.2vw, 1.9rem)',
-            fontWeight: 300,
+            fontWeight: 400,
             fontStyle: 'italic',
-            color: 'rgba(27,53,84,0.65)',
+            color: 'var(--mid)',
             lineHeight: 1.5,
             borderLeft: '2px solid var(--blue-bright)',
             paddingLeft: '2.5rem',

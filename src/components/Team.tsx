@@ -51,8 +51,8 @@ export default function Team() {
         <div
           style={{
             fontFamily: 'DM Mono, monospace',
-            fontSize: '0.6rem',
-            letterSpacing: '0.2em',
+            fontSize: '0.82rem',
+            letterSpacing: '0.05em',
             color: 'var(--blue-bright)',
             textTransform: 'uppercase',
             marginBottom: '1.5rem',
@@ -90,7 +90,7 @@ export default function Team() {
               fontSize: '1rem',
               color: 'var(--mid)',
               lineHeight: 1.8,
-              fontWeight: 300,
+              fontWeight: 400,
               margin: 0,
             }}
           >
@@ -120,8 +120,8 @@ export default function Team() {
             >
               <div style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.65rem',
-                letterSpacing: '0.14em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 color: 'var(--blue-bright)',
                 marginBottom: '1.5rem',
               }}>
@@ -137,7 +137,7 @@ export default function Team() {
               }}>
                 {c.title}
               </h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, margin: 0 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, margin: 0 }}>
                 {c.desc}
               </p>
             </motion.div>
@@ -171,7 +171,7 @@ export default function Team() {
               }}>
                 {tr('Accompagnement des directions', 'Support for leadership teams')}
               </h4>
-              <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0 }}>
                 {tr(
                   <>Nous accompagnons vos comités de direction dans la conduite du changement —
                   diagnostic, méthode, outils, jusqu&apos;à l&apos;autonomie complète de vos équipes.</>,
@@ -190,16 +190,16 @@ export default function Team() {
               }}>
                 {tr('Formation de vos équipes', 'Training your teams')}
               </h4>
-              <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, marginBottom: '1.25rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, marginBottom: '1.25rem' }}>
                 {tr('À tous les niveaux, présentiel ou distanciel.', 'At every level, in person or remote.')}
               </p>
               <Link
                 to={href('/formation')}
                 style={{
                   fontFamily: 'DM Mono, monospace',
-                  fontSize: '0.72rem',
+                  fontSize: '0.82rem',
                   fontWeight: 600,
-                  letterSpacing: '0.08em',
+                  letterSpacing: '0.05em',
                   textTransform: 'uppercase',
                   color: 'var(--blue-bright)',
                   textDecoration: 'none',

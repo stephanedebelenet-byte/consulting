@@ -53,10 +53,10 @@ export default function CookieBanner() {
             style={{
               margin: 0,
               fontFamily: 'Jost, sans-serif',
-              fontSize: '0.85rem',
+              fontSize: '0.95rem',
               lineHeight: 1.6,
               color: 'rgba(255,255,255,0.8)',
-              fontWeight: 300,
+              fontWeight: 400,
               maxWidth: 620,
             }}
           >
@@ -64,7 +64,7 @@ export default function CookieBanner() {
               "Avec votre accord, nous utilisons des cookies Google (Analytics et Ads) pour mesurer l'audience du site et l'efficacité de nos annonces.",
               'With your consent, we use Google cookies (Analytics and Ads) to measure site traffic and the performance of our ads.',
             )}{' '}
-            <Link to="/confidentialite" style={{ color: 'var(--blue-bright-on-dark, #8fbce8)' }}>
+            <Link to="/confidentialite" style={{ color: '#9cc6ef' }}>
               {tr('En savoir plus', 'Learn more')}
             </Link>
             .
@@ -80,7 +80,7 @@ export default function CookieBanner() {
                   border: '1px solid rgba(255,255,255,0.7)',
                   padding: '0.7rem 1.6rem',
                   fontFamily: 'Jost, sans-serif',
-                  fontSize: '0.8rem',
+                  fontSize: '0.95rem',
                   fontWeight: 600,
                   letterSpacing: '0.04em',
                   cursor: 'pointer',

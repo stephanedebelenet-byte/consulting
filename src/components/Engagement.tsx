@@ -74,9 +74,9 @@ export default function Engagement() {
       <div className="section-inner" ref={ref}>
         <div style={{
           fontFamily: 'DM Mono, monospace',
-          fontSize: '0.6rem',
-          letterSpacing: '0.2em',
-          color: 'rgba(47,111,181,0.7)',
+          fontSize: '0.82rem',
+          letterSpacing: '0.05em',
+          color: 'var(--blue-bright)',
           textTransform: 'uppercase',
           marginBottom: '1.5rem',
         }}>
@@ -144,7 +144,7 @@ export default function Engagement() {
               >
                 {item.title}
               </h3>
-              <p style={{ fontSize: '0.88rem', color: 'var(--mid)', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7 }}>
                 {item.desc}
               </p>
             </motion.div>

@@ -117,10 +117,10 @@ export default function DirecteurAchatsMiTemps() {
               </h2>
             </FadeUp>
             <FadeUp delay={0.15}>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, marginBottom: '1.5rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, marginBottom: '1.5rem' }}>
                 Un directeur achats à temps partagé structure votre stratégie de sourcing, négocie vos contrats fournisseurs et pilote la réduction de vos coûts d&apos;achat — pas l&apos;ensemble de la fonction supply chain. Un mandat opérationnel, en 3 phases, avec un livrable garanti en sortie : une fonction achats autonome et outillée.
               </p>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
                 <span style={{ display: 'block', width: 24, height: 1, background: 'var(--blue-bright)' }} />
                 Sourcing · Négociation · Réduction des coûts d&apos;achat
               </div>
@@ -134,7 +134,7 @@ export default function DirecteurAchatsMiTemps() {
         <div className="section-inner" style={{ padding: '0 var(--sp-x)' }}>
           <FadeUp>
             <div style={{ borderLeft: '3px solid var(--blue-bright)', padding: '0.5rem 0 0.5rem 1.75rem', maxWidth: 720 }}>
-              <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 300, fontStyle: 'italic', margin: 0 }}>
+              <p style={{ fontSize: '1.05rem', color: 'var(--ink)', lineHeight: 1.75, fontWeight: 400, fontStyle: 'italic', margin: 0 }}>
                 Groupe Addoha — 31 chantiers simultanés, 710 millions MAD d&apos;achats annuels. La transformation de la fonction achats a permis 11% d&apos;économies réalisées sur le spend achats.
               </p>
             </div>
@@ -149,15 +149,15 @@ export default function DirecteurAchatsMiTemps() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ maxWidth: 720 }}>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(47,111,181,0.7)', marginBottom: '1.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                 Recruter en CDI vs mandat
               </div>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 300, marginBottom: '1.5rem' }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.8, fontWeight: 400, marginBottom: '1.5rem' }}>
                 Un directeur achats en CDI coûte entre 600 000 et 900 000 MAD brut par an, auxquels s&apos;ajoutent environ 21 % de charges patronales, avec 4 à 6 mois de recrutement avant la prise de poste. Un mandat Nextinotech démarre en 2 semaines, sans charges ni risque RH, avec un exit propre inclus dès la signature.
               </p>
               <Link
                 to="/dsc-vs-recrutement-cdi"
-                style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.7rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none', borderBottom: '1px solid rgba(47,111,181,0.3)', paddingBottom: '2px' }}
+                style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--blue-bright)', textDecoration: 'none', borderBottom: '1px solid rgba(47,111,181,0.3)', paddingBottom: '2px' }}
               >
                 Voir le comparatif complet →
               </Link>
@@ -171,10 +171,10 @@ export default function DirecteurAchatsMiTemps() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', marginBottom: '3rem' }}>
-              <Link to="/direction-supply-chain-temps-partage" style={{ fontSize: '0.88rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
+              <Link to="/direction-supply-chain-temps-partage" style={{ fontSize: '0.95rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
                 ← Vue d&apos;ensemble Direction Supply Chain à Temps Partagé
               </Link>
-              <Link to="/directeur-logistique-mi-temps" style={{ fontSize: '0.88rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
+              <Link to="/directeur-logistique-mi-temps" style={{ fontSize: '0.95rem', color: 'var(--mid)', textDecoration: 'none', borderBottom: '1px solid rgba(27,53,84,0.15)', paddingBottom: '2px' }}>
                 Voir aussi : Directeur Logistique à temps partagé →
               </Link>
             </div>
@@ -185,7 +185,7 @@ export default function DirecteurAchatsMiTemps() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.8vw, 2.8rem)', fontWeight: 700, fontStyle: 'italic', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '0.5rem' }}>
                   Prêt à démarrer un mandat achats ?
                 </div>
-                <div style={{ fontSize: '0.9rem', color: 'var(--mid)', fontWeight: 300 }}>
+                <div style={{ fontSize: '1rem', color: 'var(--mid)', fontWeight: 400 }}>
                   Premier échange — 30 min — sans engagement.
                 </div>
               </div>

@@ -6,7 +6,6 @@ import { BLOG_INDEX } from '../data/blogIndex'
 import { BLOG_PAGE_SIZE, BLOG_PAGE_COUNT, blogPagePath, validBlogPage } from '../data/blogPagination'
 import { getPrimedMarkdown } from '../data/markdownPreload'
 import SchemaScript from './SchemaHelper'
-import { getLenis } from '../hooks/useLenis'
 import { offerLinksFor } from '../data/offerLinks'
 
 // Le catalogue ne contient que des résumés. Le corps d'un article est chargé
@@ -38,7 +37,7 @@ export default function Blog() {
   const location = useLocation()
   // Position dans la liste au moment d'ouvrir un article. La liste n'est pas
   // rendue pendant la lecture (voir BlogPage.tsx) ; à la fermeture, on y
-  // revient via Lenis, qui écraserait sinon un simple window.scrollTo.
+  // revient avec window.scrollTo.
   const listScrollY = useRef<number | null>(null)
 
   useEffect(() => {
@@ -47,13 +46,7 @@ export default function Blog() {
     listScrollY.current = null
     // Deux frames : la liste doit être remontée et mesurée avant de défiler.
     requestAnimationFrame(() => requestAnimationFrame(() => {
-      const lenis = getLenis()
-      if (lenis) {
-        lenis.resize()
-        lenis.scrollTo(y, { immediate: true, force: true })
-      } else {
-        window.scrollTo(0, y)
-      }
+      window.scrollTo(0, y)
     }))
   }, [params.slug])
 
@@ -234,7 +227,7 @@ export default function Blog() {
 
                       <div
                         style={{
-                          fontSize: '0.75rem',
+                          fontSize: '0.82rem',
                           fontFamily: 'DM Mono, monospace',
                           color: 'var(--blue-bright)',
                           opacity: 0.75,
@@ -247,7 +240,7 @@ export default function Blog() {
                       <p
                         style={{
                           fontFamily: 'Jost, sans-serif',
-                          fontSize: '0.875rem',
+                          fontSize: '0.95rem',
                           lineHeight: 1.6,
                           color: 'var(--dark-muted)',
                           flex: 1,
@@ -266,9 +259,9 @@ export default function Blog() {
                         }}
                         style={{
                           fontFamily: 'Jost, sans-serif',
-                          fontSize: '0.8125rem',
+                          fontSize: '0.95rem',
                           fontWeight: 500,
-                          letterSpacing: '0.08em',
+                          letterSpacing: '0.05em',
                           textTransform: 'uppercase' as const,
                           color: 'var(--blue-bright)',
                           marginTop: 'auto',
@@ -472,9 +465,9 @@ function BlogDetail({ post, onClose }: BlogDetailProps) {
               display: 'flex',
               gap: '1.5rem',
               marginBottom: '1.5rem',
-              fontSize: '0.8rem',
+              fontSize: '0.95rem',
               fontFamily: 'DM Mono, monospace',
-              color: 'rgba(47,111,181,0.7)',
+              color: 'var(--blue-bright)',
               flexWrap: 'wrap',
               alignItems: 'center',
             }}
@@ -507,10 +500,10 @@ function BlogDetail({ post, onClose }: BlogDetailProps) {
                 display: 'flex',
                 flexWrap: 'wrap',
                 gap: '0.75rem',
-                fontSize: '0.75rem',
+                fontSize: '0.82rem',
                 fontFamily: 'DM Mono, monospace',
                 textTransform: 'uppercase',
-                letterSpacing: '0.1em',
+                letterSpacing: '0.05em',
                 color: 'var(--blue-bright)',
                 opacity: 0.7,
               }}

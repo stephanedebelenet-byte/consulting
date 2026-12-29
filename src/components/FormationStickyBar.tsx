@@ -82,18 +82,18 @@ export default function FormationStickyBar() {
             <span
               style={{
                 fontFamily: 'DM Mono, monospace',
-                fontSize: '0.55rem',
-                letterSpacing: '0.2em',
+                fontSize: '0.82rem',
+                letterSpacing: '0.05em',
                 textTransform: 'uppercase',
                 color: 'var(--blue-bright)',
               }}
             >
               Financement GIAC / OFPPT 2027
             </span>
-            <span style={{ fontFamily: 'Manrope, sans-serif', fontSize: '0.98rem', fontWeight: 700, color: 'var(--navy)' }}>
+            <span style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1rem', fontWeight: 700, color: 'var(--navy)' }}>
               Ingénierie de Formation
             </span>
-            <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.85rem', color: 'var(--mid)', fontWeight: 300 }}>
+            <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.95rem', color: 'var(--mid)', fontWeight: 400 }}>
               Préparez votre plan 2027 : comptez 6 à 8 semaines pour le dossier.
             </span>
           </div>
@@ -107,7 +107,7 @@ export default function FormationStickyBar() {
                 color: '#fff',
                 padding: '0.7rem 1.6rem',
                 fontFamily: 'Jost, sans-serif',
-                fontSize: '0.8rem',
+                fontSize: '0.95rem',
                 fontWeight: 600,
                 letterSpacing: '0.04em',
                 textDecoration: 'none',

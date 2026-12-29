@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Bodoni+Moda:opsz,wght@6..96,700&family=Jost:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import './fonts.css';
 
 :root {
   /* Responsive spacing — changent aux breakpoints */
@@ -18,7 +18,7 @@
   --cream: #ede9e0;
   --card-bg: #faf8f4;
   --border: #d3d7de;
-  --mid: #5f6672;
+  --mid: #525a67;
 
   /* Gold */
   --gold: #c09a2f;
@@ -39,7 +39,7 @@
   --dark-3: #EEF1F6;
   --dark-border: rgba(27,53,84,0.1);
   --dark-text: var(--navy); /* alias — canonical is --navy, kept for existing usages */
-  --dark-muted: rgba(27,53,84,0.52);
+  --dark-muted: #4a5a6e;
 
   /* Type */
   --display: 'Manrope', sans-serif;
@@ -59,40 +59,9 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  cursor: none;
 }
-
-* { cursor: none !important; }
-
-html.lenis { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto; }
 
 .section-inner { max-width: 1300px; margin: 0 auto; }
-
-/* ── Grain overlay ── */
-.grain::after {
-  content: '';
-  position: fixed;
-  inset: -200%;
-  width: 400%; height: 400%;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-  opacity: 0.022;
-  pointer-events: none;
-  z-index: 9999;
-  animation: grain 8s steps(10) infinite;
-}
-@keyframes grain {
-  0%, 100% { transform: translate(0,0); }
-  10%       { transform: translate(-2%,-3%); }
-  20%       { transform: translate(3%,2%); }
-  30%       { transform: translate(-1%,4%); }
-  40%       { transform: translate(4%,-1%); }
-  50%       { transform: translate(-3%,1%); }
-  60%       { transform: translate(1%,-4%); }
-  70%       { transform: translate(-4%,3%); }
-  80%       { transform: translate(2%,1%); }
-  90%       { transform: translate(-1%,-2%); }
-}
 
 /* ── Section tag ── */
 .section-tag {
@@ -100,8 +69,8 @@ html.lenis { height: auto; }
   align-items: center;
   gap: 0.75rem;
   font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.22em;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--blue-bright);
   margin-bottom: 1.2rem;
@@ -119,7 +88,7 @@ html.lenis { height: auto; }
   background: var(--blue-bright); color: #fff;
   padding: 1rem 2.4rem; font-weight: 600; font-size: 0.85rem;
   font-family: 'Jost', sans-serif;
-  text-decoration: none; border: none; cursor: none;
+  text-decoration: none; border: none; cursor: pointer;
   letter-spacing: 0.06em; text-transform: uppercase;
   transition: background 0.3s, transform 0.25s, box-shadow 0.3s;
 }
@@ -137,7 +106,7 @@ html.lenis { height: auto; }
   background: var(--gold); color: var(--navy-dark, #0e1f30);
   padding: 1rem 2.4rem; font-weight: 600; font-size: 0.85rem;
   font-family: 'Jost', sans-serif;
-  text-decoration: none; border: none; cursor: none;
+  text-decoration: none; border: none; cursor: pointer;
   letter-spacing: 0.06em; text-transform: uppercase;
   transition: background 0.3s, transform 0.25s, box-shadow 0.3s;
 }
@@ -152,7 +121,7 @@ html.lenis { height: auto; }
   border: 1px solid var(--ink); color: var(--ink);
   padding: 1rem 2.4rem; font-weight: 500; font-size: 0.85rem;
   font-family: 'Jost', sans-serif;
-  text-decoration: none; background: transparent; cursor: none;
+  text-decoration: none; background: transparent; cursor: pointer;
   letter-spacing: 0.06em; text-transform: uppercase;
   transition: background 0.3s, color 0.3s, transform 0.25s;
 }
@@ -163,7 +132,7 @@ html.lenis { height: auto; }
   border: 1px solid rgba(27,53,84,0.2); color: var(--navy);
   padding: 1rem 2.4rem; font-weight: 400; font-size: 0.85rem;
   font-family: 'Jost', sans-serif;
-  text-decoration: none; background: transparent; cursor: none;
+  text-decoration: none; background: transparent; cursor: pointer;
   letter-spacing: 0.06em; text-transform: uppercase;
   transition: border-color 0.3s, color 0.3s, transform 0.25s;
 }
@@ -199,8 +168,8 @@ html.lenis { height: auto; }
 }
 .stat-label {
   font-family: var(--mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.14em;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--mid);
 }
@@ -234,14 +203,14 @@ html.lenis { height: auto; }
 /* ── Badges ── */
 .badge {
   font-family: var(--mono);
-  font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
+  font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase;
   padding: 0.3rem 0.75rem; border: 1px solid var(--border); color: var(--mid);
 }
 
 .offer-badge {
   position: absolute; top: 1.25rem; right: 1.25rem;
-  font-family: var(--mono); font-size: 0.65rem;
-  letter-spacing: 0.1em; text-transform: uppercase;
+  font-family: var(--mono); font-size: 0.82rem;
+  letter-spacing: 0.05em; text-transform: uppercase;
   background: var(--blue-bright); color: #fff;
   padding: 0.25rem 0.6rem;
 }
@@ -350,16 +319,16 @@ html.lenis { height: auto; }
   gap: 0.5rem 2.5rem;
 }
 .client-name {
-  font-family: var(--mono); font-size: 0.65rem;
-  letter-spacing: 0.16em; text-transform: uppercase;
+  font-family: var(--mono); font-size: 0.82rem;
+  letter-spacing: 0.05em; text-transform: uppercase;
   color: var(--mid); transition: color 0.2s;
 }
 .client-name:hover { color: var(--ink); }
 
 /* ── Section divider ── */
 .section-number {
-  font-family: var(--mono); font-size: 0.6rem;
-  letter-spacing: 0.2em; color: rgba(47,111,181,0.6);
+  font-family: var(--mono); font-size: 0.82rem;
+  letter-spacing: 0.05em; color: rgba(47,111,181,0.6);
   text-transform: uppercase;
 }
 
@@ -371,8 +340,6 @@ html.lenis { height: auto; }
     --sp-y-sm: 4rem;
     --sp-y-md: 4.5rem;
   }
-  body { font-size: 15px; cursor: auto; }
-  * { cursor: auto !important; }
   /* La barre de navigation mobile fixe en bas remplace le hamburger comme
      point d'entrée principal — la nav du haut ne garde que le logo. */
   .desktop-nav { display: none !important; }
@@ -406,8 +373,8 @@ html.lenis { height: auto; }
   /* Impact (Références) : header 2 col → 1, 4 stats → 2, quote+certs 2 col → 1 —
      aucun de ces 3 grids n'avait de repli mobile (débordement horizontal constaté) */
   .impact-header-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
-  .impact-metrics-grid { grid-template-columns: 1fr 1fr !important; }
-  .impact-metrics-grid > div { border-right: none !important; border-bottom: 1px solid rgba(27,53,84,0.1); }
+  .impact-metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .impact-metrics-grid > div { padding: 2rem 0.9rem !important; overflow-wrap: anywhere; border-right: none !important; border-bottom: 1px solid rgba(27,53,84,0.1); }
   .impact-quote-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
   /* DSC (Direction SC temps partagé) : mêmes bugs — aucun repli mobile */
   .dsc-header-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
@@ -459,18 +426,12 @@ html.lenis { height: auto; }
   .pc-header-right { align-items: flex-start !important; min-width: 0 !important; width: 100%; }
   .cta-final-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
   /* Formation : bandeau stats 4 colonnes → 2, calendrier → 1 */
-  .formation-stats-grid { grid-template-columns: 1fr 1fr !important; row-gap: 2rem !important; }
-  .formation-stats-grid > div:nth-child(3) { border-left: none !important; padding-left: 0 !important; }
+  .formation-stats-grid { grid-template-columns: repeat(3, 1fr) !important; }
+  .formation-stats-grid > div { padding: 1rem 0.75rem !important; }
   .formation-calendar-grid { grid-template-columns: 1fr !important; }
   .team-cards-grid { grid-template-columns: 1fr !important; }
   .engagement-grid { grid-template-columns: 1fr !important; }
   .footer-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
-  /* Pourquoi — Méthode 5 étapes : le scroll-jack pinné GSAP fuyait hors de
-     son conteneur en dessous de 640px (débordement horizontal sur toute la
-     page). Le JS désactive le pin sur ce breakpoint ; ici on bascule la
-     piste de cartes en scroll horizontal natif, contenu par overflow-x. */
-  .method-outer { height: auto !important; padding: 4rem 1.25rem !important; }
-  .method-track-wrap { overflow-x: auto !important; overflow-y: hidden !important; -webkit-overflow-scrolling: touch; padding-bottom: 0.5rem; }
   /* Pourquoi — 3 pilliers : grille 80px/titre/description à 3 colonnes,
      jamais eu de repli mobile (contributeur principal du débordement horizontal
      mesuré sur /conseil, plus important que la section scroll-jack ci-dessus) */
@@ -489,6 +450,55 @@ html.lenis { height: auto; }
   .valeur-ajoutee-grid { grid-template-columns: 1fr !important; }
   /* Prestations : offre Solutions IT — mur de références 3 colonnes → 2 */
   .partenaire-references-grid { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* ── Bandeau défilant ── */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 60s linear infinite; }
+.marquee-track:hover { animation-play-state: paused; }
+
+/* Liens sans style propre : couleur de la marque, pas le bleu du navigateur */
+a:not([class]):not([style]) { color: var(--blue-bright); }
+/* Cibles tactiles */
+@media (max-width: 767px) {
+  footer a { padding-block: 0.45rem; display: inline-block; }
+  .method-track > * { padding: 1.5rem !important; }
+  .stat-label { font-size: 0.78rem; letter-spacing: 0; }
+}
+
+/* ── Contact : 2 colonnes → 1, formulaire en premier (il sortait de l'écran) ── */
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 2.5rem !important; }
+  .contact-grid > .contact-form { order: -1; }
+}
+@media (max-width: 480px) {
+  .contact-fields { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+/* ── Accueil : 5 étapes de maturité ── */
+.etapes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.etapes-grid img { position: sticky; top: 110px; width: 100%; height: auto; display: block; }
+@media (max-width: 900px) {
+  .etapes-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .etapes-grid img { position: static; }
+}
+
+/* ── Conseil : 5 étapes de méthode, grille simple ── */
+.method-track { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; }
+
+/* ── Catalogue des formations : cartes compactes ── */
+.prog-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.75rem 2.5rem; align-items: center; background: #fff; border: 1px solid var(--border); border-left: 3px solid var(--navy); padding: 1.5rem 1.75rem; margin-bottom: 0.75rem; }
+.prog-card details { grid-column: 1 / -1; }
+.prog-card summary { cursor: pointer; color: var(--blue-bright); font-weight: 500; padding: 0.6rem 0; min-height: 44px; }
+.prog-side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.75rem; text-align: right; }
+@media (max-width: 640px) {
+  .prog-card { grid-template-columns: minmax(0, 1fr); padding: 1.25rem; }
+  .prog-side { flex-direction: row; justify-content: space-between; align-items: center; text-align: left; gap: 1rem; }
+  .prog-side strong { white-space: normal !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
 
 /* ── FormationRL responsive grids ── */
@@ -758,7 +768,7 @@ html.lenis { height: auto; }
   text-align: left;
   font-weight: 600;
   font-size: 0.8rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--navy);
   background: rgba(47,111,181,0.08);
@@ -798,7 +808,7 @@ html.lenis { height: auto; }
   display: block;
   margin-top: 0.5rem;
   font-family: 'DM Mono', monospace;
-  font-size: 0.75rem;
+  font-size: 0.82rem;
   letter-spacing: 0.05em;
   color: var(--mid);
   text-transform: uppercase;
@@ -850,7 +860,7 @@ html.lenis { height: auto; }
 .blog-stat-label {
   font-family: 'Jost', sans-serif;
   font-size: 0.875rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--mid);
 }
@@ -871,7 +881,7 @@ html.lenis { height: auto; }
   height: 4px;
   background: rgba(27,53,84,0.15);
   outline: none;
-  cursor: none;
+  cursor: pointer;
 }
 .demo-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
@@ -882,7 +892,7 @@ html.lenis { height: auto; }
   background: var(--blue-bright);
   border: 3px solid #fff;
   box-shadow: 0 2px 8px rgba(27,53,84,0.35);
-  cursor: none;
+  cursor: pointer;
 }
 .demo-slider::-moz-range-thumb {
   width: 18px;
@@ -891,7 +901,7 @@ html.lenis { height: auto; }
   background: var(--blue-bright);
   border: 3px solid #fff;
   box-shadow: 0 2px 8px rgba(27,53,84,0.35);
-  cursor: none;
+  cursor: pointer;
   border: none;
 }
 .demo-slider::-moz-range-track {

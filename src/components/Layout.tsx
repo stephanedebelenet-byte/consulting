@@ -2,8 +2,6 @@ import { useEffect, useRef } from 'react'
 import type { ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { useLenis } from '../hooks/useLenis'
-import CustomCursor from './CustomCursor'
 import Analytics from './Analytics'
 import Nav from './Nav'
 import Footer from './Footer'
@@ -72,14 +70,12 @@ export function Statement({ text, bg = 'var(--ink)', accent = 'var(--navy)' }: {
 export default function Layout({ children }: { children: ReactNode }) {
   const { pathname } = useLocation()
   const arabicPath = arabicAlternates.get(pathname.replace(/\/$/, ''))
-  useLenis()
   return (
     <MobileMenuProvider>
-      <div className="grain">
+      <div>
         <SyncHtmlLang />
         <ScrollToTop />
         <Analytics />
-        <CustomCursor />
         <Nav />
         {arabicPath && (
           <div style={{ padding: '0.5rem var(--sp-x)', background: 'var(--paper)', textAlign: 'end' }}>

@@ -27,7 +27,7 @@ export default function NotFoundPage() {
         tag="ERREUR · 404"
         bg="var(--paper)"
       />
-      <section style={{ background: 'var(--paper)', padding: '2rem 4rem 8rem', color: 'var(--navy)' }}>
+      <section style={{ background: 'var(--paper)', padding: '2rem var(--sp-x) var(--sp-y)', color: 'var(--navy)' }}>
         <div className="section-inner">
           <ul style={{ listStyle: 'none', margin: 0, padding: 0, maxWidth: 900 }}>
             {LINKS.map((l) => (
@@ -45,7 +45,7 @@ export default function NotFoundPage() {
                   }}
                 >
                   <span style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', fontWeight: 600 }}>{l.label}</span>
-                  <span style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', fontWeight: 300, textAlign: 'right' }}>{l.desc}</span>
+                  <span style={{ fontSize: '1rem', color: 'var(--dark-muted)', fontWeight: 400, textAlign: 'right' }}>{l.desc}</span>
                 </Link>
               </li>
             ))}

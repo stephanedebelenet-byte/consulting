@@ -87,7 +87,7 @@ function FAQItem({ item }: { item: { q: string; a: string } }) {
             transition={{ duration: 0.35, ease }}
             style={{ overflow: 'hidden' }}
           >
-            <p style={{ fontSize: '0.95rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 300, paddingBottom: '1.75rem', maxWidth: 760 }}>
+            <p style={{ fontSize: '1rem', color: 'var(--dark-muted)', lineHeight: 1.8, fontWeight: 400, paddingBottom: '1.75rem', maxWidth: 760 }}>
               {item.a}
             </p>
           </motion.div>
@@ -186,7 +186,7 @@ export default function Carriere() {
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.4vw, 2.2rem)', fontWeight: 700, color: 'var(--navy)', lineHeight: 1, letterSpacing: '-0.01em', marginBottom: '0.3rem' }}>
                   {s.value}
                 </div>
-                <div style={{ fontFamily: 'var(--mono)', fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--mid)' }}>
+                <div style={{ fontFamily: 'var(--mono)', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)' }}>
                   {s.label}
                 </div>
               </motion.div>
@@ -200,7 +200,7 @@ export default function Carriere() {
         <div className="section-inner">
           <div className="carriere-intro-grid" style={{ display: 'grid', gridTemplateColumns: '1.1fr 1fr', gap: '4rem', alignItems: 'start' }}>
             <FadeUp>
-              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
+              <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
                 01 / Pourquoi nous rejoindre
               </div>
               <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.4rem, 4.5vw, 5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', margin: 0 }}>
@@ -208,7 +208,7 @@ export default function Carriere() {
               </h2>
             </FadeUp>
             <FadeUp delay={0.1}>
-              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 300, margin: 0 }}>
+              <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.85, fontWeight: 400, margin: 0 }}>
                 Chez Nextinotech, on ne vend pas de licences — on vend une
                 expertise terrain, indépendante, mesurable. Rejoindre l&apos;équipe, c&apos;est apprendre à
                 diagnostiquer avant de recommander, à choisir la technologie qui sert le client plutôt que
@@ -227,7 +227,7 @@ export default function Carriere() {
       <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
               02 / Ce qu&apos;on offre
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.4rem, 4.5vw, 5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', marginBottom: '4rem' }}>
@@ -247,13 +247,13 @@ export default function Carriere() {
                 style={{ padding: '2.5rem 2rem', border: '1px solid var(--border)', background: '#fff', position: 'relative', transition: 'box-shadow 0.3s' }}
               >
                 <div style={{ position: 'absolute', top: 0, left: 0, width: 40, height: 2, background: 'var(--blue-bright)' }} />
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.14em', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                   {String(i + 1).padStart(2, '0')}
                 </div>
                 <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.1rem', fontWeight: 700, color: 'var(--navy)', marginBottom: '0.75rem', lineHeight: 1.25 }}>
                   {item.title}
                 </h3>
-                <p style={{ fontSize: '0.88rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
+                <p style={{ fontSize: '0.95rem', color: 'var(--mid)', lineHeight: 1.7, margin: 0 }}>
                   {item.desc}
                 </p>
               </motion.div>
@@ -266,7 +266,7 @@ export default function Carriere() {
       <section style={{ background: 'var(--dark)' }}>
         <div className="section-inner" style={{ padding: 'var(--sp)' }}>
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
               <span style={{ display: 'block', width: 24, height: 1, background: 'var(--blue-bright)', opacity: 0.5 }} />
               03 / Profils recherchés
             </div>
@@ -285,13 +285,13 @@ export default function Carriere() {
                 transition={{ duration: 0.6, ease, delay: i * 0.1 }}
                 style={{ background: '#fff', border: '1px solid var(--border)', borderTop: '2px solid var(--blue-bright)', padding: '2.5rem 2rem' }}
               >
-                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.65rem', letterSpacing: '0.14em', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
+                <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', marginBottom: '1.5rem' }}>
                   {c.num}
                 </div>
                 <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: '1.2rem', fontWeight: 800, color: 'var(--navy)', marginBottom: '0.85rem', lineHeight: 1.2 }}>
                   {c.title}
                 </h3>
-                <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, margin: 0 }}>
+                <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 400, margin: 0 }}>
                   {c.desc}
                 </p>
               </motion.div>
@@ -304,7 +304,7 @@ export default function Carriere() {
       <section style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', color: 'var(--blue-bright)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
               04 / Offres ouvertes
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.4rem, 4.5vw, 5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', marginBottom: '3rem' }}>
@@ -315,13 +315,13 @@ export default function Carriere() {
           <div style={{ display: 'grid', gap: '1.5rem' }}>
             {POSTES.map((p, i) => (
               <FadeUp key={p.id} delay={i * 0.08}>
-                <div className="pc-header" style={{ borderTop: '2px solid var(--blue-bright)', borderLeft: '1px solid var(--border)', borderRight: '1px solid var(--border)', borderBottom: '1px solid var(--border)', background: '#ffffff', padding: '2.5rem 3rem', display: 'grid', gridTemplateColumns: '1fr auto', gap: '2rem', alignItems: 'center' }}>
+                <div className="pc-header" style={{ borderTop: '2px solid var(--blue-bright)', borderLeft: '1px solid var(--border)', borderRight: '1px solid var(--border)', borderBottom: '1px solid var(--border)', background: '#ffffff', padding: '2.5rem clamp(1.25rem, 4vw, 3rem)', display: 'grid', gridTemplateColumns: '1fr auto', gap: '2rem', alignItems: 'center' }}>
                   <div>
                     <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.4rem, 2.5vw, 2.2rem)', fontWeight: 800, lineHeight: 1.1, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '0.6rem' }}>
                       <Link to={`/carriere/${p.id}`} style={{ color: 'inherit', textDecoration: 'none' }}>{p.titre}</Link>
                     </h3>
                     <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.6, maxWidth: 600, margin: '0 0 0.9rem' }}>{p.resume}</p>
-                    <p style={{ fontSize: '0.95rem', fontWeight: 500, color: 'var(--navy)', lineHeight: 1.5, margin: 0 }}>Casablanca · CDI · {p.niveau}</p>
+                    <p style={{ fontSize: '1rem', fontWeight: 500, color: 'var(--navy)', lineHeight: 1.5, margin: 0 }}>Casablanca · CDI · {p.niveau}</p>
                   </div>
                   <Link to={`/carriere/${p.id}`} className="btn-primary" style={{ whiteSpace: 'normal', textAlign: 'center' }}>Voir le poste →</Link>
                 </div>
@@ -351,7 +351,7 @@ export default function Carriere() {
                 <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.3rem, 2.2vw, 1.8rem)', fontWeight: 800, color: 'var(--navy)', marginBottom: '0.75rem', lineHeight: 1.2 }}>
                   Votre profil ne correspond à aucun poste ?
                 </h3>
-                <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0, maxWidth: 560 }}>
+                <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 400, margin: 0, maxWidth: 560 }}>
                   Pour les consultants supply chain seniors et l&apos;équipe administrative, aucun poste n&apos;est
                   ouvert pour le moment, mais nous étudions chaque candidature spontanée. Envoyez-nous
                   votre parcours, nous vous recontactons si une opportunité correspond.
@@ -370,11 +370,11 @@ export default function Carriere() {
       </section>
 
       {/* ── FAQ ── */}
-      <section style={{ background: '#ffffff', padding: '8rem 4rem', color: 'var(--navy)' }}>
+      <section style={{ background: '#ffffff', padding: 'var(--sp-y) var(--sp-x)', color: 'var(--navy)' }}>
         <SchemaScript schema={generateFAQSchema(FAQ)} />
         <div className="section-inner">
           <FadeUp>
-            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.22em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '1.5rem' }}>
+            <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', letterSpacing: '0.05em', textTransform: 'uppercase', color: 'var(--mid)', marginBottom: '1.5rem' }}>
               05 / Questions fréquentes
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 6rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: 'var(--navy)', margin: '0 0 4rem' }}>

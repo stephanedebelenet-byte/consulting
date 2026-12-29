@@ -147,8 +147,8 @@ export default function Methode() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: '4rem',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+            gap: 'clamp(1.5rem, 4vw, 4rem)',
             alignItems: 'end',
             marginBottom: '5rem',
           }}
@@ -159,7 +159,7 @@ export default function Methode() {
               style={{
                 fontFamily: 'Manrope, sans-serif',
                 fontSize: 'clamp(2.5rem, 4.5vw, 4.5rem)',
-                fontWeight: 300,
+                fontWeight: 400,
                 fontStyle: 'italic',
                 color: 'var(--navy)',
                 lineHeight: 1.05,
@@ -244,10 +244,10 @@ export default function Methode() {
                 <div
                   style={{
                     fontFamily: 'DM Mono, monospace',
-                    fontSize: '0.62rem',
-                    letterSpacing: '0.12em',
+                    fontSize: '0.82rem',
+                    letterSpacing: '0.05em',
                     textTransform: 'uppercase',
-                    color: 'rgba(47,111,181,0.5)',
+                    color: 'var(--blue-bright)',
                     marginBottom: '0.75rem',
                     display: 'flex',
                     alignItems: 'center',
@@ -275,7 +275,7 @@ export default function Methode() {
                 {/* Description */}
                 <div
                   style={{
-                    fontSize: '0.86rem',
+                    fontSize: '0.95rem',
                     color: 'var(--dark-muted)',
                     lineHeight: 1.8,
                   }}
@@ -305,7 +305,7 @@ export default function Methode() {
               fontSize: 'clamp(1.2rem, 2vw, 1.6rem)',
               fontWeight: 400,
               fontStyle: 'italic',
-              color: 'rgba(27,53,84,0.55)',
+              color: 'var(--mid)',
             }}
           >
             {tr('Prêt à démarrer votre diagnostic ?', 'Ready to start your diagnosis?')}

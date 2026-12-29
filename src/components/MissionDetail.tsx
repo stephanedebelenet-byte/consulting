@@ -18,13 +18,13 @@ const h2: React.CSSProperties = {
 }
 const eyebrow: React.CSSProperties = {
   fontFamily: 'DM Mono, monospace',
-  fontSize: '0.6rem',
-  letterSpacing: '0.2em',
+  fontSize: '0.82rem',
+  letterSpacing: '0.05em',
   textTransform: 'uppercase',
   color: 'var(--blue-bright)',
   marginBottom: '1rem',
 }
-const body: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.85, color: 'var(--ink)', fontWeight: 300 }
+const body: React.CSSProperties = { fontFamily: 'Jost, sans-serif', fontSize: '1rem', lineHeight: 1.85, color: 'var(--ink)', fontWeight: 400 }
 const list: React.CSSProperties = { ...body, margin: 0, paddingLeft: '1.2rem' }
 
 function section(bg: string): React.CSSProperties {
@@ -53,8 +53,8 @@ export default function MissionDetail({ x }: { x: Mission }) {
               { label: 'Budget', val: x.prix },
             ].map((c) => (
               <div key={c.label} style={{ background: '#fff', padding: '1.1rem 1.3rem' }}>
-                <div style={{ ...eyebrow, fontSize: '0.52rem', marginBottom: '0.35rem' }}>{c.label}</div>
-                <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.92rem', fontWeight: 500, color: 'var(--navy)' }}>{c.val}</div>
+                <div style={{ ...eyebrow, fontSize: '0.82rem', marginBottom: '0.35rem' }}>{c.label}</div>
+                <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1rem', fontWeight: 500, color: 'var(--navy)' }}>{c.val}</div>
               </div>
             ))}
           </div>
@@ -89,11 +89,11 @@ export default function MissionDetail({ x }: { x: Mission }) {
                 <div key={v.nom} style={{ background: '#fff', padding: '1.4rem clamp(1.25rem, 3vw, 2rem)' }}>
                   <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.05rem', fontWeight: 600, color: 'var(--navy)' }}>{v.nom}</div>
                   <p style={{ ...body, margin: '0.4rem 0' }}>{v.contenu}</p>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.72rem', color: 'var(--blue-bright)' }}>{v.duree} · {v.prix}</div>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.82rem', color: 'var(--blue-bright)' }}>{v.duree} · {v.prix}</div>
                 </div>
               ))}
             </div>
-            <p style={{ ...body, fontSize: '0.9rem', marginTop: '1.25rem', color: 'var(--mid)' }}>
+            <p style={{ ...body, fontSize: '1rem', marginTop: '1.25rem', color: 'var(--mid)' }}>
               Prix indicatifs hors taxes, ajustés au périmètre (sites, références, fournisseurs). Devis ferme après un premier échange.
             </p>
           </div>
@@ -143,7 +143,7 @@ export default function MissionDetail({ x }: { x: Mission }) {
           {x.faq.map((f) => (
             <div key={f.q} style={{ borderTop: '1px solid var(--border)', padding: '1.6rem 0' }}>
               <h3 style={{ fontFamily: 'Jost, sans-serif', fontSize: '1.02rem', fontWeight: 600, color: 'var(--navy)', margin: '0 0 0.5rem' }}>{f.q}</h3>
-              <p style={{ ...body, fontSize: '0.96rem', color: 'var(--mid)', margin: 0 }}>{f.a}</p>
+              <p style={{ ...body, fontSize: '1rem', color: 'var(--mid)', margin: 0 }}>{f.a}</p>
             </div>
           ))}
         </div>
@@ -152,7 +152,7 @@ export default function MissionDetail({ x }: { x: Mission }) {
       <section style={{ background: 'var(--navy)', padding: 'var(--sp-y) var(--sp-x)' }}>
         <div className="section-inner" style={{ maxWidth: 860 }}>
           <h2 style={{ ...h2, color: '#fff', margin: '0 0 1.25rem' }}>En parler 30 minutes.</h2>
-          <p style={{ ...body, color: 'rgba(235,232,225,0.65)', margin: '0 0 2rem' }}>
+          <p style={{ ...body, color: 'rgba(235,232,225,0.85)', margin: '0 0 2rem' }}>
             Un premier échange gratuit pour préciser le périmètre et le calendrier. Réponse sous 24 heures.
           </p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -164,7 +164,7 @@ export default function MissionDetail({ x }: { x: Mission }) {
             </Link>
           </div>
           {famille && (
-            <p style={{ ...body, fontSize: '0.9rem', color: 'rgba(235,232,225,0.5)', marginTop: '2rem' }}>
+            <p style={{ ...body, fontSize: '1rem', color: 'rgba(235,232,225,0.85)', marginTop: '2rem' }}>
               Famille : {famille.label}. {famille.accroche}
             </p>
           )}
