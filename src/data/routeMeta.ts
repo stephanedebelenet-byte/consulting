@@ -754,7 +754,7 @@ const EN_ROUTES: PrerenderRoute[] = [
     path: '/en/training',
     title: 'Nextinotech Academy: Supply Chain Training in Morocco',
     description:
-      '39 training programs in Supply Chain, Logistics, Management and more. Public and in-company courses across Morocco; 2027 dates on request.',
+      '39 training programs in Supply Chain, Logistics, Management and more. Public and in-company courses across Morocco; 2027 dates published.',
     priority: 0.95,
     changefreq: 'weekly',
     lastmod: '2026-10-02',

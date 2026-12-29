@@ -1,3 +1,4 @@
+import { prochainesSessions } from '../data/calendrier'
 import { motion, AnimatePresence, useInView } from 'framer-motion'
 import { useState, useEffect, useRef } from 'react'
 import type { ReactNode } from 'react'
@@ -12,7 +13,7 @@ const WA_MSG = encodeURIComponent(
 )
 const WA_LINK = `https://wa.me/${PHONE}?text=${WA_MSG}`
 const EMAIL_LINK = `mailto:contact@nextinotech.com?subject=Inscription%20formation%20Premi%C3%A8re%20Importation`
-const PLACES = 5
+const PROCHAINE = prochainesSessions('import')[0]?.date ?? 'dates sur demande'
 
 /* ─── Data ───────────────────────────────────────────────── */
 const CIBLES = [
@@ -540,7 +541,7 @@ const UrgencyBadge = () => (
   >
     <span style={{ width: 8, height: 8, borderRadius: '50%', background: '#2f6fb5', display: 'inline-block', animation: 'pulse 1.5s infinite' }} />
     <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
-      {PLACES} places disponibles — Prochaine session
+      Prochaine session · {PROCHAINE}
     </span>
   </motion.div>
 )
@@ -575,7 +576,7 @@ export default function FormationImport() {
             Réussir sa Première Importation
           </div>
           <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--mid)', marginTop: '0.15rem' }}>
-            1 500 MAD · 1 journée · Hôtel 5★ · {PLACES} places restantes
+            1 500 MAD · 1 journée · Hôtel 5★ · {PROCHAINE}
           </div>
         </div>
         <a
@@ -972,7 +973,7 @@ export default function FormationImport() {
         <div className="section-inner" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '3rem' }}>
           <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8 }}>
             <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.6)', marginBottom: '1rem' }}>
-              {PLACES} places disponibles
+              {PROCHAINE}
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.5rem, 5vw, 6rem)', fontWeight: 800, lineHeight: 0.92, letterSpacing: '-0.025em', color: '#ffffff', margin: '0 0 1rem' }}>
               Votre première<br />

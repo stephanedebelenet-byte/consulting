@@ -1,5 +1,6 @@
 // English mirror of formations.ts — kept in sync manually.
-import { WA, EMAIL, filterUpcomingSessions } from './formations.ts'
+import { WA, EMAIL } from './formations.ts'
+import { sessionsParMois, type MoisSessions } from './calendrier.ts'
 
 export const PROGRAMMES_EN = [
   {
@@ -1047,51 +1048,19 @@ export const FAQ_EN = [
   },
 ]
 
-/* ─── Data — 2026 calendar and tentative 2027 programme ────── */
-const SCHEDULE_2026_EN = [
-  { mois: 'September', sessions: [
-    { date: '18 Sep', titre: 'Logistics Manager', format: 'inter', places: 5, id: 'rl' },
-    { date: '25–26 Sep', titre: 'DDMRP Practitioner', format: 'inter', places: 8, id: 'ddmrp' },
-    { date: '30 Sep', titre: 'Operational Project Manager', format: 'inter', places: 10, id: 'chef-projet' },
-  ]},
-  { mois: 'October', sessions: [
-    { date: '5 Oct', titre: 'New Cohort · Remote Supply Chain Management Programme', format: 'inter', places: 15, id: 'cursus-sc-distance' },
-    { date: '7–8 Oct', titre: 'Lean Management & 5S', format: 'intra', places: null, id: 'lean-5s' },
-    { date: '9 Oct', titre: 'Supply Chain for Decision-Makers', format: 'intra', places: null, id: 'decideurs' },
-    { date: '16–17 Oct', titre: 'S&OP & Advanced Planning', format: 'intra', places: null, id: 'sop' },
-    { date: '22 Oct', titre: 'Business Case & ROI', format: 'inter', places: 8, id: 'business-case' },
-    { date: '23 Oct', titre: 'Logistics Manager', format: 'inter', places: 6, id: 'rl' },
-    { date: '29 Oct', titre: 'SC Career Development', format: 'inter', places: 10, id: 'developpement-carriere' },
-    { date: '30 Oct', titre: 'Generative AI for Supply Chain & Procurement', format: 'inter', places: 14, id: 'ia-supply-chain' },
-  ]},
-  { mois: 'November', sessions: [
-    { date: '6–7 Nov', titre: 'Supply Chain Fundamentals', format: 'intra', places: null, id: 'fondamentaux' },
-    { date: '10–14 Nov', titre: 'Lean Six Sigma Green Belt', format: 'inter', places: 6, id: 'six-sigma' },
-    { date: '13 Nov', titre: 'Logistics Manager', format: 'inter', places: 8, id: 'rl' },
-    { date: '19–20 Nov', titre: 'Managing Your Teams', format: 'intra', places: null, id: 'management-equipes' },
-    { date: '20–21 Nov', titre: 'DDMRP Practitioner', format: 'inter', places: 10, id: 'ddmrp' },
-    { date: '25–26 Nov', titre: 'Procurement & SC Negotiation', format: 'intra', places: null, id: 'negociation-achats' },
-  ]},
-  { mois: 'December', sessions: [
-    { date: '3–4 Déc', titre: 'Reading and Analyzing Financial Figures', format: 'intra', places: null, id: 'finance-chiffres' },
-    { date: '4 Déc', titre: 'Supply Chain for Decision-Makers', format: 'intra', places: null, id: 'decideurs' },
-    { date: '9–10 Déc', titre: 'Operational Project Manager', format: 'inter', places: 12, id: 'chef-projet' },
-    { date: '11 Déc', titre: 'Logistics Manager', format: 'inter', places: 4, id: 'rl' },
-    { date: '15 Déc', titre: 'Preventing Burnout', format: 'intra', places: null, id: 'prevenir-burnout' },
-    { date: '16–17 Déc', titre: 'Customs & International Logistics', format: 'inter', places: 8, id: 'douane-import-export' },
-    { date: '18 Déc', titre: 'Generative AI for Supply Chain & Procurement', format: 'inter', places: 14, id: 'ia-supply-chain' },
-  ]},
-  { mois: '2027 Programme · dates to be confirmed', sessions: [
-    { date: 'Date to be confirmed', titre: 'Inventory and Procurement Management', format: 'intra', places: null, id: 'gestion-stocks-approvisionnements' },
-    { date: 'Date to be confirmed', titre: 'Demand Forecasting and Procurement Planning', format: 'intra', places: null, id: 'prevision-demande-approvisionnements' },
-    { date: 'Date to be confirmed', titre: 'Supplier Performance and Risk Management (SRM)', format: 'intra', places: null, id: 'performance-risques-fournisseurs-srm' },
-    { date: 'Date to be confirmed', titre: 'Power BI for Logistics and Supply Chain', format: 'intra', places: null, id: 'power-bi-logistique-supply-chain' },
-    { date: 'Date to be confirmed', titre: 'E-commerce Logistics and Fulfillment', format: 'intra', places: null, id: 'logistique-ecommerce-fulfillment' },
-    { date: 'Date to be confirmed', titre: 'Cold-Chain Logistics for Temperature-Sensitive Products', format: 'intra', places: null, id: 'logistique-chaine-froid-produits-sensibles' },
-    { date: 'Date to be confirmed', titre: 'Road Transport: Cost, Fleet and Performance', format: 'intra', places: null, id: 'transport-routier-couts-performance' },
-    { date: 'Date to be confirmed', titre: 'Supply Chain Risk and Continuity Planning', format: 'intra', places: null, id: 'risques-continuite-supply-chain' },
-    { date: 'Date to be confirmed', titre: 'Supply Chain Master-Data Quality', format: 'intra', places: null, id: 'qualite-donnees-reference-supply-chain' },
+/* ─── Data — Calendar: dates in calendrier.ts, then undated programmes ─── */
+const ON_REQUEST: MoisSessions[] = [
+  { mois: 'On request · dates set with you', sessions: [
+    { date: 'On request', titre: 'Inventory and Procurement Management', format: 'intra', id: 'gestion-stocks-approvisionnements' },
+    { date: 'On request', titre: 'Demand Forecasting and Procurement Planning', format: 'intra', id: 'prevision-demande-approvisionnements' },
+    { date: 'On request', titre: 'Supplier Performance and Risk Management (SRM)', format: 'intra', id: 'performance-risques-fournisseurs-srm' },
+    { date: 'On request', titre: 'Power BI for Logistics and Supply Chain', format: 'intra', id: 'power-bi-logistique-supply-chain' },
+    { date: 'On request', titre: 'E-commerce Logistics and Fulfillment', format: 'intra', id: 'logistique-ecommerce-fulfillment' },
+    { date: 'On request', titre: 'Cold-Chain Logistics for Temperature-Sensitive Products', format: 'intra', id: 'logistique-chaine-froid-produits-sensibles' },
+    { date: 'On request', titre: 'Road Transport: Cost, Fleet and Performance', format: 'intra', id: 'transport-routier-couts-performance' },
+    { date: 'On request', titre: 'Supply Chain Risk and Continuity Planning', format: 'intra', id: 'risques-continuite-supply-chain' },
+    { date: 'On request', titre: 'Supply Chain Master-Data Quality', format: 'intra', id: 'qualite-donnees-reference-supply-chain' },
   ]},
 ]
 
-export const SESSIONS_EN = filterUpcomingSessions(SCHEDULE_2026_EN)
+export const SESSIONS_EN = [...sessionsParMois('en'), ...ON_REQUEST]
