@@ -90,6 +90,7 @@ export const arabicArticles = [
   { file: '719-concevoir-entrepot-sous-douane', title: 'Entrepôt sous douane : concevoir le site et le dossier' },
   { file: '619-programme-previsionnel-achats-publics', title: 'Programme prévisionnel des achats publics : le construire et le tenir' },
   { file: '720-entrepot-ecommerce-neuf-choix-conception', title: 'Entrepôt e-commerce neuf : les choix de conception' },
+  { file: '721-architecte-logisticien-travailler-ensemble', title: 'Architecte et logisticien : concevoir ensemble un entrepôt' },
 ]
 
 export const arabicPages = [
