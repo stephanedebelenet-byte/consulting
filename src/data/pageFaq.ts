@@ -130,7 +130,7 @@ export const PAGE_FAQ: Record<string, PageFaqItem[]> = {
     },
     {
       q: 'Nextinotech recrute-t-il ?',
-      a: "Les offres ouvertes et les candidatures spontanées en supply chain, logistique et achats passent par la page Carrière, qui décrit aussi le processus de recrutement.",
+      a: "Oui : des consultants en intelligence artificielle, senior et junior, et un consultant supply chain junior. Les offres et les candidatures spontanées passent par la page Carrière, qui décrit aussi le processus de recrutement.",
       link: { label: 'Voir la page Carrière', to: '/carriere' },
     },
   ],

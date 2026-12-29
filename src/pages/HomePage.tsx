@@ -6,6 +6,7 @@ import Hero from '../components/Hero'
 import Marquee from '../components/Marquee'
 import EntrepotSequence from '../components/EntrepotSequence'
 import { useLocale } from '../i18n/locale'
+import { sessionsParMois } from '../data/calendrier'
 
 const ease = [0.16, 1, 0.3, 1] as const
 
@@ -43,7 +44,7 @@ const INSIGHT_EN = {
   lede: 'lose between 15% and 40% of their operational efficiency to undetected structural mistakes. Our analysis details the 10 most frequent errors — and how to fix them.',
 }
 
-// Les deux familles d'offres, chacune avec sa page pilier dédiée (/conseil, /prestations).
+// Conseil et formation d'abord (mission principale), puis les prestations.
 const ACCOMPAGNEMENTS = [
   {
     num: '01',
@@ -56,6 +57,15 @@ const ACCOMPAGNEMENTS = [
   },
   {
     num: '02',
+    eyebrow: 'Vos équipes doivent monter en compétence',
+    title: 'Formation.',
+    tagline: 'Des programmes en logistique, achats et supply chain, animés par des consultants de terrain. À Casablanca, dans vos locaux ou à distance.',
+    points: ['39 programmes', 'Calendrier 2027 en ligne', 'Convention pour dossier CSF / GIAC', 'Sessions sur mesure'],
+    href: '/formation',
+    cta: 'Formations supply chain et logistique →',
+  },
+  {
+    num: '03',
     eyebrow: 'Vous savez quoi faire, il faut l’exécuter',
     title: 'Prestations Opérationnelles.',
     tagline: "Pack Inventaire, services logistiques à valeur ajoutée, solutions IT & RFID intégrées en interne. Nos propres équipes, notre propre matériel, sur devis.",
@@ -77,6 +87,15 @@ const ACCOMPAGNEMENTS_EN = [
   },
   {
     num: '02',
+    eyebrow: 'Your teams need new skills',
+    title: 'Training.',
+    tagline: 'Logistics, procurement and supply chain programs led by field consultants. In Casablanca, on your premises or online.',
+    points: ['39 programs', '2027 calendar online', 'Training agreement for funding files', 'Tailored sessions'],
+    href: '/formation',
+    cta: 'Discover our training programs →',
+  },
+  {
+    num: '03',
     eyebrow: 'You know what to do, it needs executing',
     title: 'Operational Services.',
     tagline: 'Inventory Pack, value-added logistics services, in-house IT & RFID solutions. Our own teams, our own equipment, on quote.',
@@ -94,16 +113,99 @@ const PROOF_LOGOS = [
   { name: 'Casanet', file: '/images/logos/casanet.webp', height: 46, natW: 146, natH: 95 },
 ]
 
+const ficheUrl = (id: string) => (id === 'rl' || id === 'import' ? `/formation-${id}` : `/formation/${id}`)
+
 export default function HomePage() {
   const { locale, tr, href } = useLocale()
   const insight = locale === 'en' ? INSIGHT_EN : INSIGHT
+  const prochaines = sessionsParMois(locale).flatMap((m) => m.sessions).slice(0, 4)
   const accompagnements = locale === 'en' ? ACCOMPAGNEMENTS_EN : ACCOMPAGNEMENTS
   return (
     <>
       <Hero />
       <Marquee />
 
-      {/* ── Insight éditorial — avant tout argumentaire commercial ── */}
+      {/* ── Nos métiers ── */}
+      <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
+        <div className="section-inner">
+          <FadeUp>
+            <div className="section-tag">
+              <span>{tr('Ce que nous faisons', 'What we do')}</span>
+            </div>
+            <h2
+              style={{
+                fontFamily: 'Manrope, sans-serif',
+                fontSize: 'clamp(2.5rem, 4vw, 5rem)',
+                fontWeight: 400,
+                lineHeight: 0.92,
+                letterSpacing: '-0.02em',
+                color: 'var(--navy)',
+                margin: '1.5rem 0 0',
+                maxWidth: 720,
+              }}
+            >
+              {tr('Conseil et formation, jusqu’à l’exécution.', 'Consulting and training, through to execution.')}
+            </h2>
+          </FadeUp>
+
+          <div
+            className="home-accompagnements-grid"
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(3, 1fr)',
+              gap: '2px',
+              background: 'var(--border)',
+              marginTop: '3rem',
+            }}
+          >
+            {accompagnements.map((a, i) => (
+              <FadeUp key={a.num} delay={i * 0.1}>
+                <div style={{ background: '#ffffff', padding: 'clamp(2rem, 3vw, 3rem)', height: '100%', display: 'flex', flexDirection: 'column' }}>
+                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
+                    {a.num} · {a.eyebrow}
+                  </div>
+                  <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.4vw, 2rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '1rem', lineHeight: 1.1 }}>
+                    {a.title}
+                  </div>
+                  <div style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, marginBottom: '1.75rem' }}>
+                    {a.tagline}
+                  </div>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                    {a.points.map((p) => (
+                      <li key={p} style={{ fontSize: '0.82rem', color: 'var(--navy)', display: 'flex', alignItems: 'baseline', gap: '0.6rem' }}>
+                        <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span> {p}
+                      </li>
+                    ))}
+                  </ul>
+                  <Link
+                    to={href(a.href)}
+                    style={{
+                      marginTop: 'auto',
+                      fontFamily: 'DM Mono, monospace',
+                      fontSize: '0.72rem',
+                      fontWeight: 600,
+                      letterSpacing: '0.08em',
+                      textTransform: 'uppercase',
+                      textDecoration: 'none',
+                      color: 'var(--navy)',
+                      borderBottom: '1px solid rgba(27,53,84,0.2)',
+                      paddingBottom: '2px',
+                      alignSelf: 'flex-start',
+                      transition: 'color 0.2s, border-color 0.2s',
+                    }}
+                    onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = 'var(--blue-bright)'; (e.currentTarget as HTMLElement).style.borderColor = 'var(--blue-bright)' }}
+                    onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.color = 'var(--navy)'; (e.currentTarget as HTMLElement).style.borderColor = 'rgba(27,53,84,0.2)' }}
+                  >
+                    {a.cta}
+                  </Link>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Insight éditorial ── */}
       <section style={{ background: 'var(--paper)', padding: 'var(--sp)' }}>
         <div className="section-inner">
           <FadeUp>
@@ -160,86 +262,6 @@ export default function HomePage() {
 
       {/* ── Séquence Entrepôt avant/après (déplacée depuis /services) ── */}
       <EntrepotSequence />
-
-      {/* ── Nos deux façons de vous accompagner ── */}
-      <section style={{ background: '#ffffff', padding: 'var(--sp)' }}>
-        <div className="section-inner">
-          <FadeUp>
-            <div className="section-tag">
-              <span>{tr('Ce que nous faisons', 'What we do')}</span>
-            </div>
-            <h2
-              style={{
-                fontFamily: 'Manrope, sans-serif',
-                fontSize: 'clamp(2.5rem, 4vw, 5rem)',
-                fontWeight: 400,
-                lineHeight: 0.92,
-                letterSpacing: '-0.02em',
-                color: 'var(--navy)',
-                margin: '1.5rem 0 0',
-                maxWidth: 720,
-              }}
-            >
-              {tr('Nos deux façons de vous accompagner.', 'Two ways we can help you.')}
-            </h2>
-          </FadeUp>
-
-          <div
-            className="home-accompagnements-grid"
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(2, 1fr)',
-              gap: '2px',
-              background: 'var(--border)',
-              marginTop: '3rem',
-            }}
-          >
-            {accompagnements.map((a, i) => (
-              <FadeUp key={a.num} delay={i * 0.1}>
-                <div style={{ background: '#ffffff', padding: 'clamp(2rem, 3vw, 3rem)', height: '100%', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
-                    {a.num} · {a.eyebrow}
-                  </div>
-                  <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.5rem, 2.4vw, 2rem)', fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '1rem', lineHeight: 1.1 }}>
-                    {a.title}
-                  </div>
-                  <div style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.7, fontWeight: 300, marginBottom: '1.75rem' }}>
-                    {a.tagline}
-                  </div>
-                  <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                    {a.points.map((p) => (
-                      <li key={p} style={{ fontSize: '0.82rem', color: 'var(--navy)', display: 'flex', alignItems: 'baseline', gap: '0.6rem' }}>
-                        <span style={{ color: 'var(--blue-bright)', flexShrink: 0 }}>→</span> {p}
-                      </li>
-                    ))}
-                  </ul>
-                  <Link
-                    to={href(a.href)}
-                    style={{
-                      marginTop: 'auto',
-                      fontFamily: 'DM Mono, monospace',
-                      fontSize: '0.72rem',
-                      fontWeight: 600,
-                      letterSpacing: '0.08em',
-                      textTransform: 'uppercase',
-                      textDecoration: 'none',
-                      color: 'var(--navy)',
-                      borderBottom: '1px solid rgba(27,53,84,0.2)',
-                      paddingBottom: '2px',
-                      alignSelf: 'flex-start',
-                      transition: 'color 0.2s, border-color 0.2s',
-                    }}
-                    onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = 'var(--blue-bright)'; (e.currentTarget as HTMLElement).style.borderColor = 'var(--blue-bright)' }}
-                    onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.color = 'var(--navy)'; (e.currentTarget as HTMLElement).style.borderColor = 'rgba(27,53,84,0.2)' }}
-                  >
-                    {a.cta}
-                  </Link>
-                </div>
-              </FadeUp>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* ── Résumé de preuve sociale ── */}
       <section style={{ background: 'var(--ink)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
@@ -317,7 +339,7 @@ export default function HomePage() {
                     margin: '1.5rem 0 1rem',
                   }}
                 >
-                  {tr('Devenir Responsable Logistique.', 'Become a Logistics Manager.')}
+                  {tr('Prochaines sessions de formation.', 'Upcoming training sessions.')}
                 </h2>
                 <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, maxWidth: 480, margin: '0 0 1.75rem' }}>
                   {tr('Des programmes animés par des consultants de terrain, pas des formateurs académiques.', 'Programs led by field consultants, not academic trainers.')}
@@ -328,16 +350,14 @@ export default function HomePage() {
               </div>
             </FadeUp>
             <FadeUp delay={0.1}>
-              <div style={{ display: 'flex', gap: '2.5rem' }}>
-                <div>
-                  <div className="stat-value">30</div>
-                  <div className="stat-label">{tr('Programmes', 'Programs')}</div>
-                </div>
-                <div>
-                  <div className="stat-value">7</div>
-                  <div className="stat-label">{tr('Domaines', 'Fields')}</div>
-                </div>
-              </div>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, minWidth: 'min(100%, 320px)' }}>
+                {prochaines.map((x) => (
+                  <li key={`${x.id}-${x.startDate}`} style={{ borderTop: '1px solid var(--border)', padding: '1rem 0' }}>
+                    <div style={{ fontSize: '0.95rem', color: 'var(--mid)' }}>{x.date}</div>
+                    <Link to={href(ficheUrl(x.id))} style={{ fontSize: '1.1rem', fontWeight: 600, color: 'var(--navy)' }}>{x.titre}</Link>
+                  </li>
+                ))}
+              </ul>
             </FadeUp>
           </div>
         </div>

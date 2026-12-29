@@ -28,6 +28,7 @@ import DimensionnementEntrepotPage from './pages/DimensionnementEntrepotPage'
 import ProductiviteEnginsPage from './pages/ProductiviteEnginsPage'
 import CoutGlobalEntrepotPage from './pages/CoutGlobalEntrepotPage'
 import FaqPage from './pages/FaqPage'
+import PostePage from './pages/PostePage'
 import MissionsPage from './pages/MissionsPage'
 import MissionPage from './pages/MissionPage'
 import DemoWmsPage from './pages/DemoWmsPage'
@@ -120,6 +121,7 @@ function AnimatedRoutes() {
         <Route path="/demo/tms" element={<PageTransition><DemoTmsPage /></PageTransition>} />
         <Route path="/demo/aps" element={<PageTransition><DemoApsPage /></PageTransition>} />
         <Route path="/carriere" element={<PageTransition><CarrierePage /></PageTransition>} />
+        <Route path="/carriere/:poste" element={<PageTransition><PostePage /></PageTransition>} />
         <Route path="/directeur-logistique-mi-temps" element={<PageTransition><DirecteurLogistiqueMiTempsPage /></PageTransition>} />
         <Route path="/directeur-achats-mi-temps" element={<PageTransition><DirecteurAchatsMiTempsPage /></PageTransition>} />
         <Route path="/direction-supply-chain-temps-partage" element={<PageTransition><DirectionSCTempsPartagePage /></PageTransition>} />

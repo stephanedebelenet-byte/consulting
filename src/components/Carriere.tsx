@@ -4,6 +4,7 @@ import { motion, AnimatePresence, useInView } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { SchemaScript } from './SchemaHelper'
 import { generateFAQSchema } from '../utils/seoData'
+import { POSTES } from '../data/postes'
 
 const ease = [0.16, 1, 0.3, 1] as const
 
@@ -25,12 +26,16 @@ const FAQ = [
     a: "Trois familles : les fondamentaux métier (stocks, transport, achats, planification), les outils (Excel avancé, ERP, WMS, TMS, tableaux de bord) et le savoir-être (communication avec les équipes terrain, rigueur, gestion des priorités). L'anglais et l'IA générative deviennent des différenciateurs sur les postes d'encadrement.",
   },
   {
+    q: 'Faut-il connaître la logistique pour devenir consultant IA chez Nextinotech ?',
+    a: "Non, c'est un plus et non une condition. Il faut savoir travailler des données réelles, tester un modèle et expliquer ses limites. Les consultants supply chain du cabinet apportent la connaissance métier sur les missions.",
+  },
+  {
     q: 'Comment se déroule le processus de recrutement chez Nextinotech ?',
     a: "Vous postulez par email avec votre CV, ou via notre formulaire de contact. Nous restons une équipe volontairement resserrée : chaque candidature est étudiée individuellement, sans parcours d'entretiens standardisé sur plusieurs semaines. Un profil retenu démarre directement sur le terrain, en binôme avec un consultant senior qui sert de référent sur les premières missions.",
   },
   {
     q: 'Acceptez-vous les candidatures spontanées si aucune offre ne correspond à mon profil ?',
-    a: "Oui. En dehors du poste de Consultant(e) Supply Chain Junior actuellement ouvert, aucune autre offre n'est publiée pour le moment pour les profils consultants seniors ou équipe administrative — mais nous étudions chaque candidature spontanée. Envoyez-nous votre parcours par email, nous vous recontactons si une opportunité correspond.",
+    a: "Oui. Les postes ouverts concernent les consultants IA, senior et junior, et le consultant supply chain junior. Pour les autres profils, nous étudions chaque candidature spontanée. Envoyez-nous votre parcours par email, nous vous recontactons si une opportunité correspond.",
   },
 ]
 
@@ -120,33 +125,24 @@ const OFFRE = [
 const PROFILS = [
   {
     num: '01',
-    title: 'Consultants seniors',
+    title: 'Consultants supply chain seniors',
     desc: 'Certifié DDMRP ou 8+ ans de terrain Supply Chain, vous savez piloter une transformation complexe en autonomie et représenter le cabinet face à un comité de direction. Aucun poste senior ouvert actuellement : candidature spontanée bienvenue.',
   },
   {
     num: '02',
-    title: 'Consultants juniors',
+    title: 'Consultants supply chain juniors',
     desc: 'Jeune diplômé(e) avec une vraie appétence terrain, vous voulez apprendre vite et bien. Formation interne, binôme senior systématique, montée en compétence progressive sur des missions réelles.',
   },
   {
     num: '03',
+    title: 'Consultants IA, senior et junior',
+    desc: 'Vous savez faire travailler l’IA sur de vraies données : prévisions, documents, assistants métier. Vous aimez autant expliquer un résultat à une équipe d’entrepôt que construire le modèle.',
+  },
+  {
+    num: '04',
     title: 'Équipe administrative',
     desc: 'Rigueur et sens du service pour garantir la fluidité de chaque mission, du devis au bilan. Un poste de coordination essentiel, rarement visible mais toujours déterminant.',
   },
-]
-
-const MISSIONS = [
-  'Participer aux diagnostics supply chain en binôme avec un consultant senior — cartographie de l’existant, identification des causes racines, chiffrage des écarts',
-  'Contribuer au déploiement de projets DDMRP — paramétrage des buffers de découplage, formation des équipes clientes',
-  'Appuyer les déploiements de systèmes WMS / TMS / APS — cahier des charges, tests de recette, accompagnement au démarrage',
-  'Produire les livrables de mission — rapports, tableaux de bord, supports de restitution en comité de direction',
-]
-
-const PROFIL_RECHERCHE = [
-  'Jeune diplômé(e) ingénieur (génie industriel, logistique) ou école de commerce avec spécialisation supply chain',
-  'Appétence terrain forte — à l’aise aussi bien en entrepôt ou en atelier que derrière un tableau de bord',
-  'Rigueur analytique, à l’aise avec Excel avancé (Power BI est un plus)',
-  'Français courant, anglais professionnel',
 ]
 
 function FadeUp({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
@@ -162,7 +158,6 @@ function FadeUp({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Carriere() {
   const statsRef = useRef(null)
   const statsInView = useInView(statsRef, { once: true, margin: '-60px' })
-  const [jobOpen, setJobOpen] = useState(false)
 
   return (
     <>
@@ -276,11 +271,11 @@ export default function Carriere() {
               03 / Profils recherchés
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.2rem, 4vw, 4rem)', fontWeight: 800, lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '4rem', maxWidth: 720 }}>
-              Trois profils, une même exigence de terrain.
+              Quatre profils, une même exigence de terrain.
             </h2>
           </FadeUp>
 
-          <div className="team-cards-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem' }}>
+          <div className="team-cards-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.5rem' }}>
             {PROFILS.map((c, i) => (
               <motion.div
                 key={c.num}
@@ -310,134 +305,29 @@ export default function Carriere() {
         <div className="section-inner">
           <FadeUp>
             <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.6rem', letterSpacing: '0.2em', color: 'rgba(47,111,181,0.55)', textTransform: 'uppercase', marginBottom: '1.5rem' }}>
-              04 / Offre ouverte
+              04 / Offres ouvertes
             </div>
             <h2 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(2.4rem, 4.5vw, 5rem)', fontWeight: 800, lineHeight: 0.95, letterSpacing: '-0.025em', color: 'var(--navy)', marginBottom: '3rem' }}>
-              Le poste à pourvoir maintenant.
+              Les postes à pourvoir maintenant.
             </h2>
           </FadeUp>
 
-          <FadeUp delay={0.1}>
-            <div style={{ borderTop: '2px solid var(--blue-bright)', borderLeft: '1px solid var(--border)', borderRight: '1px solid var(--border)', background: '#ffffff' }}>
-              {/* Header — toujours visible */}
-              <div className="pc-header" style={{ padding: '2.5rem 3rem', display: 'grid', gridTemplateColumns: '1fr auto', gap: '2rem', alignItems: 'start' }}>
-                <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-                    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.14em', color: 'var(--blue-bright)', opacity: 0.7 }}>01</span>
-                    <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.62rem', letterSpacing: '0.1em', textTransform: 'uppercase', padding: '0.3rem 0.7rem', border: '1px solid rgba(47,111,181,0.3)', color: 'var(--blue-bright)' }}>
-                      Poste ouvert
-                    </span>
+          <div style={{ display: 'grid', gap: '1.5rem' }}>
+            {POSTES.map((p, i) => (
+              <FadeUp key={p.id} delay={i * 0.08}>
+                <div className="pc-header" style={{ borderTop: '2px solid var(--blue-bright)', borderLeft: '1px solid var(--border)', borderRight: '1px solid var(--border)', borderBottom: '1px solid var(--border)', background: '#ffffff', padding: '2.5rem 3rem', display: 'grid', gridTemplateColumns: '1fr auto', gap: '2rem', alignItems: 'center' }}>
+                  <div>
+                    <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.4rem, 2.5vw, 2.2rem)', fontWeight: 800, lineHeight: 1.1, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '0.6rem' }}>
+                      <Link to={`/carriere/${p.id}`} style={{ color: 'inherit', textDecoration: 'none' }}>{p.titre}</Link>
+                    </h3>
+                    <p style={{ fontSize: '1rem', color: 'var(--mid)', lineHeight: 1.6, maxWidth: 600, margin: '0 0 0.9rem' }}>{p.resume}</p>
+                    <p style={{ fontSize: '0.95rem', fontWeight: 500, color: 'var(--navy)', lineHeight: 1.5, margin: 0 }}>Casablanca · CDI · {p.niveau}</p>
                   </div>
-
-                  <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.4rem, 2.5vw, 2.2rem)', fontWeight: 800, lineHeight: 1.0, letterSpacing: '-0.02em', color: 'var(--navy)', marginBottom: '0.6rem' }}>
-                    Consultant(e) Supply Chain Junior
-                  </h3>
-
-                  <p style={{ fontSize: '0.9rem', color: 'var(--mid)', lineHeight: 1.6, fontWeight: 300, maxWidth: 540, marginBottom: '1.5rem' }}>
-                    Vous appuyez nos consultants seniors sur des missions de diagnostic, de déploiement
-                    DDMRP et de systèmes WMS/TMS/APS, en binôme, sur le terrain.
-                  </p>
-
-                  <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap' }}>
-                    {[
-                      { label: 'Lieu', val: 'Casablanca' },
-                      { label: 'Contrat', val: 'CDI' },
-                      { label: 'Démarrage', val: 'Dès que possible' },
-                    ].map((m) => (
-                      <div key={m.label}>
-                        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--blue-bright)', opacity: 0.7, marginBottom: '0.2rem' }}>
-                          {m.label}
-                        </div>
-                        <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.82rem', fontWeight: 500, color: 'var(--navy)' }}>
-                          {m.val}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
+                  <Link to={`/carriere/${p.id}`} className="btn-primary" style={{ whiteSpace: 'normal', textAlign: 'center' }}>Voir le poste →</Link>
                 </div>
-
-                <div className="pc-header-right" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '1.25rem', minWidth: 200 }}>
-                  <a
-                    href="mailto:contact@nextinotech.com?subject=Candidature%20-%20Consultant%20Supply%20Chain%20Junior"
-                    className="btn-primary"
-                    style={{ whiteSpace: 'normal', textAlign: 'center' }}
-                  >
-                    Postuler par email →
-                  </a>
-                  <button
-                    onClick={() => setJobOpen((o) => !o)}
-                    style={{ background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'DM Mono, monospace', fontSize: '0.58rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--mid)', display: 'flex', alignItems: 'center', gap: '0.4rem', padding: 0, transition: 'color 0.2s' }}
-                    onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = 'var(--blue-bright)')}
-                    onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = 'var(--mid)')}
-                  >
-                    {jobOpen ? 'Réduire' : 'Voir la fiche complète'}
-                    <motion.span animate={{ rotate: jobOpen ? 45 : 0 }} transition={{ duration: 0.2 }} style={{ display: 'inline-block', fontSize: '1rem', lineHeight: 1 }}>+</motion.span>
-                  </button>
-                </div>
-              </div>
-
-              {/* Détail — dépliable */}
-              <AnimatePresence initial={false}>
-                {jobOpen && (
-                  <motion.div
-                    key="job-details"
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.4, ease }}
-                    style={{ overflow: 'hidden' }}
-                  >
-                    <div className="pc-detail-grid" style={{ borderTop: '1px solid var(--border)', padding: '2.5rem 3rem', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem' }}>
-                      <div>
-                        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
-                          Missions type
-                        </div>
-                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                          {MISSIONS.map((m, i) => (
-                            <div key={i} style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
-                              <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', color: 'var(--blue-bright)', minWidth: 20, paddingTop: '0.25rem', opacity: 0.7 }}>
-                                {String(i + 1).padStart(2, '0')}
-                              </span>
-                              <span style={{ fontSize: '0.85rem', color: 'var(--dark-muted)', lineHeight: 1.5 }}>{m}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                      <div>
-                        <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--blue-bright)', marginBottom: '1.25rem' }}>
-                          Profil recherché
-                        </div>
-                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '2rem' }}>
-                          {PROFIL_RECHERCHE.map((p, i) => (
-                            <div key={i} style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
-                              <span style={{ color: 'var(--blue-bright)', fontSize: '0.4rem', marginTop: '0.5rem' }}>◆</span>
-                              <span style={{ fontSize: '0.85rem', color: 'var(--dark-muted)', lineHeight: 1.5 }}>{p}</span>
-                            </div>
-                          ))}
-                        </div>
-                        <Link
-                          to="/contact"
-                          style={{
-                            fontFamily: 'DM Mono, monospace',
-                            fontSize: '0.72rem',
-                            fontWeight: 600,
-                            letterSpacing: '0.08em',
-                            textTransform: 'uppercase',
-                            color: 'var(--blue-bright)',
-                            textDecoration: 'none',
-                            borderBottom: '1px solid rgba(47,111,181,0.3)',
-                            paddingBottom: '2px',
-                          }}
-                        >
-                          Ou candidatez via notre formulaire de contact →
-                        </Link>
-                      </div>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-          </FadeUp>
+              </FadeUp>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -459,11 +349,11 @@ export default function Carriere() {
             >
               <div>
                 <h3 style={{ fontFamily: 'Manrope, sans-serif', fontSize: 'clamp(1.3rem, 2.2vw, 1.8rem)', fontWeight: 800, color: 'var(--navy)', marginBottom: '0.75rem', lineHeight: 1.2 }}>
-                  Aucune autre offre ouverte actuellement.
+                  Votre profil ne correspond à aucun poste ?
                 </h3>
                 <p style={{ fontSize: '0.92rem', color: 'var(--mid)', lineHeight: 1.75, fontWeight: 300, margin: 0, maxWidth: 560 }}>
-                  Pour les profils consultants seniors ou équipe administrative, aucun poste n&apos;est
-                  ouvert pour le moment — mais nous étudions chaque candidature spontanée. Envoyez-nous
+                  Pour les consultants supply chain seniors et l&apos;équipe administrative, aucun poste n&apos;est
+                  ouvert pour le moment, mais nous étudions chaque candidature spontanée. Envoyez-nous
                   votre parcours, nous vous recontactons si une opportunité correspond.
                 </p>
               </div>

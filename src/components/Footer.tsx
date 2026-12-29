@@ -4,15 +4,15 @@ export default function Footer() {
   const { locale, tr, href: h } = useLocale()
   // Unités métier en tête (voir Nav.tsx), puis pages du cabinet.
   const nav = locale === 'en' ? [
-    { label: 'Nextinotech Academy', href: '/formation' },
     { label: 'Nextinotech Consulting', href: '/conseil' },
+    { label: 'Nextinotech Academy', href: '/formation' },
     { label: 'Nextinotech Digital', href: '/control-tower' },
     { label: 'Part-Time Supply Chain Direction', href: '/direction-supply-chain-temps-partage' },
     { label: 'About', href: '/a-propos' },
     { label: 'Careers', href: '/carriere' },
   ] : [
-    { label: 'Nextinotech Académie', href: '/formation' },
     { label: 'Nextinotech Conseil', href: '/conseil' },
+    { label: 'Nextinotech Académie', href: '/formation' },
     { label: 'Nextinotech Digital', href: '/control-tower' },
     { label: 'DSC à temps partagé', href: '/direction-supply-chain-temps-partage' },
     { label: 'À propos', href: '/a-propos' },
@@ -20,13 +20,13 @@ export default function Footer() {
   ]
 
   const services = locale === 'en' ? [
-    { label: 'On-the-ground training', href: '/formation' },
     { label: 'Consulting & SC advisory', href: '/conseil' },
+    { label: 'On-the-ground training', href: '/formation' },
     { label: 'Operational services', href: '/prestations' },
     { label: 'Part-time supply chain direction', href: '/direction-supply-chain-temps-partage' },
   ] : [
-    { label: 'Formation terrain', href: '/formation' },
     { label: 'Conseil & AMOA SC', href: '/conseil' },
+    { label: 'Formation terrain', href: '/formation' },
     { label: 'Missions de conseil', href: '/missions' },
     { label: 'Prestations opérationnelles', href: '/prestations' },
     { label: 'DSC à temps partagé', href: '/direction-supply-chain-temps-partage' },

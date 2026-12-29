@@ -424,7 +424,7 @@ html.lenis { height: auto; }
   .profil-header-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
   /* Carrière : intro 2 colonnes → 1 */
   .carriere-intro-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
-  /* Accueil : insight éditorial 2 colonnes → 1, "nos deux façons de vous accompagner" 2 → 1, aperçu Formation 2 → 1 */
+  /* Accueil : insight éditorial 2 colonnes → 1, "nos métiers" 3 → 1, aperçu Formation 2 → 1 */
   .home-insight-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
   .home-accompagnements-grid { grid-template-columns: 1fr !important; }
   .home-formation-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }

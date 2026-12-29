@@ -65,6 +65,7 @@ const AccompagnementOeaPage = lazyPage(() => import('./pages/AccompagnementOeaPa
 const IngenierieFormationPage = lazyPage(() => import('./pages/IngenierieFormationPage'))
 const CatalogueMetiersPage = lazyPage(() => import('./pages/CatalogueMetiersPage'))
 const ControlTowerPage = lazyPage(() => import('./pages/ControlTowerPage'))
+const PostePage = lazyPage(() => import('./pages/PostePage'))
 const MissionsPage = lazyPage(() => import('./pages/MissionsPage'))
 const MissionPage = lazyPage(() => import('./pages/MissionPage'))
 const NotFoundPage = lazyPage(() => import('./pages/NotFoundPage'))
@@ -100,6 +101,7 @@ const ROUTE_PAGES: [RegExp, { preload: () => Promise<PageModule> }][] = [
   [/^\/demo\/tms$/, DemoTmsPage],
   [/^\/demo\/aps$/, DemoApsPage],
   [/^\/carriere$/, CarrierePage],
+  [/^\/carriere\/[^/]+$/, PostePage],
   [/^\/directeur-logistique-mi-temps$/, DirecteurLogistiqueMiTempsPage],
   [/^\/directeur-achats-mi-temps$/, DirecteurAchatsMiTempsPage],
   [/^\/direction-supply-chain-temps-partage$/, DirectionSCTempsPartagePage],
@@ -206,6 +208,7 @@ function AnimatedRoutes() {
         <Route path="/demo/tms" element={<PageTransition><DemoTmsPage /></PageTransition>} />
         <Route path="/demo/aps" element={<PageTransition><DemoApsPage /></PageTransition>} />
         <Route path="/carriere" element={<PageTransition><CarrierePage /></PageTransition>} />
+        <Route path="/carriere/:poste" element={<PageTransition><PostePage /></PageTransition>} />
         <Route path="/directeur-logistique-mi-temps" element={<PageTransition><DirecteurLogistiqueMiTempsPage /></PageTransition>} />
         <Route path="/directeur-achats-mi-temps" element={<PageTransition><DirecteurAchatsMiTempsPage /></PageTransition>} />
         <Route path="/direction-supply-chain-temps-partage" element={<PageTransition><DirectionSCTempsPartagePage /></PageTransition>} />

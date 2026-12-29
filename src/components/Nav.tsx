@@ -115,8 +115,8 @@ const CABINET_ITEMS_EN: SimpleItem[] = [
 ]
 
 const NAV_ENTRIES_EN: NavEntry[] = [
-  { kind: 'dropdown', id: 'academie', label: 'Academy' },
   { kind: 'dropdown', id: 'conseil', label: 'Consulting' },
+  { kind: 'dropdown', id: 'academie', label: 'Academy' },
   { kind: 'dropdown', id: 'digital', label: 'Digital' },
   { kind: 'dropdown', id: 'cabinet', label: 'Firm' },
   { kind: 'link', id: 'carriere', label: 'Careers', href: '/carriere' },
@@ -125,15 +125,15 @@ const NAV_ENTRIES_EN: NavEntry[] = [
 
 type GroupId = 'academie' | 'conseil' | 'digital' | 'cabinet'
 
-// Les 3 unités métier en tête, dans l'ordre historique du site (la formation
-// d'abord), puis Cabinet, Carrière et Ressources en accès secondaires.
+// Les 3 unités métier en tête, le conseil d'abord puis la formation (mission
+// principale du cabinet, 29/12/2026), puis Cabinet, Carrière et Ressources en accès secondaires.
 type NavEntry =
   | { kind: 'dropdown'; id: GroupId; label: string }
   | { kind: 'link'; id: 'carriere' | 'ressources'; label: string; href: string }
 
 const NAV_ENTRIES: NavEntry[] = [
-  { kind: 'dropdown', id: 'academie', label: 'Académie' },
   { kind: 'dropdown', id: 'conseil', label: 'Conseil' },
+  { kind: 'dropdown', id: 'academie', label: 'Académie' },
   { kind: 'dropdown', id: 'digital', label: 'Digital' },
   { kind: 'dropdown', id: 'cabinet', label: 'Cabinet' },
   { kind: 'link', id: 'carriere', label: 'Carrière', href: '/carriere' },

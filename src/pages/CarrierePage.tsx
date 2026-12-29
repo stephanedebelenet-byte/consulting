@@ -8,7 +8,7 @@ export default function CarrierePage() {
         num="11"
         title="Rejoindre"
         titleItalic="l'équipe."
-        subtitle="Un cabinet indépendant, une équipe resserrée, une exigence de terrain. Découvrez pourquoi nous rejoindre et le poste actuellement ouvert."
+        subtitle="Un cabinet indépendant, une équipe resserrée, une exigence de terrain. Découvrez pourquoi nous rejoindre et les postes ouverts en IA et en supply chain."
         tag="CARRIÈRE · RECRUTEMENT"
         bg="var(--paper)"
       />
