@@ -3,6 +3,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, useInView } from 'framer-motion'
 import SchemaScript from './SchemaHelper'
+import { prochainesSessions } from '../data/calendrier'
 import OfferGuide from './OfferGuide'
 import { PROGRAMME_GUIDES } from '../data/offerGuides'
 import { PROGRAMMES, type Programme, buildProgrammeSchema, programmeFaq, programmeIntro } from '../data/formations'
@@ -52,6 +53,7 @@ function formatLabel(f: string): string {
 export default function FormationProgramme({ p }: { p: Programme }) {
   const schema = buildProgrammeSchema(p)
   const faq = programmeFaq(p)
+  const dates = prochainesSessions(p.id)
 
   return (
     <>
@@ -91,6 +93,19 @@ export default function FormationProgramme({ p }: { p: Programme }) {
           </FadeUp>
         </div>
       </section>
+
+      {/* ── PROCHAINES DATES ──────────────────────────────── */}
+      {dates.length > 0 && (
+        <section style={{ background: 'var(--navy)', padding: 'var(--sp-y-sm) var(--sp-x)' }}>
+          <div className="section-inner" style={{ maxWidth: 820 }}>
+            <h2 style={{ ...h2, fontSize: 'clamp(1.5rem, 2.6vw, 2.1rem)', color: '#fff', margin: '0 0 1rem' }}>Prochaines dates</h2>
+            <ul style={{ margin: '0 0 1.5rem', paddingLeft: '1.2rem', fontFamily: 'Jost, sans-serif', fontSize: '1.1rem', lineHeight: 1.9, color: '#fff' }}>
+              {dates.map((d) => <li key={d.startDate}>{d.date} · {p.lieu}</li>)}
+            </ul>
+            <a href={trainingContactLink(WA, p.title)} target="_blank" rel="noopener noreferrer" style={cta(true)}>Réserver ma place →</a>
+          </div>
+        </section>
+      )}
 
       {/* ── POUR QUI ──────────────────────────────────────── */}
       <section style={{ background: '#fff', padding: 'var(--sp-y) var(--sp-x)', borderTop: '1px solid var(--border)' }}>

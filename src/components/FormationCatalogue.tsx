@@ -311,16 +311,10 @@ export default function FormationCatalogue() {
   const faq = locale === 'en' ? FAQ_EN : FAQ
   const sessions = locale === 'en' ? SESSIONS_EN : SESSIONS
   const rlSessions = sessions.flatMap((month) => month.sessions).filter((session) => session.id === 'rl')
-  const displaySessionDate = (date: string) => locale === 'en'
-    ? date.replace('Sep', 'Sep').replace('Oct', 'Oct').replace('Nov', 'Nov').replace('Déc', 'Dec')
-    : date.replace('Sep', 'Septembre').replace('Oct', 'Octobre').replace('Nov', 'Novembre').replace('Déc', 'Décembre')
-  const scheduledMonths = sessions.filter((month) => !month.mois.includes('2027'))
-  const has2027Programme = sessions.some((month) => month.mois.includes('2027'))
-  const sessionRange = scheduledMonths.length > 0
-    ? `${scheduledMonths[0].mois} — ${scheduledMonths[scheduledMonths.length - 1].mois} 2026${has2027Programme ? (locale === 'en' ? ' · 2027 dates on request.' : ' · calendrier 2027 sur demande.') : '.'}`
-    : has2027Programme
-      ? (locale === 'en' ? '2027 programme · dates to be confirmed.' : 'Programmation 2027 · dates à confirmer.')
-      : tr('Dates à venir prochainement.', 'New dates coming soon.')
+  const datees = sessions.filter((month) => month.sessions.some((x) => x.startDate))
+  const sessionRange = datees.length > 0
+    ? `${datees[0].mois} – ${datees[datees.length - 1].mois}`
+    : tr('Dates à venir prochainement.', 'New dates coming soon.')
   const wa = locale === 'en' ? WA_EN : WA
 
   const filtered = activeTab === 'all' ? programmes : programmes.filter(p => p.domaine === activeTab)
@@ -345,7 +339,7 @@ export default function FormationCatalogue() {
         )}
         description={tr(
           'Formez vos équipes en logistique, stocks, S&OP ou DDMRP. Sessions interentreprises à Casablanca et formations sur site partout au Maroc.',
-          '39 training programs across 7 domains: Supply Chain, Operations, Lean, Management, Finance, Project Management, Career & Wellbeing. Public and in-house. 2027 dates on request.'
+          '39 training programs across 7 domains: Supply Chain, Operations, Lean, Management, Finance, Project Management, Career & Wellbeing. Public and in-house. 2027 dates published.'
         )}
         canonical={`https://nextinotech.com${href('/formation')}`}
       />
@@ -554,18 +548,8 @@ export default function FormationCatalogue() {
                           {s.date} · {s.format === 'inter' ? tr('Inter', 'Public') : tr('Intra', 'In-house')}
                         </div>
                         <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.85rem', fontWeight: 600, color: 'var(--navy)', lineHeight: 1.3, marginBottom: '0.3rem' }}>
-                          {s.titre}
+                          <Link to={href(programmeUrl(s.id))} style={{ color: 'inherit' }}>{s.titre}</Link>
                         </div>
-                        {s.places !== null && (
-                          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.5rem', letterSpacing: '0.08em', color: s.places <= 4 ? 'var(--blue-bright)' : 'var(--mid)', textTransform: 'uppercase' }}>
-                            {tr(`${s.places} place${s.places > 1 ? 's' : ''} disponible${s.places > 1 ? 's' : ''}`, `${s.places} spot${s.places > 1 ? 's' : ''} available`)}
-                          </div>
-                        )}
-                        {s.places === null && (
-                          <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.5rem', letterSpacing: '0.08em', color: 'var(--mid)', textTransform: 'uppercase' }}>
-                            {tr('Sur demande', 'On request')}
-                          </div>
-                        )}
                       </div>
                     ))}
                   </div>
@@ -586,7 +570,7 @@ export default function FormationCatalogue() {
                 <span style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--mid)' }}>{tr('Intra-entreprise (sur devis)', 'In-house (on quote)')}</span>
               </div>
               <div style={{ marginLeft: 'auto', fontFamily: 'DM Mono, monospace', fontSize: '0.55rem', letterSpacing: '0.1em', color: 'var(--mid)', textTransform: 'uppercase' }}>
-                {tr('Planning 2027 disponible sur demande', '2027 schedule available on request')}
+                {tr('Session confirmée 10 jours avant si le minimum est atteint', 'Session confirmed 10 days ahead if minimum is met')}
               </div>
             </div>
           </Reveal>
@@ -657,13 +641,13 @@ export default function FormationCatalogue() {
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
                 {rlSessions.map((s, i) => (
-                  <div key={i} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1.25rem 1.5rem', background: i % 2 === 0 ? '#fff' : 'var(--dark-2)', borderLeft: `2px solid ${(s.places ?? 0) <= 4 ? 'var(--blue-bright)' : 'var(--border)'}` }}>
+                  <div key={i} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1.25rem 1.5rem', background: i % 2 === 0 ? '#fff' : 'var(--dark-2)', borderLeft: '2px solid var(--blue-bright)' }}>
                     <div>
-                      <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 600, color: 'var(--navy)' }}>{displaySessionDate(s.date)} 2026</div>
-                      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.1em', color: 'var(--mid)', marginTop: '0.2rem', textTransform: 'uppercase' }}>{tr(`${s.places ?? 0} places disponibles`, `${s.places ?? 0} seats available`)}</div>
+                      <div style={{ fontFamily: 'Jost, sans-serif', fontSize: '0.9rem', fontWeight: 600, color: 'var(--navy)' }}>{s.date}</div>
+                      <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.1em', color: 'var(--mid)', marginTop: '0.2rem', textTransform: 'uppercase' }}>{tr('8 à 16 participants', '8 to 16 participants')}</div>
                     </div>
-                    <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: (s.places ?? 0) <= 4 ? 'var(--blue-bright)' : 'var(--mid)', fontWeight: (s.places ?? 0) <= 4 ? 700 : 400 }}>
-                      {(s.places ?? 0) <= 4 ? tr('Dernières places', 'Last seats') : tr('Ouvert', 'Open')}
+                    <div style={{ fontFamily: 'DM Mono, monospace', fontSize: '0.52rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--blue-bright)' }}>
+                      {tr('Inscriptions ouvertes', 'Open for booking')}
                     </div>
                   </div>
                 ))}

@@ -1,6 +1,8 @@
 // Données et schémas des formations — module pur (aucun import React).
 // Extrait de FormationCatalogue.tsx pour être réutilisable par le prérendu (routeMeta) et les pages.
 
+import { prochainesSessions, sessionsParMois, type MoisSessions, type Session } from './calendrier.ts'
+
 /* ─── Brand constants ─────────────────────────────────────── */
 export const WA = `https://wa.me/212663449200?text=${encodeURIComponent('Bonjour Nextinotech, je souhaite des informations sur vos formations. Pouvez-vous me recontacter ?')}`
 export const EMAIL = 'mailto:contact@nextinotech.com?subject=Catalogue%20Formations%20Nextinotech'
@@ -1114,84 +1116,22 @@ export const FAQ = [
   },
 ]
 
-/* ─── Data — Calendrier 2026 et programmation 2027 ────────── */
-const MONTHS_2026: Record<string, string> = { Sep: '09', Sept: '09', Oct: '10', Nov: '11', 'Déc': '12', Dec: '12' }
-
-function todayInMorocco(): string {
-  const parts = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Africa/Casablanca', year: 'numeric', month: '2-digit', day: '2-digit',
-  }).formatToParts(new Date())
-  const part = (type: string) => parts.find((item) => item.type === type)?.value ?? ''
-  return `${part('year')}-${part('month')}-${part('day')}`
-}
-
-function sessionToDates(date: string): { startDate: string; endDate: string } | null {
-  const parts = date.trim().split(' ')
-  const month = MONTHS_2026[parts[parts.length - 1]]
-  if (!month) return null
-  const [firstDay, lastDay] = parts[0].replace(/[–]/g, '-').split('-')
-  const pad = (day: string) => day.padStart(2, '0')
-  const startDate = `2026-${month}-${pad(firstDay)}`
-  return { startDate, endDate: lastDay ? `2026-${month}-${pad(lastDay)}` : startDate }
-}
-
-export function filterUpcomingSessions<T extends { sessions: { date: string }[] }>(calendar: T[]): T[] {
-  const today = todayInMorocco()
-  return calendar
-    .map((month) => ({ ...month, sessions: month.sessions.filter((session) => {
-      const dates = sessionToDates(session.date)
-      return dates ? dates.endDate >= today : /^date (à confirmer|to be confirmed)$/i.test(session.date.trim())
-    }) }))
-    .filter((month) => month.sessions.length > 0)
-}
-
-const SCHEDULE_2026 = [
-  { mois: 'Septembre', sessions: [
-    { date: '18 Sep', titre: 'Responsable Logistique', format: 'inter', places: 5, id: 'rl' },
-    { date: '25–26 Sep', titre: 'DDMRP Practitioner', format: 'inter', places: 8, id: 'ddmrp' },
-    { date: '30 Sep', titre: 'Chef de Projet Opérationnel', format: 'inter', places: 10, id: 'chef-projet' },
-  ]},
-  { mois: 'Octobre', sessions: [
-    { date: '5 Oct', titre: 'Rentrée · Cursus Supply Chain Management à distance', format: 'inter', places: 15, id: 'cursus-sc-distance' },
-    { date: '7–8 Oct', titre: 'Lean Management & 5S', format: 'intra', places: null, id: 'lean-5s' },
-    { date: '9 Oct', titre: 'Supply Chain Décideurs', format: 'intra', places: null, id: 'decideurs' },
-    { date: '16–17 Oct', titre: 'S&OP & Planification Avancée', format: 'intra', places: null, id: 'sop' },
-    { date: '22 Oct', titre: 'Business Case & ROI', format: 'inter', places: 8, id: 'business-case' },
-    { date: '23 Oct', titre: 'Responsable Logistique', format: 'inter', places: 6, id: 'rl' },
-    { date: '29 Oct', titre: 'Développement de Carrière SC', format: 'inter', places: 10, id: 'developpement-carriere' },
-    { date: '30 Oct', titre: 'IA Générative Supply Chain & Achats', format: 'inter', places: 14, id: 'ia-supply-chain' },
-  ]},
-  { mois: 'Novembre', sessions: [
-    { date: '6–7 Nov', titre: 'Supply Chain Fondamentaux', format: 'intra', places: null, id: 'fondamentaux' },
-    { date: '10–14 Nov', titre: 'Lean Six Sigma Green Belt', format: 'inter', places: 6, id: 'six-sigma' },
-    { date: '13 Nov', titre: 'Responsable Logistique', format: 'inter', places: 8, id: 'rl' },
-    { date: '19–20 Nov', titre: 'Manager ses Équipes', format: 'intra', places: null, id: 'management-equipes' },
-    { date: '20–21 Nov', titre: 'DDMRP Practitioner', format: 'inter', places: 10, id: 'ddmrp' },
-    { date: '25–26 Nov', titre: 'Négociation Achats & SC', format: 'intra', places: null, id: 'negociation-achats' },
-  ]},
-  { mois: 'Décembre', sessions: [
-    { date: '3–4 Déc', titre: 'Lire et Analyser les Chiffres', format: 'intra', places: null, id: 'finance-chiffres' },
-    { date: '4 Déc', titre: 'Supply Chain Décideurs', format: 'intra', places: null, id: 'decideurs' },
-    { date: '9–10 Déc', titre: 'Chef de Projet Opérationnel', format: 'inter', places: 12, id: 'chef-projet' },
-    { date: '11 Déc', titre: 'Responsable Logistique', format: 'inter', places: 4, id: 'rl' },
-    { date: '15 Déc', titre: 'Prévenir le Burnout', format: 'intra', places: null, id: 'prevenir-burnout' },
-    { date: '16–17 Déc', titre: 'Douane & Logistique Internationale', format: 'inter', places: 8, id: 'douane-import-export' },
-    { date: '18 Déc', titre: 'IA Générative Supply Chain & Achats', format: 'inter', places: 14, id: 'ia-supply-chain' },
-  ]},
-  { mois: 'Programmation 2027 · dates à confirmer', sessions: [
-    { date: 'Date à confirmer', titre: 'Gestion des Stocks et des Approvisionnements', format: 'intra', places: null, id: 'gestion-stocks-approvisionnements' },
-    { date: 'Date à confirmer', titre: 'Prévision de la Demande et Planification des Approvisionnements', format: 'intra', places: null, id: 'prevision-demande-approvisionnements' },
-    { date: 'Date à confirmer', titre: 'Performance et Risques Fournisseurs — SRM', format: 'intra', places: null, id: 'performance-risques-fournisseurs-srm' },
-    { date: 'Date à confirmer', titre: 'Power BI pour la Logistique et la Supply Chain', format: 'intra', places: null, id: 'power-bi-logistique-supply-chain' },
-    { date: 'Date à confirmer', titre: 'Logistique E-commerce et Fulfillment', format: 'intra', places: null, id: 'logistique-ecommerce-fulfillment' },
-    { date: 'Date à confirmer', titre: 'Logistique de la Chaîne du Froid et des Produits Sensibles', format: 'intra', places: null, id: 'logistique-chaine-froid-produits-sensibles' },
-    { date: 'Date à confirmer', titre: 'Transport Routier : Coûts, Flotte et Performance', format: 'intra', places: null, id: 'transport-routier-couts-performance' },
-    { date: 'Date à confirmer', titre: 'Risques et Continuité de la Supply Chain', format: 'intra', places: null, id: 'risques-continuite-supply-chain' },
-    { date: 'Date à confirmer', titre: 'Qualité des Données de Référence Supply Chain', format: 'intra', places: null, id: 'qualite-donnees-reference-supply-chain' },
+/* ─── Data — Calendrier : dates dans calendrier.ts, puis formations sans date ─── */
+const SUR_DEMANDE: MoisSessions[] = [
+  { mois: 'Sur demande · dates à fixer avec vous', sessions: [
+    { date: 'Sur demande', titre: 'Gestion des Stocks et des Approvisionnements', format: 'intra', id: 'gestion-stocks-approvisionnements' },
+    { date: 'Sur demande', titre: 'Prévision de la Demande et Planification des Approvisionnements', format: 'intra', id: 'prevision-demande-approvisionnements' },
+    { date: 'Sur demande', titre: 'Performance et Risques Fournisseurs — SRM', format: 'intra', id: 'performance-risques-fournisseurs-srm' },
+    { date: 'Sur demande', titre: 'Power BI pour la Logistique et la Supply Chain', format: 'intra', id: 'power-bi-logistique-supply-chain' },
+    { date: 'Sur demande', titre: 'Logistique E-commerce et Fulfillment', format: 'intra', id: 'logistique-ecommerce-fulfillment' },
+    { date: 'Sur demande', titre: 'Logistique de la Chaîne du Froid et des Produits Sensibles', format: 'intra', id: 'logistique-chaine-froid-produits-sensibles' },
+    { date: 'Sur demande', titre: 'Transport Routier : Coûts, Flotte et Performance', format: 'intra', id: 'transport-routier-couts-performance' },
+    { date: 'Sur demande', titre: 'Risques et Continuité de la Supply Chain', format: 'intra', id: 'risques-continuite-supply-chain' },
+    { date: 'Sur demande', titre: 'Qualité des Données de Référence Supply Chain', format: 'intra', id: 'qualite-donnees-reference-supply-chain' },
   ]},
 ]
 
-export const SESSIONS = filterUpcomingSessions(SCHEDULE_2026)
+export const SESSIONS = [...sessionsParMois('fr'), ...SUR_DEMANDE]
 
 /* ─── Schema.org — construit à partir des données ci-dessus ── */
 export const ORG_ID = 'https://nextinotech.com/#organization'
@@ -1199,10 +1139,9 @@ export const ACADEMIE_ID = 'https://nextinotech.com/#academie' // Nextinotech Ac
 export const instancesByProgram: Record<string, { startDate: string; endDate: string; format: string }[]> = {}
 for (const block of SESSIONS) {
   for (const s of block.sessions) {
-    const dt = sessionToDates(s.date)
-    if (!dt) continue
+    if (!s.startDate || !s.endDate) continue
     if (!instancesByProgram[s.id]) instancesByProgram[s.id] = []
-    instancesByProgram[s.id].push({ ...dt, format: s.format })
+    instancesByProgram[s.id].push({ startDate: s.startDate, endDate: s.endDate, format: s.format })
   }
 }
 
@@ -1248,10 +1187,10 @@ export function buildProgrammesSchema(
           const hasCourseInstance = dated.length
             ? dated.map(d => ({
                 '@type': 'CourseInstance',
-                courseMode: 'Onsite',
+                courseMode: p.id === 'cursus-sc-distance' ? 'Online' : 'Onsite',
                 startDate: d.startDate,
                 endDate: d.endDate,
-                location: {
+                location: p.id === 'cursus-sc-distance' ? { '@type': 'VirtualLocation', url: opts.url } : {
                   '@type': 'Place',
                   name: d.format === 'inter' ? opts.hotelLocation : opts.clientLocation,
                   address: { '@type': 'PostalAddress', addressLocality: 'Casablanca', addressCountry: 'MA' },
@@ -1338,6 +1277,11 @@ function listeFr(items: readonly string[]): string {
   return items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} et ${items[items.length - 1]}`
 }
 
+function datesPhrase(id: string): string {
+  const dates = prochainesSessions(id).map((x) => x.date)
+  return dates.length ? `Prochaines sessions : ${listeFr(dates)}.` : 'Les dates des prochaines sessions sont communiquées sur demande et confirmées à l’inscription.'
+}
+
 export function programmeFaq(p: Programme): { q: string; a: string }[] {
   const t = `« ${p.title} »`
   const faq = [
@@ -1367,7 +1311,7 @@ export function programmeFaq(p: Programme): { q: string; a: string }[] {
       q: `Combien de temps dure la formation ${t} et où a-t-elle lieu ?`,
       a: `${p.duration} (${p.hours}). Lieu : ${p.lieu}. ${
         p.format === 'inter'
-          ? 'Les dates des prochaines sessions sont communiquées sur demande et confirmées à l’inscription.'
+          ? datesPhrase(p.id)
           : 'Les dates sont fixées avec vous, selon la disponibilité de vos équipes.'
       }`,
     },
@@ -1422,10 +1366,12 @@ export function buildProgrammeSchema(p: Programme) {
   const hasCourseInstance = dated.length
     ? dated.map((d) => ({
         '@type': 'CourseInstance',
-        courseMode: 'Onsite',
+        courseMode: p.id === 'cursus-sc-distance' ? 'Online' : 'Onsite',
         startDate: d.startDate,
         endDate: d.endDate,
-        location: { '@type': 'Place', name: `${p.lieu}`, address: { '@type': 'PostalAddress', addressLocality: 'Casablanca', addressCountry: 'MA' } },
+        location: p.id === 'cursus-sc-distance'
+          ? { '@type': 'VirtualLocation', url: `https://nextinotech.com/formation/${p.id}` }
+          : { '@type': 'Place', name: `${p.lieu}`, address: { '@type': 'PostalAddress', addressLocality: 'Casablanca', addressCountry: 'MA' } },
         offers: { ...offer },
       }))
     : [{
@@ -1481,11 +1427,11 @@ export const RL_FAQ: { q: string; a: string }[] = [
   { q: 'La formation existe-t-elle à distance ou en e-learning ?', a: "Non, uniquement en présentiel. Le format repose sur des cas pratiques, des échanges entre pairs et un travail sur le contexte réel de chaque participant — difficilement transposables en ligne. Un accompagnement individuel à distance existe en complément." },
   { q: 'Une seule journée suffit-elle pour ce sujet ?', a: "La journée est intensive (8h30-17h30) et cible les 20 % de méthodes qui produisent 80 % des résultats : structurer son pilotage, ses stocks, son transport et ses KPI. Le plan d’action à 90 jours et le suivi WhatsApp de 30 jours prolongent l’apprentissage sur le terrain. Pour aller plus loin, le catalogue propose des formats de 2 à 5 jours." },
   { q: 'Y a-t-il une formation intra-entreprise pour plusieurs collaborateurs ?', a: "Oui. Pour 5 participants ou plus de la même entreprise, nous organisons la formation dans vos locaux ou à l’hôtel de votre choix, avec une adaptation du cas pratique à votre secteur. Contactez-nous pour un devis." },
-  { q: 'Quelles sont les prochaines dates disponibles ?', a: "Les sessions sont planifiées selon les inscriptions reçues. Envoyez-nous votre demande via WhatsApp ou email — nous vous confirmons la prochaine date sous 24h et vous réservons une place si des places sont disponibles." },
+  { q: 'Quelles sont les prochaines dates disponibles ?', a: `${datesPhrase('rl')} La session est confirmée 10 jours avant si le minimum de 8 inscrits est atteint ; sinon, vous choisissez entre un report et un remboursement.` },
   { q: "Quelle est votre politique d’annulation ?", a: "Annulation gratuite jusqu’à 7 jours avant la session. Après ce délai, possibilité de reporter sur la session suivante sans frais. En cas d’annulation de notre part (session insuffisamment remplie), remboursement intégral immédiat." },
 ]
 
-const RL_SESSIONS_2026 = ['2026-09-18', '2026-10-23', '2026-11-13', '2026-12-11'].filter((date) => date >= todayInMorocco())
+const RL_SESSIONS = prochainesSessions('rl').map((x) => x.startDate as string)
 const rlOffer = { '@type': 'Offer', price: 1500, priceCurrency: 'MAD', category: 'Formation professionnelle', availability: 'https://schema.org/InStock', url: 'https://nextinotech.com/formation-rl' }
 
 export const rlCourseSchema = {
@@ -1502,7 +1448,7 @@ export const rlCourseSchema = {
       courseWorkload: 'P1D',
       about: ['Logistique', 'Supply chain', 'Gestion des stocks', 'Transport', 'WMS', 'TMS', 'Pilotage de la performance'],
       offers: rlOffer,
-      hasCourseInstance: RL_SESSIONS_2026.map((d) => ({
+      hasCourseInstance: RL_SESSIONS.map((d) => ({
         '@type': 'CourseInstance', courseMode: 'Onsite', courseWorkload: 'P1D', startDate: d, endDate: d,
         location: { '@type': 'Place', name: 'Hôtel 5 étoiles, Casablanca', address: { '@type': 'PostalAddress', addressLocality: 'Casablanca', addressCountry: 'MA' } },
         offers: rlOffer,
@@ -1540,7 +1486,7 @@ export const IMPORT_FAQ: { q: string; a: string }[] = [
   { q: 'La formation est-elle certifiante ?', a: "Elle délivre une attestation de formation Nextinotech. Ce n'est pas un diplôme d'État : l'objectif est opérationnel — repartir avec une méthode et des outils applicables immédiatement à votre projet." },
   { q: "Une seule journée suffit-elle pour couvrir tout le processus d'importation ?", a: "La journée intensive couvre l'ensemble du parcours, de l'identification du besoin à la réception de la marchandise, avec les points de vigilance à chaque étape. Elle ne remplace pas un accompagnement individuel sur un dossier réel — un suivi WhatsApp de 30 jours est inclus pour ça." },
   { q: 'Quelle est votre politique d’annulation ?', a: "Annulation gratuite jusqu'à 7 jours avant la session. Après ce délai, possibilité de reporter sur la session suivante sans frais. En cas d'annulation de notre part, remboursement intégral immédiat." },
-  { q: 'Quelles sont les prochaines dates disponibles ?', a: "Les sessions sont planifiées selon les inscriptions reçues. Envoyez-nous votre demande via WhatsApp ou email — nous vous confirmons la prochaine date sous 24h." },
+  { q: 'Quelles sont les prochaines dates disponibles ?', a: `${datesPhrase('import')} La session est confirmée 10 jours avant si le minimum de 8 inscrits est atteint ; sinon, vous choisissez entre un report et un remboursement.` },
 ]
 
 const importOffer = { '@type': 'Offer', price: 1500, priceCurrency: 'MAD', category: 'Formation professionnelle', availability: 'https://schema.org/InStock', url: 'https://nextinotech.com/formation-import' }
@@ -1559,11 +1505,12 @@ export const importCourseSchema = {
       courseWorkload: 'P1D',
       about: ['Import-export', 'Douane', 'Transport international', 'Transitaire', 'Prix de revient', 'Logistique'],
       offers: importOffer,
-      hasCourseInstance: [{
+      hasCourseInstance: (prochainesSessions('import').length ? prochainesSessions('import') : [{}] as Partial<Session>[]).map((x) => ({
         '@type': 'CourseInstance', courseMode: 'Onsite', courseWorkload: 'P1D',
+        ...(x.startDate ? { startDate: x.startDate, endDate: x.endDate } : {}),
         location: { '@type': 'Place', name: 'Hôtel 5 étoiles, Casablanca', address: { '@type': 'PostalAddress', addressLocality: 'Casablanca', addressCountry: 'MA' } },
         offers: importOffer,
-      }],
+      })),
     },
     {
       '@type': 'BreadcrumbList',
@@ -1584,5 +1531,5 @@ export const importCourseSchema = {
 
 export const catalogueMeta = {
   title: 'Formations Supply Chain, Lean, Management, Finance, Projet & Carrière — Nextinotech',
-  description: "39 programmes de formation sur 7 domaines : Supply Chain, Opérationnel, Lean, Management, Finance, Gestion de Projet, Carrière & Bien-être. Inter et intra-entreprise. Programmation 2027 sur demande.",
+  description: "39 programmes de formation sur 7 domaines : Supply Chain, Opérationnel, Lean, Management, Finance, Gestion de Projet, Carrière & Bien-être. Inter et intra-entreprise. Calendrier 2027 en ligne, autres dates sur demande.",
 }

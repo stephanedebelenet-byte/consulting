@@ -15,12 +15,6 @@ const WA_MSG = encodeURIComponent(
 )
 const WA_LINK = `https://wa.me/${PHONE}?text=${WA_MSG}`
 const EMAIL_LINK = `mailto:contact@nextinotech.com?subject=Inscription%20formation%20Responsable%20Logistique`
-function sessionDateLabel(date: string, locale: 'fr' | 'en'): string {
-  const monthNames = locale === 'en'
-    ? { Sep: 'September', Oct: 'October', Nov: 'November', Déc: 'December' }
-    : { Sep: 'septembre', Oct: 'octobre', Nov: 'novembre', Déc: 'décembre' }
-  return date.replace(/Sep|Oct|Nov|Déc/, (month) => monthNames[month as keyof typeof monthNames])
-}
 
 /* ─── Data ───────────────────────────────────────────────── */
 const CIBLES = [
@@ -600,13 +594,10 @@ export default function FormationRL() {
   const { locale, tr } = useLocale()
   const sessions = locale === 'en' ? SESSIONS_EN : SESSIONS
   const nextSession = sessions.flatMap((month) => month.sessions).find((session) => session.id === 'rl')
-  const sessionPlaces = nextSession?.places ?? null
   const nextSessionLabel = nextSession
-    ? tr(`${sessionPlaces ?? ''} places disponibles · ${sessionDateLabel(nextSession.date, 'fr')}`, `${sessionPlaces ?? ''} seats available · ${sessionDateLabel(nextSession.date, 'en')}`)
+    ? tr(`Prochaine session · ${nextSession.date}`, `Next session · ${nextSession.date}`)
     : tr('Prochaines dates à venir', 'Upcoming dates coming soon')
-  const placesLabel = sessionPlaces === null
-    ? tr('Dates à confirmer', 'Dates to be confirmed')
-    : tr(`${sessionPlaces} places disponibles`, `${sessionPlaces} seats available`)
+  const placesLabel = nextSession ? nextSession.date : tr('Dates à confirmer', 'Dates to be confirmed')
 
   /* Sticky CTA on scroll */
   useEffect(() => {
