@@ -205,6 +205,15 @@ const STATIC: PrerenderRoute[] = [
     altPath: '/en/control-tower',
   },
   {
+    path: '/barometre-supply-chain-maroc',
+    title: 'Baromètre Supply Chain Maroc 2027 | Nextinotech',
+    description:
+      'Enquête anonyme en 20 questions : service, stocks, coûts, IA et compétences. Comparez votre logistique aux autres entreprises du Maroc. Rapport gratuit.',
+    priority: 0.7,
+    changefreq: 'monthly',
+    lastmod: '2026-12-29',
+  },
+  {
     path: '/references',
     title: 'Références & Missions — Renault, L’Oréal, Nestlé, OCP, DHL' + SUFFIX,
     description:

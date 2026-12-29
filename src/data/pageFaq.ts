@@ -88,6 +88,24 @@ export const PAGE_FAQ: Record<string, PageFaqItem[]> = {
     },
   ],
 
+  '/barometre-supply-chain-maroc': [
+    {
+      q: 'Combien de temps faut-il pour répondre au baromètre ?',
+      a: "Environ 7 minutes pour 20 questions, dont 19 à choix. Préparez si possible votre taux de commandes complètes et à l'heure, votre couverture de stock et le poids de vos coûts logistiques en 2026. Si vous ne suivez pas un indicateur, choisissez « Non mesuré » ou « Ne sait pas ».",
+    },
+    {
+      q: 'Le rapport du baromètre supply chain est-il payant ?',
+      a: "Non. Le rapport sera gratuit et publié sur cette page, en mai 2027 selon le calendrier prévu. Les participants qui laissent leur adresse dans le formulaire séparé le recevront avant la publication. Répondre n'engage à aucun achat ni à aucun rendez-vous commercial.",
+    },
+    {
+      q: 'Une petite entreprise peut-elle participer au baromètre ?',
+      a: "Oui. L'enquête s'adresse aussi aux entreprises de moins de 50 salariés. Leur réponse compte autant que celle d'un grand groupe et permet de comparer des entreprises de taille proche, si le nombre de réponses est suffisant. Il n'est pas nécessaire d'avoir un service logistique.",
+    },
+    {
+      q: 'Peut-on citer les résultats du baromètre dans un article ou un mémoire ?',
+      a: "Oui, en indiquant la source « Baromètre Supply Chain Maroc 2027, Nextinotech », le nombre de réponses et un lien vers cette page. Le rapport précisera aussi les dates de collecte et les limites de la méthode, à mentionner avec les chiffres.",
+    },
+  ],
   '/a-propos': [
     {
       q: 'Qui a fondé Nextinotech ?',

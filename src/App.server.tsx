@@ -37,6 +37,7 @@ import CarrierePage from './pages/CarrierePage'
 import DirecteurLogistiqueMiTempsPage from './pages/DirecteurLogistiqueMiTempsPage'
 import DirecteurAchatsMiTempsPage from './pages/DirecteurAchatsMiTempsPage'
 import DirectionSCTempsPartagePage from './pages/DirectionSCTempsPartagePage'
+import BarometrePage from './pages/BarometrePage'
 import DscVsRecrutementCdiPage from './pages/DscVsRecrutementCdiPage'
 import AccompagnementOeaPage from './pages/AccompagnementOeaPage'
 import IngenierieFormationPage from './pages/IngenierieFormationPage'
@@ -83,6 +84,7 @@ function AnimatedRoutes() {
         <Route path="/control-tower" element={<PageTransition><ControlTowerPage /></PageTransition>} />
         <Route path="/en/control-tower" element={<PageTransition><ControlTowerPage /></PageTransition>} />
         <Route path="/services" element={<ServicesRedirect />} />
+        <Route path="/barometre-supply-chain-maroc" element={<PageTransition><BarometrePage /></PageTransition>} />
         <Route path="/references" element={<PageTransition><ReferencesPage /></PageTransition>} />
         <Route path="/formation" element={<PageTransition><FormationPage /></PageTransition>} />
         <Route path="/en/training" element={<PageTransition><FormationPage /></PageTransition>} />
