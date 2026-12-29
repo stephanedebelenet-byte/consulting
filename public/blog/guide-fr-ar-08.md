@@ -29,7 +29,7 @@ Ajoutez donc au calendrier la date prévue d’enregistrement de la déclaration
 
 Pour un lot d’une valeur de 200 000 MAD et un écart hypothétique de quatre points, prévoyez une sensibilité de 8 000 MAD avant les effets sur les autres taxes. Préparez deux simulations datées et confiez le basculement du paramétrage à un responsable identifié, avec preuve de validation.
 
-[Source officielle : Bulletin officiel n° 7568 bis, loi de finances n° 60-26 pour 2027](https://www.finances.gov.ma/Publication/db/2027/BO_7568-bis_Fr.pdf) · [Code des douanes et impôts indirects, articles 13, 89 et 90](https://www.douane.gov.ma/code/Code_339_F.htm)
+[Source officielle : Bulletin officiel n° 7568 bis, loi de finances n° 60-26 pour 2027](https://www.finances.gov.ma/Publication/db/2027/BO_7568-bis_Fr.pdf) · [Code des douanes, articles 13, 89 et 90 (édition ancienne, copie ONUDC : faites confirmer la version en vigueur)](https://www.unodc.org/cld/uploads/res/document/mar/code-des-douanes-et-impots-indirects_html/Morocco_Code_des_Douanes_et_Impots.pdf)
 
 ## À lire ensuite
 
