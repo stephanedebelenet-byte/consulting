@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 606 Articles Supply Chain
+## Catalogue Blog — 608 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -745,6 +745,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 619 : Programme prévisionnel des achats publics : le construire et le tenir — https://nextinotech.com/blog/programme-previsionnel-des-achats-publics-le-construire-et (version arabe : https://nextinotech.com/ar/blog/619-programme-previsionnel-achats-publics)
 - 720 : Entrepôt e-commerce neuf : les choix de conception — https://nextinotech.com/blog/entrepot-e-commerce-neuf-les-choix-de-conception (version arabe : https://nextinotech.com/ar/blog/720-entrepot-ecommerce-neuf-choix-conception)
 - 721 : Architecte et logisticien : concevoir ensemble un entrepôt — https://nextinotech.com/blog/architecte-et-logisticien-concevoir-ensemble-un-entrepot (version arabe : https://nextinotech.com/ar/blog/721-architecte-logisticien-travailler-ensemble)
+- 620 : Politique achats d'une PME : le modèle commenté — https://nextinotech.com/blog/politique-achats-d-une-pme-le-modele-commente (version arabe : https://nextinotech.com/ar/blog/620-politique-achats-pme-modele)
+- 722 : Dalle d'entrepôt : planéité, charge et joints — https://nextinotech.com/blog/dalle-d-entrepot-planeite-charge-et-joints (version arabe : https://nextinotech.com/ar/blog/722-dalle-entrepot-planeite-charge-joints)
 
 ## Autorisation d'indexation
 

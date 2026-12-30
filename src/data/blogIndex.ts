@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "620-politique-achats-pme-modele",
+    "slug": "politique-achats-d-une-pme-le-modele-commente",
+    "title": "Politique achats d'une PME : le modèle commenté",
+    "date": "2026-12-30",
+    "author": "Youssef B",
+    "description": "Une politique achats de PME tient en quatre pages : périmètre, seuils, mise en concurrence, rôles, fournisseurs, contrôles. Le modèle commenté.",
+    "image": "/images/business.webp"
+  },
+  {
+    "file": "722-dalle-entrepot-planeite-charge-joints",
+    "slug": "dalle-d-entrepot-planeite-charge-et-joints",
+    "title": "Dalle d'entrepôt : planéité, charge et joints",
+    "date": "2026-12-30",
+    "author": "Youssef B",
+    "description": "Charges ponctuelles sous racks, planéité adaptée aux chariots, plan de joints, traitement de surface : spécifier la dalle, poste critique d'un entrepôt.",
+    "image": "/images/construction.webp"
+  },
+  {
     "file": "721-architecte-logisticien-travailler-ensemble",
     "slug": "architecte-et-logisticien-concevoir-ensemble-un-entrepot",
     "title": "Architecte et logisticien : concevoir ensemble un entrepôt",

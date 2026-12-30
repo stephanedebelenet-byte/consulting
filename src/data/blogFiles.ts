@@ -640,4 +640,6 @@ export const BLOG_FILES: string[] = [
     '619-programme-previsionnel-achats-publics',
     '720-entrepot-ecommerce-neuf-choix-conception',
     '721-architecte-logisticien-travailler-ensemble',
+    '620-politique-achats-pme-modele',
+    '722-dalle-entrepot-planeite-charge-joints',
 ]
