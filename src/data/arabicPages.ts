@@ -93,6 +93,7 @@ export const arabicArticles = [
   { file: '721-architecte-logisticien-travailler-ensemble', title: 'Architecte et logisticien : concevoir ensemble un entrepôt' },
   { file: '620-politique-achats-pme-modele', title: 'Politique achats d\'une PME : le modèle commenté' },
   { file: '722-dalle-entrepot-planeite-charge-joints', title: 'Dalle d\'entrepôt : planéité, charge et joints' },
+  { file: '723-securite-incendie-entrepot-prevoir', title: 'Sécurité incendie d\'un entrepôt : ce qu\'il faut prévoir' },
 ]
 
 export const arabicPages = [

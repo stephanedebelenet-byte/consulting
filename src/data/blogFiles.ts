@@ -642,4 +642,5 @@ export const BLOG_FILES: string[] = [
     '721-architecte-logisticien-travailler-ensemble',
     '620-politique-achats-pme-modele',
     '722-dalle-entrepot-planeite-charge-joints',
+    '723-securite-incendie-entrepot-prevoir',
 ]

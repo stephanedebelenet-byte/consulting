@@ -1,6 +1,15 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "723-securite-incendie-entrepot-prevoir",
+    "slug": "securite-incendie-d-un-entrepot-ce-qu-il-faut-prevoir",
+    "title": "Sécurité incendie d'un entrepôt : ce qu'il faut prévoir",
+    "date": "2026-12-31",
+    "author": "Youssef B",
+    "description": "Compartimentage, désenfumage, détection, extinction, réserves d'eau, organisation : les choix incendie qui pèsent sur la conception et l'exploitation.",
+    "image": "/images/hero-warehouse.webp"
+  },
+  {
     "file": "620-politique-achats-pme-modele",
     "slug": "politique-achats-d-une-pme-le-modele-commente",
     "title": "Politique achats d'une PME : le modèle commenté",
