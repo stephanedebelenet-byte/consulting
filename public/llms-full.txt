@@ -171,7 +171,7 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 
 ---
 
-## Catalogue Blog — 609 Articles Supply Chain
+## Catalogue Blog — 611 Articles Supply Chain
 
 ### PARTIE 1 : Conseil, Audit & Transformation (01–100)
 
@@ -748,6 +748,8 @@ Toutes les formations incluent un support de formation et une attestation Nextin
 - 620 : Politique achats d'une PME : le modèle commenté — https://nextinotech.com/blog/politique-achats-d-une-pme-le-modele-commente (version arabe : https://nextinotech.com/ar/blog/620-politique-achats-pme-modele)
 - 722 : Dalle d'entrepôt : planéité, charge et joints — https://nextinotech.com/blog/dalle-d-entrepot-planeite-charge-et-joints (version arabe : https://nextinotech.com/ar/blog/722-dalle-entrepot-planeite-charge-joints)
 - 723 : Sécurité incendie d'un entrepôt : ce qu'il faut prévoir — https://nextinotech.com/blog/securite-incendie-d-un-entrepot-ce-qu-il-faut-prevoir (version arabe : https://nextinotech.com/ar/blog/723-securite-incendie-entrepot-prevoir)
+- 621 : Filiale d'un groupe international : ce que le siège attend des achats et de la logistique — https://nextinotech.com/blog/filiale-d-un-groupe-international-ce-que-le-siege-attend (version arabe : https://nextinotech.com/ar/blog/621-filiale-groupe-attentes-du-siege)
+- 724 : Trame de poteaux : l'adapter aux racks de l'entrepôt — https://nextinotech.com/blog/trame-de-poteaux-l-adapter-aux-racks-de-l-entrepot (version arabe : https://nextinotech.com/ar/blog/724-trame-poteaux-adapter-racks)
 
 ## Autorisation d'indexation
 

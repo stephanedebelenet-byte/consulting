@@ -643,4 +643,6 @@ export const BLOG_FILES: string[] = [
     '620-politique-achats-pme-modele',
     '722-dalle-entrepot-planeite-charge-joints',
     '723-securite-incendie-entrepot-prevoir',
+    '621-filiale-groupe-attentes-du-siege',
+    '724-trame-poteaux-adapter-racks',
 ]

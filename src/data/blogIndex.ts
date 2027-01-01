@@ -1,6 +1,24 @@
 // Généré par scripts/generate-blog-index.mjs ; modifier les fichiers Markdown sources.
 export const BLOG_INDEX = [
   {
+    "file": "621-filiale-groupe-attentes-du-siege",
+    "slug": "filiale-d-un-groupe-international-ce-que-le-siege-attend",
+    "title": "Filiale d'un groupe international : ce que le siège attend des achats et de la logistique",
+    "date": "2027-01-01",
+    "author": "Youssef B",
+    "description": "Politique achats groupe, contrôle interne, clôture des stocks, conformité, reporting : les douze attentes du siège envers une filiale marocaine.",
+    "image": "/images/office.webp"
+  },
+  {
+    "file": "724-trame-poteaux-adapter-racks",
+    "slug": "trame-de-poteaux-l-adapter-aux-racks-de-l-entrepot",
+    "title": "Trame de poteaux : l'adapter aux racks de l'entrepôt",
+    "date": "2027-01-01",
+    "author": "Youssef B",
+    "description": "Caler la trame de poteaux sur les racks et les allées évite de perdre des emplacements : méthode de calage et arbitrage coût de structure / capacité.",
+    "image": "/images/construction.webp"
+  },
+  {
     "file": "723-securite-incendie-entrepot-prevoir",
     "slug": "securite-incendie-d-un-entrepot-ce-qu-il-faut-prevoir",
     "title": "Sécurité incendie d'un entrepôt : ce qu'il faut prévoir",

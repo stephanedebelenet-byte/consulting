@@ -94,6 +94,8 @@ export const arabicArticles = [
   { file: '620-politique-achats-pme-modele', title: 'Politique achats d\'une PME : le modèle commenté' },
   { file: '722-dalle-entrepot-planeite-charge-joints', title: 'Dalle d\'entrepôt : planéité, charge et joints' },
   { file: '723-securite-incendie-entrepot-prevoir', title: 'Sécurité incendie d\'un entrepôt : ce qu\'il faut prévoir' },
+  { file: '621-filiale-groupe-attentes-du-siege', title: 'Filiale d\'un groupe international : ce que le siège attend des achats et de la logistique' },
+  { file: '724-trame-poteaux-adapter-racks', title: 'Trame de poteaux : l\'adapter aux racks de l\'entrepôt' },
 ]
 
 export const arabicPages = [
