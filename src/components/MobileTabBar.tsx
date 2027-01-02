@@ -15,7 +15,7 @@ import {
   IconChartLine,
 } from '@tabler/icons-react'
 import { useMobileMenu } from '../contexts/MobileMenuContext'
-import { useLocale } from '../i18n/locale'
+import { useLocale, toFrenchPath } from '../i18n/locale'
 
 const TOOLS_ITEMS = [
   { label: 'Dimensionnement entrepôt', href: '/outils/dimensionnement-entrepot', icon: IconRuler2 },
@@ -42,15 +42,14 @@ export default function MobileTabBar() {
   const { menuOpen, setMenuOpen, toolsOpen, setToolsOpen } = useMobileMenu()
   const { locale, tr, href } = useLocale()
 
-  // Le préfixe /en (anglais) est retiré avant de tester le chemin : les
-  // match() ci-dessous gardent exactement la même logique qu'en français.
-  const normalized = pathname === '/en' ? '/' : pathname.startsWith('/en/') ? pathname.slice(3) : pathname
+  // Les match() ci-dessous testent toujours le chemin français.
+  const normalized = toFrenchPath(pathname)
 
   const tabs = [
     { label: tr('Accueil', 'Home'), href: href('/'), icon: IconHome, match: (p: string) => p === '/' },
     // Unités métier (voir Nav.tsx) : Académie, Conseil, Digital.
     { label: tr('Conseil', 'Consulting'), href: href('/conseil'), icon: IconBriefcase, match: (p: string) => ['/conseil', '/prestations', '/direction-supply-chain-temps-partage', '/directeur-logistique-mi-temps', '/directeur-achats-mi-temps', '/dsc-vs-recrutement-cdi', '/accompagnement-oea'].includes(p) },
-    { label: tr('Académie', 'Academy'), href: '/formation', icon: IconSchool, match: (p: string) => p === '/formation' || p.startsWith('/formation') || p.startsWith('/ingenierie-formation') },
+    { label: tr('Académie', 'Academy'), href: href('/formation'), icon: IconSchool, match: (p: string) => p === '/formation' || p.startsWith('/formation') || p.startsWith('/ingenierie-formation') },
     { label: 'Digital', icon: IconTools, action: () => setToolsOpen(!toolsOpen), match: (p: string) => p === '/control-tower' || p.startsWith('/outils') || p.startsWith('/demo') },
     { label: tr('Menu', 'Menu'), icon: menuOpen ? IconX : IconMenu2, action: () => setMenuOpen(!menuOpen), match: () => false },
   ]

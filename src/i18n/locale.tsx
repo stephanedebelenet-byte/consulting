@@ -41,7 +41,16 @@ const EN_TO_FR: Record<string, string> = Object.fromEntries(
 
 export function localizedHref(locale: Locale, frPath: string): string {
   if (locale !== 'en') return frPath
-  return FR_TO_EN[frPath] ?? frPath
+  // L'ancre (#section) ne fait pas partie de la table : on la remet après.
+  const [path, hash] = frPath.split('#')
+  const en = FR_TO_EN[path]
+  if (!en) return frPath
+  return hash ? `${en}#${hash}` : en
+}
+
+// Chemin français équivalent, pour tester la rubrique active du menu.
+export function toFrenchPath(pathname: string): string {
+  return EN_TO_FR[pathname] ?? pathname
 }
 
 // Pour le sélecteur de langue : la meilleure adresse dans l'autre langue à
