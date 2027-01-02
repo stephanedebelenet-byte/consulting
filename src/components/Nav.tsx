@@ -11,7 +11,7 @@ import {
   IconChevronDown,
 } from '@tabler/icons-react'
 import { useMobileMenu } from '../contexts/MobileMenuContext'
-import { useLocale, switchLocaleHref } from '../i18n/locale'
+import { useLocale, switchLocaleHref, toFrenchPath } from '../i18n/locale'
 
 interface SimpleItem {
   label: string
@@ -408,11 +408,12 @@ export default function Nav() {
     return () => document.removeEventListener('mousedown', onClickOutside)
   }, [])
 
+  const frPathname = toFrenchPath(pathname)
   const groupActive = (id: GroupId) => {
-    if (id === 'academie') return pathname === '/formation' || pathname.startsWith('/formation-') || pathname.startsWith('/formation/') || pathname.startsWith('/ingenierie-formation') || pathname.startsWith('/evenements/')
-    if (id === 'conseil') return pathname === '/conseil' || pathname === '/services' || pathname === '/prestations' || pathname === '/direction-supply-chain-temps-partage' || pathname === '/directeur-logistique-mi-temps' || pathname === '/directeur-achats-mi-temps' || pathname === '/dsc-vs-recrutement-cdi' || pathname === '/accompagnement-oea'
-    if (id === 'digital') return pathname === '/control-tower' || pathname.startsWith('/outils') || pathname.startsWith('/demo') || pathname.startsWith('/solutions/')
-    if (id === 'cabinet') return pathname === '/a-propos' || pathname === '/references' || pathname === '/barometre-supply-chain-maroc' || pathname === '/faq'
+    if (id === 'academie') return frPathname === '/formation' || frPathname.startsWith('/formation-') || frPathname.startsWith('/formation/') || frPathname.startsWith('/ingenierie-formation') || frPathname.startsWith('/evenements/')
+    if (id === 'conseil') return frPathname === '/conseil' || frPathname === '/services' || frPathname === '/prestations' || frPathname === '/direction-supply-chain-temps-partage' || frPathname === '/directeur-logistique-mi-temps' || frPathname === '/directeur-achats-mi-temps' || frPathname === '/dsc-vs-recrutement-cdi' || frPathname === '/accompagnement-oea'
+    if (id === 'digital') return frPathname === '/control-tower' || frPathname.startsWith('/outils') || frPathname.startsWith('/demo') || frPathname.startsWith('/solutions/')
+    if (id === 'cabinet') return frPathname === '/a-propos' || frPathname === '/references' || frPathname === '/barometre-supply-chain-maroc' || frPathname === '/faq'
     return false
   }
 
